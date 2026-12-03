@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#E7E2D8;font-family:'Baloo 2',system-ui,sans-serif;color:oklch(0.34 0.04 285);-webkit-user-select:none;user-select:none}
+a{color:oklch(0.5 0.1 285)}a:hover{color:oklch(0.4 0.12 285)}
+@keyframes tbBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes tbPulse{0%,100%{box-shadow:0 0 0 4px rgba(255,238,160,.95),0 0 18px 6px rgba(255,214,110,.6)}50%{box-shadow:0 0 0 10px rgba(255,238,160,.55),0 0 38px 16px rgba(255,214,110,.85)}}
+@keyframes tbRain{0%{transform:translateY(0);opacity:0}15%{opacity:1}100%{transform:translateY(46px);opacity:0}}
+@keyframes tbFlapL{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.55)}}
+@keyframes tbFlapR{0%,100%{transform:scaleX(-1)}50%{transform:scaleX(-.55)}}
+@keyframes tbFlutter{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.6)}}
+@keyframes tbFall{0%{transform:translateY(-30px) rotate(0)}100%{transform:translateY(430px) rotate(320deg)}}
+@keyframes tbDrift{0%{transform:translateX(0)}100%{transform:translateX(46px)}}
+@keyframes tbPop{0%{transform:scale(.3);opacity:0}70%{transform:scale(1.08);opacity:1}100%{transform:scale(1)}}
+</style>
+</helmet>
+<div style="width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden">
+<div style="flex:none;transform:scale({{ scale }});padding:{{ framePad }};background:{{ frameBg }};border-radius:46px;box-shadow:{{ frameSh }}">
+<div data-screen-label="Stage" style="position:relative;width:844px;height:390px;overflow:hidden;border-radius:32px;background:oklch(0.97 0.012 90);touch-action:none">
+
+<sc-if value="{{ isHome }}" hint-placeholder-val="{{ true }}">
+<div data-screen-label="01 Bahçe" style="position:absolute;inset:0;background:oklch(0.94 0.035 225);overflow:hidden">
+  <div style="position:absolute;left:372px;top:-64px;width:110px;height:110px;border-radius:50%;background:oklch(0.92 0.1 92);box-shadow:0 0 0 20px oklch(0.94 0.07 95 / .5)"></div>
+  <div style="position:absolute;left:250px;top:8px;width:120px;height:60px;opacity:.85;animation:tbDrift 9s ease-in-out infinite alternate"><div style="position:absolute;left:8px;top:22px;width:36px;height:36px;border-radius:50%;background:#fff"></div><div style="position:absolute;left:32px;top:4px;width:52px;height:52px;border-radius:50%;background:#fff"></div><div style="position:absolute;left:74px;top:20px;width:36px;height:36px;border-radius:50%;background:#fff"></div><div style="position:absolute;left:6px;top:36px;width:108px;height:24px;border-radius:12px;background:#fff"></div></div><div style="position:absolute;left:520px;top:22px;width:120px;height:60px;opacity:.85;animation:tbDrift 12s ease-in-out infinite alternate"><div style="position:absolute;left:8px;top:22px;width:36px;height:36px;border-radius:50%;background:#fff"></div><div style="position:absolute;left:32px;top:4px;width:52px;height:52px;border-radius:50%;background:#fff"></div><div style="position:absolute;left:74px;top:20px;width:36px;height:36px;border-radius:50%;background:#fff"></div><div style="position:absolute;left:6px;top:36px;width:108px;height:24px;border-radius:12px;background:#fff"></div></div>
+  <div style="position:absolute;left:-120px;top:300px;width:1084px;height:320px;border-radius:50%;background:oklch(0.89 0.07 145)"></div>
+  <div style="position:absolute;left:-80px;top:336px;width:520px;height:200px;border-radius:50%;background:oklch(0.85 0.08 145)"></div>
+  <div style="position:absolute;left:28px;right:28px;top:12px;height:56px;display:flex;align-items:center;gap:12px">
+    <div onClick="{{ welcome }}" style="flex:none;position:relative;width:64px;height:54px;cursor:pointer;animation:tbBob 2.4s ease-in-out infinite"><div style="position:absolute;left:0px;top:0px;width:32px;height:54px;transform-origin:100% 50%;animation:tbFlutter 0.6s ease-in-out infinite"><div style="position:absolute;left:0px;top:0px;width:32px;height:28px;border-radius:50%;background:oklch(0.88 0.11 92);border:3px solid #fff;box-sizing:border-box"></div><div style="position:absolute;left:6px;top:24px;width:26px;height:24px;border-radius:50%;background:oklch(0.86 0.07 330);border:3px solid #fff;box-sizing:border-box"></div></div><div style="position:absolute;left:32px;top:0px;width:32px;height:54px;transform-origin:0% 50%;animation:tbFlutter 0.6s ease-in-out infinite"><div style="position:absolute;left:0px;top:0px;width:32px;height:28px;border-radius:50%;background:oklch(0.88 0.11 92);border:3px solid #fff;box-sizing:border-box"></div><div style="position:absolute;left:0px;top:24px;width:26px;height:24px;border-radius:50%;background:oklch(0.86 0.07 330);border:3px solid #fff;box-sizing:border-box"></div></div><div style="position:absolute;left:29px;top:4px;width:6px;height:44px;border-radius:3px;background:oklch(0.34 0.04 285)"></div></div>
+    <div style="display:flex;flex-direction:column"><div style="font-size:28px;font-weight:800;line-height:1;letter-spacing:-.4px">Tefekkür Bahçesi</div><div style="font-size:13px;font-weight:600;opacity:.75;margin-top:3px">Bir oyuna dokun</div></div>
+    <div style="flex:1"></div>
+    <div onClick="{{ goBadges }}" style="flex:none;height:48px;padding:0 18px 0 12px;border-radius:24px;background:#fff;display:flex;align-items:center;gap:8px;cursor:pointer;box-shadow:0 3px 0 rgba(60,50,90,.12)"><div style="width:26px;height:26px;border-radius:50%;background:oklch(0.88 0.11 92);box-shadow:0 0 0 3px oklch(0.94 0.07 95)"></div><div style="font-size:18px;font-weight:800">{{ badgeCount }} / 50</div><div style="font-size:13px;font-weight:600;opacity:.75">rozet</div></div>
+  </div>
+  <div style="position:absolute;left:28px;right:28px;top:80px;bottom:18px;display:flex;gap:14px">
+    <div style="flex:1;min-width:0;background:rgba(255,255,255,.62);border-radius:28px;padding:12px;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 0 rgba(60,50,90,.06)"><div style="display:flex;align-items:center;gap:9px;padding:0 4px"><div style="flex:none;width:28px;height:28px;border-radius:50%;background:oklch(0.84 0.08 235);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800">1</div><div style="display:flex;flex-direction:column"><div style="font-size:17px;font-weight:800;line-height:1.1">Bu Kimin Eseri?</div><div style="font-size:12px;font-weight:600;line-height:1.2;opacity:.7">Görsel hafıza</div></div></div><div style="flex:1;display:flex;gap:10px"><div onClick="{{ goG1 }}" style-active="transform:translateY(3px)" style="position:relative;flex:1;min-width:0;border-radius:22px;background:oklch(0.9 0.05 235);box-shadow:0 5px 0 oklch(0.82 0.07 235);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:10px 6px;cursor:pointer"><div style="position:absolute;right:8px;top:8px;width:20px;height:20px;border-radius:50%;background:{{ bdg.g1 }};border:3px solid #fff;box-sizing:border-box"></div><div style="flex:none;position:relative;width:96px;height:92px"><div style="position:absolute;left:14px;top:26px;width:34px;height:34px;border-radius:50%;background:#fff"></div><div style="position:absolute;left:32px;top:12px;width:44px;height:44px;border-radius:50%;background:#fff"></div><div style="position:absolute;left:60px;top:28px;width:30px;height:30px;border-radius:50%;background:#fff"></div><div style="position:absolute;left:12px;top:44px;width:74px;height:22px;border-radius:11px;background:#fff"></div><div style="position:absolute;left:34px;top:72px;width:7px;height:13px;border-radius:4px;background:oklch(0.65 0.1 235)"></div><div style="position:absolute;left:56px;top:76px;width:7px;height:13px;border-radius:4px;background:oklch(0.65 0.1 235)"></div></div><div style="display:flex;flex-direction:column;align-items:center;gap:1px"><div style="font-size:15px;font-weight:700;line-height:1.15;text-align:center">Susamış Çiçek</div><div style="font-size:12px;font-weight:600;line-height:1.1;opacity:.8">{{ pr.g1 }}</div></div></div><div onClick="{{ goG4 }}" style-active="transform:translateY(3px)" style="position:relative;flex:1;min-width:0;border-radius:22px;background:oklch(0.9 0.05 235);box-shadow:0 5px 0 oklch(0.82 0.07 235);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:10px 6px;cursor:pointer"><div style="position:absolute;right:8px;top:8px;width:20px;height:20px;border-radius:50%;background:{{ bdg.g4 }};border:3px solid #fff;box-sizing:border-box"></div><div style="flex:none;position:relative;width:96px;height:92px"><div style="position:absolute;left:34px;top:28px;width:54px;height:54px;border-radius:50%;background:oklch(0.34 0.04 285 / .28)"></div><div style="position:absolute;left:14px;top:32px;width:54px;height:54px;border-radius:50%;background:oklch(0.76 0.12 20)"></div><div style="position:absolute;left:38px;top:20px;width:5px;height:16px;border-radius:3px;background:oklch(0.5 0.06 60)"></div><div style="position:absolute;left:43px;top:18px;width:22px;height:11px;border-radius:50%;background:oklch(0.75 0.11 145);transform:rotate(-20deg)"></div></div><div style="display:flex;flex-direction:column;align-items:center;gap:1px"><div style="font-size:15px;font-weight:700;line-height:1.15;text-align:center">Gölgesini Bul</div><div style="font-size:12px;font-weight:600;line-height:1.1;opacity:.8">{{ pr.g4 }}</div></div></div></div></div>
+    <div style="flex:1;min-width:0;background:rgba(255,255,255,.62);border-radius:28px;padding:12px;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 0 rgba(60,50,90,.06)"><div style="display:flex;align-items:center;gap:9px;padding:0 4px"><div style="flex:none;width:28px;height:28px;border-radius:50%;background:oklch(0.86 0.07 330);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800">2</div><div style="display:flex;flex-direction:column"><div style="font-size:17px;font-weight:800;line-height:1.1">Sanat Galerisi</div><div style="font-size:12px;font-weight:600;line-height:1.2;opacity:.7">Renk ve desen</div></div></div><div style="flex:1;display:flex;gap:10px"><div onClick="{{ goG2 }}" style-active="transform:translateY(3px)" style="position:relative;flex:1;min-width:0;border-radius:22px;background:oklch(0.92 0.04 330);box-shadow:0 5px 0 oklch(0.84 0.06 330);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:10px 6px;cursor:pointer"><div style="position:absolute;right:8px;top:8px;width:20px;height:20px;border-radius:50%;background:{{ bdg.g2 }};border:3px solid #fff;box-sizing:border-box"></div><div style="flex:none;position:relative;width:96px;height:92px"><div style="position:absolute;left:8px;top:12px;width:38px;height:34px;border:3px solid #fff;box-sizing:border-box;border-radius:50%;background:oklch(0.88 0.11 92)"></div><div style="position:absolute;left:16px;top:44px;width:32px;height:28px;border:3px solid #fff;box-sizing:border-box;border-radius:50%;background:oklch(0.8 0.09 235)"></div><div style="position:absolute;left:50px;top:12px;width:38px;height:34px;border:3px solid #fff;box-sizing:border-box;border-radius:50%;background:oklch(0.88 0.11 92)"></div><div style="position:absolute;left:48px;top:44px;width:32px;height:28px;border:3px solid #fff;box-sizing:border-box;border-radius:50%;background:oklch(0.8 0.09 235)"></div><div style="position:absolute;left:44px;top:12px;width:8px;height:62px;border-radius:4px;background:oklch(0.34 0.04 285)"></div></div><div style="display:flex;flex-direction:column;align-items:center;gap:1px"><div style="font-size:15px;font-weight:700;line-height:1.15;text-align:center">Kelebek Kanadı</div><div style="font-size:12px;font-weight:600;line-height:1.1;opacity:.8">{{ pr.g2 }}</div></div></div><div onClick="{{ goG5 }}" style-active="transform:translateY(3px)" style="position:relative;flex:1;min-width:0;border-radius:22px;background:oklch(0.92 0.04 330);box-shadow:0 5px 0 oklch(0.84 0.06 330);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:10px 6px;cursor:pointer"><div style="position:absolute;right:8px;top:8px;width:20px;height:20px;border-radius:50%;background:{{ bdg.g5 }};border:3px solid #fff;box-sizing:border-box"></div><div style="flex:none;position:relative;width:96px;height:92px"><div style="position:absolute;left:42px;top:60px;width:12px;height:30px;border-radius:4px;background:oklch(0.62 0.06 55)"></div><div style="position:absolute;left:14px;top:0px;width:68px;height:68px;border-radius:50%;border:3px solid #fff;box-sizing:border-box;background:conic-gradient(oklch(0.86 0.08 350) 0 25%,oklch(0.78 0.12 145) 0 50%,oklch(0.8 0.12 60) 0 75%,#fff 0)"></div></div><div style="display:flex;flex-direction:column;align-items:center;gap:1px"><div style="font-size:15px;font-weight:700;line-height:1.15;text-align:center">Mevsimleri Boya</div><div style="font-size:12px;font-weight:600;line-height:1.1;opacity:.8">{{ pr.g5 }}</div></div></div></div></div>
+    <div style="flex:1;min-width:0;background:rgba(255,255,255,.62);border-radius:28px;padding:12px;box-sizing:border-box;display:flex;flex-direction:column;gap:10px;box-shadow:0 6px 0 rgba(60,50,90,.06)"><div style="display:flex;align-items:center;gap:9px;padding:0 4px"><div style="flex:none;width:28px;height:28px;border-radius:50%;background:oklch(0.9 0.09 95);display:flex;align-items:center;justify-content:center;font-size:16px;font-weight:800">3</div><div style="display:flex;flex-direction:column"><div style="font-size:17px;font-weight:800;line-height:1.1">Esma-i Hüsna</div><div style="font-size:12px;font-weight:600;line-height:1.2;opacity:.7">Güzel isimler</div></div></div><div style="flex:1;display:flex;gap:10px"><div onClick="{{ goG3 }}" style-active="transform:translateY(3px)" style="position:relative;flex:1;min-width:0;border-radius:22px;background:oklch(0.94 0.06 95);box-shadow:0 5px 0 oklch(0.86 0.09 95);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:10px 6px;cursor:pointer"><div style="position:absolute;right:8px;top:8px;width:20px;height:20px;border-radius:50%;background:{{ bdg.g3 }};border:3px solid #fff;box-sizing:border-box"></div><div style="flex:none;position:relative;width:180px;height:92px"><div style="position:absolute;left:0px;top:8px;width:54px;height:76px;border-radius:14px;border:3px solid #fff;box-sizing:border-box;background:oklch(0.9 0.09 92)"></div><div style="position:absolute;left:17px;top:24px;width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.85)"></div><div style="position:absolute;left:12px;top:56px;width:30px;height:6px;border-radius:3px;background:rgba(255,255,255,.85)"></div><div style="position:absolute;left:63px;top:8px;width:54px;height:76px;border-radius:14px;border:3px solid #fff;box-sizing:border-box;background:oklch(0.88 0.06 300)"></div><div style="position:absolute;left:80px;top:24px;width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.85)"></div><div style="position:absolute;left:75px;top:56px;width:30px;height:6px;border-radius:3px;background:rgba(255,255,255,.85)"></div><div style="position:absolute;left:126px;top:8px;width:54px;height:76px;border-radius:14px;border:3px solid #fff;box-sizing:border-box;background:oklch(0.88 0.06 235)"></div><div style="position:absolute;left:143px;top:24px;width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.85)"></div><div style="position:absolute;left:138px;top:56px;width:30px;height:6px;border-radius:3px;background:rgba(255,255,255,.85)"></div></div><div style="display:flex;flex-direction:column;align-items:center;gap:1px"><div style="font-size:15px;font-weight:700;line-height:1.15;text-align:center">İsimlerle Tanış</div><div style="font-size:12px;font-weight:600;line-height:1.1;opacity:.8">{{ pr.g3 }}</div></div></div></div></div>
+  </div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isMap }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="02 Bölüm Haritası" style="position:absolute;inset:0;background:oklch(0.96 0.02 225)">
+  <div style="position:absolute;left:16px;right:28px;top:12px;height:64px;display:flex;align-items:center;gap:14px">
+    <button aria-label="Bahçeye dön" onClick="{{ goHome }}" style="border:0;padding:0;margin:0;font:inherit;color:inherit;flex:none;width:52px;height:52px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 3px 0 rgba(60,50,90,.12)"><div style="width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-bottom:12px solid oklch(0.34 0.04 285)"></div><div style="width:18px;height:12px;background:oklch(0.34 0.04 285);border-radius:0 0 3px 3px"></div></button>
+    <div style="display:flex;flex-direction:column"><div style="font-size:26px;font-weight:800;line-height:1.05">{{ mapTitle }}</div><div style="font-size:13px;font-weight:600;opacity:.8">{{ mapSub }}</div></div>
+    <div style="flex:1"></div>
+    <div style="display:flex;gap:6px;align-items:center;font-size:12px;font-weight:700">
+      <div style="height:26px;padding:0 10px;border-radius:13px;background:oklch(0.93 0.06 150);display:flex;align-items:center">Seviye 1 · tanı</div>
+      <div style="height:26px;padding:0 10px;border-radius:13px;background:oklch(0.93 0.07 92);display:flex;align-items:center">Seviye 2 · ilişkilendir</div>
+      <div style="height:26px;padding:0 10px;border-radius:13px;background:oklch(0.92 0.05 330);display:flex;align-items:center">Seviye 3 · düşün</div>
+    </div>
+    <div style="flex:none;height:44px;padding:0 16px;border-radius:22px;background:#fff;display:flex;align-items:center;gap:6px;box-shadow:0 3px 0 rgba(60,50,90,.12)"><div style="font-size:18px;font-weight:800">{{ mapDone }}</div><div style="font-size:13px;font-weight:600;opacity:.8">bölüm</div></div>
+  </div>
+  <div style="position:absolute;left:32px;top:92px;width:780px;display:grid;grid-template-columns:repeat(5, minmax(0, 1fr));gap:12px">
+    <sc-for list="{{ chapters }}" as="c" hint-placeholder-count="10"><button onClick="{{ c.go }}" style-active="transform:translateY(3px)" style="border:0;padding:0;margin:0;font:inherit;color:inherit;position:relative;height:128px;border-radius:24px;background:{{ c.bg }};opacity:{{ c.op }};box-shadow:0 5px 0 rgba(60,50,90,.1);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;cursor:pointer"><div style="position:absolute;right:10px;top:10px;width:20px;height:20px;border-radius:50%;background:{{ c.dot }};border:3px solid #fff;box-sizing:border-box"></div><div style="font-size:12px;font-weight:700;opacity:.85;line-height:1">Bölüm</div><div style="font-size:42px;font-weight:800;line-height:1">{{ c.n }}</div><div style="font-size:12px;font-weight:700;line-height:1.1;opacity:.85">{{ c.lv }} · {{ c.st }}</div></button></sc-for>
+  </div>
+</div>
+</sc-if>
+
+
+<sc-if value="{{ isG1 }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="03 Bu Kimin Eseri" style="position:absolute;inset:0;background:oklch(0.95 0.03 225)">
+  <div style="position:absolute;left:-60px;top:330px;width:964px;height:160px;border-radius:50%;background:oklch(0.89 0.07 145)"></div>
+  <div style="position:absolute;left:36px;top:90px;width:430px;display:flex;flex-direction:column;gap:2px">
+    <div style="font-size:30px;font-weight:800;line-height:1.1">Bu kimin eseri?</div>
+    <div style="font-size:16px;font-weight:600;line-height:1.3;opacity:.85;text-wrap:pretty">İhtiyacı olana doğru nimeti sürükle.</div>
+  </div>
+  <div style="position:absolute;left:32px;top:226px;width:440px;height:128px;border-radius:30px;background:rgba(255,255,255,.75);box-shadow:inset 0 -6px 0 rgba(60,50,90,.06)"></div>
+  <div style="position:absolute;left:580px;top:112px;width:230px;height:230px;border-radius:50%;background:rgba(255,255,255,.55)"></div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isG2 }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="04 Sanat Galerisi" style="position:absolute;inset:0;background:oklch(0.96 0.02 320)">
+  <div style="position:absolute;left:236px;top:64px;width:372px;height:300px;border-radius:36px;background:#fff;box-shadow:0 8px 0 rgba(60,50,90,.06)"></div>
+  <div style="position:absolute;left:32px;top:90px;width:190px;display:flex;flex-direction:column;gap:4px">
+    <div style="font-size:26px;font-weight:800;line-height:1.1">Deseni eşle.</div>
+    <div style="font-size:15px;font-weight:600;line-height:1.3;opacity:.85;text-wrap:pretty">Sol yarıyı, sağ yarının aynısı gibi boya. Rengi noktaya sürükle.</div>
+  </div>
+  <div style="position:absolute;left:676px;top:72px;width:136px;height:296px;border-radius:32px;background:rgba(255,255,255,.75)"></div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isG3 }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="05 Esma-i Hüsna" style="position:absolute;inset:0;background:oklch(0.96 0.03 100)">
+  <div style="position:absolute;left:44px;top:96px;width:210px;height:250px;border-radius:34px;background:#fff;border:4px dashed oklch(0.85 0.05 100);box-sizing:border-box"></div>
+  <div style="position:absolute;left:44px;top:350px;width:210px;font-size:14px;font-weight:700;line-height:1.2;opacity:.85;text-align:center">Doğru isme sürükle</div>
+  <sc-for list="{{ cards }}" as="cd" hint-placeholder-count="3"><div data-zone="{{ cd.zone }}" onClick="{{ cd.click }}" style="position:absolute;left:{{ cd.x }}px;top:96px;width:156px;height:250px;border-radius:30px;background:{{ cd.bg }};box-sizing:border-box;border:{{ cd.bd }};transform:{{ cd.tf }};animation:{{ cd.an }};transition:transform .4s,border .3s;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:0 8px 18px;gap:3px;cursor:pointer"><div style="position:relative;width:84px;height:84px;margin-bottom:auto;margin-top:24px"><div style="position:absolute;left:{{ cd.p0.l }}px;top:{{ cd.p0.t }}px;width:{{ cd.p0.w }}px;height:{{ cd.p0.h }}px;border-radius:{{ cd.p0.r }};background:{{ cd.p0.bg }};transform:{{ cd.p0.tf }};border:{{ cd.p0.bd }};box-shadow:{{ cd.p0.sh }};animation:{{ cd.p0.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ cd.p1.l }}px;top:{{ cd.p1.t }}px;width:{{ cd.p1.w }}px;height:{{ cd.p1.h }}px;border-radius:{{ cd.p1.r }};background:{{ cd.p1.bg }};transform:{{ cd.p1.tf }};border:{{ cd.p1.bd }};box-shadow:{{ cd.p1.sh }};animation:{{ cd.p1.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ cd.p2.l }}px;top:{{ cd.p2.t }}px;width:{{ cd.p2.w }}px;height:{{ cd.p2.h }}px;border-radius:{{ cd.p2.r }};background:{{ cd.p2.bg }};transform:{{ cd.p2.tf }};border:{{ cd.p2.bd }};box-shadow:{{ cd.p2.sh }};animation:{{ cd.p2.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ cd.p3.l }}px;top:{{ cd.p3.t }}px;width:{{ cd.p3.w }}px;height:{{ cd.p3.h }}px;border-radius:{{ cd.p3.r }};background:{{ cd.p3.bg }};transform:{{ cd.p3.tf }};border:{{ cd.p3.bd }};box-shadow:{{ cd.p3.sh }};animation:{{ cd.p3.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ cd.p4.l }}px;top:{{ cd.p4.t }}px;width:{{ cd.p4.w }}px;height:{{ cd.p4.h }}px;border-radius:{{ cd.p4.r }};background:{{ cd.p4.bg }};transform:{{ cd.p4.tf }};border:{{ cd.p4.bd }};box-shadow:{{ cd.p4.sh }};animation:{{ cd.p4.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ cd.p5.l }}px;top:{{ cd.p5.t }}px;width:{{ cd.p5.w }}px;height:{{ cd.p5.h }}px;border-radius:{{ cd.p5.r }};background:{{ cd.p5.bg }};transform:{{ cd.p5.tf }};border:{{ cd.p5.bd }};box-shadow:{{ cd.p5.sh }};animation:{{ cd.p5.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ cd.p6.l }}px;top:{{ cd.p6.t }}px;width:{{ cd.p6.w }}px;height:{{ cd.p6.h }}px;border-radius:{{ cd.p6.r }};background:{{ cd.p6.bg }};transform:{{ cd.p6.tf }};border:{{ cd.p6.bd }};box-shadow:{{ cd.p6.sh }};animation:{{ cd.p6.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ cd.p7.l }}px;top:{{ cd.p7.t }}px;width:{{ cd.p7.w }}px;height:{{ cd.p7.h }}px;border-radius:{{ cd.p7.r }};background:{{ cd.p7.bg }};transform:{{ cd.p7.tf }};border:{{ cd.p7.bd }};box-shadow:{{ cd.p7.sh }};animation:{{ cd.p7.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ cd.p8.l }}px;top:{{ cd.p8.t }}px;width:{{ cd.p8.w }}px;height:{{ cd.p8.h }}px;border-radius:{{ cd.p8.r }};background:{{ cd.p8.bg }};transform:{{ cd.p8.tf }};border:{{ cd.p8.bd }};box-shadow:{{ cd.p8.sh }};animation:{{ cd.p8.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ cd.p9.l }}px;top:{{ cd.p9.t }}px;width:{{ cd.p9.w }}px;height:{{ cd.p9.h }}px;border-radius:{{ cd.p9.r }};background:{{ cd.p9.bg }};transform:{{ cd.p9.tf }};border:{{ cd.p9.bd }};box-shadow:{{ cd.p9.sh }};animation:{{ cd.p9.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ cd.p10.l }}px;top:{{ cd.p10.t }}px;width:{{ cd.p10.w }}px;height:{{ cd.p10.h }}px;border-radius:{{ cd.p10.r }};background:{{ cd.p10.bg }};transform:{{ cd.p10.tf }};border:{{ cd.p10.bd }};box-shadow:{{ cd.p10.sh }};animation:{{ cd.p10.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ cd.p11.l }}px;top:{{ cd.p11.t }}px;width:{{ cd.p11.w }}px;height:{{ cd.p11.h }}px;border-radius:{{ cd.p11.r }};background:{{ cd.p11.bg }};transform:{{ cd.p11.tf }};border:{{ cd.p11.bd }};box-shadow:{{ cd.p11.sh }};animation:{{ cd.p11.an }};box-sizing:border-box;transition:background .6s"></div></div><div style="font-size:25px;font-weight:800;line-height:1">{{ cd.name }}</div><div style="font-size:14px;font-weight:600;opacity:.9;text-align:center;line-height:1.15;min-height:32px">{{ cd.m }}</div></div></sc-for>
+</div>
+</sc-if>
+
+<sc-if value="{{ isG4 }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="06 Gölgesini Bul" style="position:absolute;inset:0;background:oklch(0.95 0.03 150)">
+  <div style="position:absolute;left:32px;top:78px;width:780px;height:156px;border-radius:32px;background:#fff;box-shadow:0 8px 0 rgba(60,50,90,.06)"></div>
+  <div style="position:absolute;left:32px;top:246px;width:780px;height:124px;border-radius:30px;background:rgba(255,255,255,.7)"></div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isG5 }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="07 Mevsim Boyama" style="position:absolute;inset:0;background:oklch(0.96 0.02 90)">
+  <div style="position:absolute;left:32px;top:80px;width:560px;height:290px;border-radius:32px;overflow:hidden;background:{{ se.sky }};transition:background .8s;box-shadow:0 8px 0 rgba(60,50,90,.06)">
+    <div style="position:absolute;left:452px;top:26px;width:60px;height:60px;border-radius:50%;background:oklch(0.9 0.11 90);box-shadow:0 0 0 12px oklch(0.94 0.07 92 / .6);opacity:{{ se.sun }};transition:opacity .8s"></div>
+    <div style="position:absolute;left:-40px;top:226px;width:640px;height:150px;border-radius:50%;background:{{ se.ground }};transition:background .8s"></div>
+    <sc-for list="{{ flakes }}" as="k" hint-placeholder-count="0"><div style="position:absolute;left:{{ k.x }}px;top:-30px;width:13px;height:10px;border-radius:50%;background:{{ k.c }};animation:tbFall {{ k.d }}s linear {{ k.w }}s infinite"></div></sc-for>
+    <div style="position:absolute;left:14px;top:14px;height:32px;padding:0 14px;border-radius:16px;background:rgba(255,255,255,.92);display:flex;align-items:center;font-size:15px;font-weight:700">{{ tag }}</div>
+  </div>
+  <div style="position:absolute;left:616px;top:80px;width:196px;height:290px;border-radius:32px;background:rgba(255,255,255,.8)"></div>
+  <div style="position:absolute;left:616px;top:306px;width:196px;font-size:14px;font-weight:700;line-height:1.2;opacity:.85;text-align:center">Doğru rengi<br>sürükle</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ inGame }}" hint-placeholder-val="{{ false }}">
+  <sc-for list="{{ groups }}" as="g" hint-placeholder-count="0"><div data-zone="{{ g.zone }}" onPointerDown="{{ g.down }}" style="position:absolute;left:{{ g.x }}px;top:{{ g.y }}px;width:{{ g.w }}px;height:{{ g.h }}px;border-radius:{{ g.br }};z-index:{{ g.z }};opacity:{{ g.op }};filter:{{ g.f }};transform:{{ g.tf }};transform-origin:{{ g.to }};transition:{{ g.tr }};animation:{{ g.an }};cursor:{{ g.cur }};touch-action:none"><div style="position:absolute;left:{{ g.p0.l }}px;top:{{ g.p0.t }}px;width:{{ g.p0.w }}px;height:{{ g.p0.h }}px;border-radius:{{ g.p0.r }};background:{{ g.p0.bg }};transform:{{ g.p0.tf }};border:{{ g.p0.bd }};box-shadow:{{ g.p0.sh }};animation:{{ g.p0.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ g.p1.l }}px;top:{{ g.p1.t }}px;width:{{ g.p1.w }}px;height:{{ g.p1.h }}px;border-radius:{{ g.p1.r }};background:{{ g.p1.bg }};transform:{{ g.p1.tf }};border:{{ g.p1.bd }};box-shadow:{{ g.p1.sh }};animation:{{ g.p1.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ g.p2.l }}px;top:{{ g.p2.t }}px;width:{{ g.p2.w }}px;height:{{ g.p2.h }}px;border-radius:{{ g.p2.r }};background:{{ g.p2.bg }};transform:{{ g.p2.tf }};border:{{ g.p2.bd }};box-shadow:{{ g.p2.sh }};animation:{{ g.p2.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ g.p3.l }}px;top:{{ g.p3.t }}px;width:{{ g.p3.w }}px;height:{{ g.p3.h }}px;border-radius:{{ g.p3.r }};background:{{ g.p3.bg }};transform:{{ g.p3.tf }};border:{{ g.p3.bd }};box-shadow:{{ g.p3.sh }};animation:{{ g.p3.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ g.p4.l }}px;top:{{ g.p4.t }}px;width:{{ g.p4.w }}px;height:{{ g.p4.h }}px;border-radius:{{ g.p4.r }};background:{{ g.p4.bg }};transform:{{ g.p4.tf }};border:{{ g.p4.bd }};box-shadow:{{ g.p4.sh }};animation:{{ g.p4.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ g.p5.l }}px;top:{{ g.p5.t }}px;width:{{ g.p5.w }}px;height:{{ g.p5.h }}px;border-radius:{{ g.p5.r }};background:{{ g.p5.bg }};transform:{{ g.p5.tf }};border:{{ g.p5.bd }};box-shadow:{{ g.p5.sh }};animation:{{ g.p5.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ g.p6.l }}px;top:{{ g.p6.t }}px;width:{{ g.p6.w }}px;height:{{ g.p6.h }}px;border-radius:{{ g.p6.r }};background:{{ g.p6.bg }};transform:{{ g.p6.tf }};border:{{ g.p6.bd }};box-shadow:{{ g.p6.sh }};animation:{{ g.p6.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ g.p7.l }}px;top:{{ g.p7.t }}px;width:{{ g.p7.w }}px;height:{{ g.p7.h }}px;border-radius:{{ g.p7.r }};background:{{ g.p7.bg }};transform:{{ g.p7.tf }};border:{{ g.p7.bd }};box-shadow:{{ g.p7.sh }};animation:{{ g.p7.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ g.p8.l }}px;top:{{ g.p8.t }}px;width:{{ g.p8.w }}px;height:{{ g.p8.h }}px;border-radius:{{ g.p8.r }};background:{{ g.p8.bg }};transform:{{ g.p8.tf }};border:{{ g.p8.bd }};box-shadow:{{ g.p8.sh }};animation:{{ g.p8.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ g.p9.l }}px;top:{{ g.p9.t }}px;width:{{ g.p9.w }}px;height:{{ g.p9.h }}px;border-radius:{{ g.p9.r }};background:{{ g.p9.bg }};transform:{{ g.p9.tf }};border:{{ g.p9.bd }};box-shadow:{{ g.p9.sh }};animation:{{ g.p9.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ g.p10.l }}px;top:{{ g.p10.t }}px;width:{{ g.p10.w }}px;height:{{ g.p10.h }}px;border-radius:{{ g.p10.r }};background:{{ g.p10.bg }};transform:{{ g.p10.tf }};border:{{ g.p10.bd }};box-shadow:{{ g.p10.sh }};animation:{{ g.p10.an }};box-sizing:border-box;transition:background .6s"></div><div style="position:absolute;left:{{ g.p11.l }}px;top:{{ g.p11.t }}px;width:{{ g.p11.w }}px;height:{{ g.p11.h }}px;border-radius:{{ g.p11.r }};background:{{ g.p11.bg }};transform:{{ g.p11.tf }};border:{{ g.p11.bd }};box-shadow:{{ g.p11.sh }};animation:{{ g.p11.an }};box-sizing:border-box;transition:background .6s"></div></div></sc-for>
+</sc-if>
+
+
+<sc-if value="{{ isBadges }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="08 Rozetlerim" style="position:absolute;inset:0;background:oklch(0.96 0.025 60);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px">
+  <button aria-label="Bahçeye dön" onClick="{{ goHome }}" style="border:0;padding:0;margin:0;font:inherit;color:inherit;width:52px;height:52px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 3px 0 rgba(60,50,90,.12);position:absolute;left:16px;top:14px"><div style="width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-bottom:12px solid oklch(0.34 0.04 285)"></div><div style="width:18px;height:12px;background:oklch(0.34 0.04 285);border-radius:0 0 3px 3px"></div></button>
+  <div style="font-size:30px;font-weight:800;line-height:1">Tefekkür Rozetlerim</div>
+  <div style="display:flex;gap:14px">
+    <sc-for list="{{ badgeList }}" as="b" hint-placeholder-count="5"><div style="width:144px;display:flex;flex-direction:column;align-items:center;gap:8px"><div style="width:96px;height:96px;border-radius:50%;background:{{ b.c }};opacity:{{ b.op }};border:7px solid #fff;box-sizing:border-box;box-shadow:0 6px 0 rgba(60,50,90,.1);display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800">{{ b.cnt }}</div><div style="font-size:15px;font-weight:700;text-align:center;line-height:1.15">{{ b.name }}</div><div style="display:grid;grid-template-columns:repeat(5, minmax(0, 1fr));gap:5px"><div style="width:14px;height:14px;border-radius:50%;background:{{ b.d0 }};border:2px solid #fff;box-sizing:border-box"></div><div style="width:14px;height:14px;border-radius:50%;background:{{ b.d1 }};border:2px solid #fff;box-sizing:border-box"></div><div style="width:14px;height:14px;border-radius:50%;background:{{ b.d2 }};border:2px solid #fff;box-sizing:border-box"></div><div style="width:14px;height:14px;border-radius:50%;background:{{ b.d3 }};border:2px solid #fff;box-sizing:border-box"></div><div style="width:14px;height:14px;border-radius:50%;background:{{ b.d4 }};border:2px solid #fff;box-sizing:border-box"></div><div style="width:14px;height:14px;border-radius:50%;background:{{ b.d5 }};border:2px solid #fff;box-sizing:border-box"></div><div style="width:14px;height:14px;border-radius:50%;background:{{ b.d6 }};border:2px solid #fff;box-sizing:border-box"></div><div style="width:14px;height:14px;border-radius:50%;background:{{ b.d7 }};border:2px solid #fff;box-sizing:border-box"></div><div style="width:14px;height:14px;border-radius:50%;background:{{ b.d8 }};border:2px solid #fff;box-sizing:border-box"></div><div style="width:14px;height:14px;border-radius:50%;background:{{ b.d9 }};border:2px solid #fff;box-sizing:border-box"></div></div></div></sc-for>
+  </div>
+  <div style="font-size:15px;font-weight:600;opacity:.85">{{ badgeCount }} / 50 bölüm rozeti kazanıldı</div>
+</div>
+</sc-if>
+
+<sc-if value="{{ isReward }}" hint-placeholder-val="{{ false }}">
+<div data-screen-label="05 Rozet ve Nakarat" style="position:absolute;inset:0;background:oklch(0.96 0.025 60)">
+  <sc-for list="{{ confetti }}" as="c" hint-placeholder-count="0">
+    <div style="position:absolute;left:{{ c.x }}px;top:-30px;width:14px;height:10px;border-radius:50%;background:{{ c.c }};animation:tbFall {{ c.d }}s linear {{ c.w }}s infinite"></div>
+  </sc-for>
+  <div style="position:absolute;left:70px;top:44px;width:300px;display:flex;flex-direction:column;align-items:center;gap:6px">
+    <div style="position:relative;width:220px;height:220px;animation:tbPop .7s ease-out both">
+      <sc-for list="{{ ring }}" as="r" hint-placeholder-count="0">
+        <div style="position:absolute;left:{{ r.x }}px;top:{{ r.y }}px;width:30px;height:30px;border-radius:50%;background:{{ rw.c }};border:3px solid #fff;box-sizing:border-box"></div>
+      </sc-for>
+      <div style="position:absolute;left:26px;top:26px;width:168px;height:168px;border-radius:50%;background:{{ rw.c }};border:7px solid #fff;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 8px 0 rgba(60,50,90,.1)">
+        <div style="font-size:13px;font-weight:700;letter-spacing:1px;text-transform:uppercase">Tefekkür</div>
+        <div style="font-size:22px;font-weight:800;line-height:1.05;padding:0 10px">{{ rw.name }}</div>
+      </div>
+    </div>
+    <div style="display:flex;gap:10px;margin-top:8px">
+      <button onClick="{{ nextCh }}" style="border:0;padding:0;margin:0;font:inherit;color:inherit;height:54px;padding:0 20px;border-radius:27px;background:oklch(0.34 0.04 285);color:#fff;font-size:17px;font-weight:700;display:flex;align-items:center;cursor:pointer;box-shadow:0 4px 0 oklch(0.25 0.04 285);white-space:nowrap">Sıradaki bölüm</button>
+      <button onClick="{{ goBack }}" style="border:0;padding:0;margin:0;font:inherit;color:inherit;height:54px;padding:0 20px;border-radius:27px;background:#fff;font-size:17px;font-weight:700;display:flex;align-items:center;cursor:pointer;box-shadow:0 4px 0 rgba(60,50,90,.12);white-space:nowrap">Bölümler</button>
+    </div>
+  </div>
+
+  <div style="position:absolute;left:500px;top:40px;width:260px;height:240px">
+    <div style="position:absolute;left:28px;top:98px;width:42px;height:42px;border-radius:50%;background:{{ f.ear.bg }};transform:{{ f.ear.tf }};box-shadow:{{ f.ear.sh }};transition:all .35s"></div>
+    <div style="position:absolute;left:190px;top:98px;width:42px;height:42px;border-radius:50%;background:{{ f.ear.bg }};transform:{{ f.ear.tf }};box-shadow:{{ f.ear.sh }};transition:all .35s"></div>
+    <div style="position:absolute;left:45px;top:45px;width:170px;height:175px;border-radius:50%;background:{{ f.face.bg }};transform:{{ f.face.tf }};box-shadow:{{ f.face.sh }};transition:all .35s"></div>
+    <div style="position:absolute;left:38px;top:26px;width:184px;height:76px;border-radius:92px 92px 30px 30px;background:{{ f.hair.bg }};transform:{{ f.hair.tf }};box-shadow:{{ f.hair.sh }};transition:all .35s"></div>
+    <div style="position:absolute;left:88px;top:110px;width:32px;height:9px;border-radius:5px;background:{{ f.brow.bg }};transform:{{ f.brow.tf }};box-shadow:{{ f.brow.sh }};transition:all .35s"></div>
+    <div style="position:absolute;left:140px;top:110px;width:32px;height:9px;border-radius:5px;background:{{ f.brow.bg }};transform:{{ f.brow.tf }};box-shadow:{{ f.brow.sh }};transition:all .35s"></div>
+    <div style="position:absolute;left:95px;top:128px;width:18px;height:20px;border-radius:50%;background:{{ f.eye.bg }};transform:{{ f.eye.tf }};box-shadow:{{ f.eye.sh }};transition:all .35s"></div>
+    <div style="position:absolute;left:147px;top:128px;width:18px;height:20px;border-radius:50%;background:{{ f.eye.bg }};transform:{{ f.eye.tf }};box-shadow:{{ f.eye.sh }};transition:all .35s"></div>
+    <div style="position:absolute;left:121px;top:148px;width:18px;height:26px;border-radius:50%;background:{{ f.nose.bg }};transform:{{ f.nose.tf }};box-shadow:{{ f.nose.sh }};transition:all .35s"></div>
+    <div style="position:absolute;left:106px;top:172px;width:48px;height:22px;border-radius:0 0 26px 26px;border-bottom:5px solid oklch(0.6 0.1 20);box-sizing:border-box"></div>
+  </div>
+  <div style="position:absolute;left:440px;top:290px;width:380px;display:flex;flex-wrap:wrap;justify-content:center;column-gap:7px;row-gap:0px">
+    <sc-for list="{{ words }}" as="w" hint-placeholder-count="7">
+      <div style="font-size:23px;font-weight:{{ w.wt }};line-height:1.35;opacity:{{ w.op }};color:{{ w.col }};transition:opacity .3s,color .3s">{{ w.t }}</div>
+    </sc-for>
+  </div>
+</div>
+</sc-if>
+
+<sc-if value="{{ inGame }}" hint-placeholder-val="{{ false }}">
+  <div style="position:absolute;left:16px;right:16px;top:12px;height:56px;display:flex;align-items:center;gap:10px;z-index:30">
+    <div onClick="{{ goBack }}" style="flex:none;width:52px;height:52px;border-radius:50%;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 3px 0 rgba(60,50,90,.12);"><div style="width:0;height:0;border-left:14px solid transparent;border-right:14px solid transparent;border-bottom:12px solid oklch(0.34 0.04 285)"></div><div style="width:18px;height:12px;background:oklch(0.34 0.04 285);border-radius:0 0 3px 3px"></div></div>
+    <div onClick="{{ replay }}" style="flex:1;min-width:0;min-height:52px;display:flex;align-items:center;gap:10px;padding:4px 18px 4px 12px;border-radius:26px;background:rgba(255,255,255,.92);box-shadow:0 3px 0 rgba(60,50,90,.1);box-sizing:border-box;cursor:pointer">
+      <div style="flex:none;position:relative;width:40px;height:32px"><div style="position:absolute;left:0px;top:0px;width:20px;height:18px;border-radius:50%;background:oklch(0.88 0.11 92)"></div><div style="position:absolute;left:4px;top:15px;width:16px;height:15px;border-radius:50%;background:oklch(0.86 0.07 330)"></div><div style="position:absolute;left:20px;top:0px;width:20px;height:18px;border-radius:50%;background:oklch(0.88 0.11 92)"></div><div style="position:absolute;left:20px;top:15px;width:16px;height:15px;border-radius:50%;background:oklch(0.86 0.07 330)"></div><div style="position:absolute;left:18px;top:1px;width:4px;height:29px;border-radius:2px;background:oklch(0.34 0.04 285)"></div></div>
+      <div style="flex:1;min-width:0;font-size:15px;font-weight:600;line-height:1.25;text-wrap:pretty">{{ msg }}</div>
+    </div>
+    <div style="flex:none;height:32px;padding:0 12px;border-radius:16px;background:rgba(255,255,255,.92);box-shadow:0 3px 0 rgba(60,50,90,.1);font-size:13px;font-weight:700;display:flex;align-items:center;white-space:nowrap">{{ chip }}</div>
+    <div style="flex:none;display:flex;gap:6px;padding:0 6px">
+      <sc-for list="{{ dots }}" as="d" hint-placeholder-count="5"><div style="width:16px;height:16px;border-radius:50%;background:{{ d.bg }};border:3px solid #fff;box-sizing:border-box;transition:background .4s"></div></sc-for>
+    </div>
+  </div>
+</sc-if>
+
+<sc-if value="{{ hint }}" hint-placeholder-val="{{ false }}">
+  <div style="position:absolute;left:{{ hx }}px;top:{{ hy }}px;width:64px;height:54px;z-index:60;pointer-events:none;transition:left 1.3s cubic-bezier(.4,.1,.3,1),top 1.3s cubic-bezier(.4,.6,.3,1)">
+    <div style="position:absolute;left:0px;top:0px;width:32px;height:54px;transform-origin:100% 50%;animation:tbFlutter .35s ease-in-out infinite">
+      <div style="position:absolute;left:0px;top:0px;width:32px;height:28px;border-radius:50%;background:oklch(0.88 0.11 92);border:3px solid #fff;box-sizing:border-box"></div>
+      <div style="position:absolute;left:6px;top:24px;width:26px;height:24px;border-radius:50%;background:oklch(0.86 0.07 330);border:3px solid #fff;box-sizing:border-box"></div>
+    </div>
+    <div style="position:absolute;left:32px;top:0px;width:32px;height:54px;transform-origin:0% 50%;animation:tbFlutter .35s ease-in-out infinite">
+      <div style="position:absolute;left:0px;top:0px;width:32px;height:28px;border-radius:50%;background:oklch(0.88 0.11 92);border:3px solid #fff;box-sizing:border-box"></div>
+      <div style="position:absolute;left:0px;top:24px;width:26px;height:24px;border-radius:50%;background:oklch(0.86 0.07 330);border:3px solid #fff;box-sizing:border-box"></div>
+    </div>
+    <div style="position:absolute;left:29px;top:4px;width:6px;height:44px;border-radius:3px;background:oklch(0.34 0.04 285)"></div>
+  </div>
+</sc-if>
+
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;voice&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;hintAfter&quot;:{&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:2,&quot;min&quot;:1,&quot;max&quot;:4,&quot;tsType&quot;:&quot;number&quot;},&quot;showFrame&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;},&quot;unlockAll&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;}}">
+/* ---------- Renk paleti (mevcut tasarım diliyle aynı) ---------- */
+const G = {
+  w: '#fff', ink: 'oklch(0.34 0.04 285)',
+  cloudSh: 'oklch(0.9 0.03 235)',
+  sun: 'oklch(0.88 0.12 85)', sunHalo: 'oklch(0.94 0.07 90)',
+  water: 'oklch(0.78 0.1 235)', waterD: 'oklch(0.7 0.11 235)',
+  stone: 'oklch(0.8 0.015 280)', stoneD: 'oklch(0.74 0.015 280)',
+  soil: 'oklch(0.66 0.07 55)', soilD: 'oklch(0.56 0.07 50)',
+  bark: 'oklch(0.62 0.06 55)', barkD: 'oklch(0.52 0.05 50)',
+  stem: 'oklch(0.7 0.11 145)', leaf: 'oklch(0.78 0.12 145)', leafD: 'oklch(0.68 0.12 145)',
+  dry: 'oklch(0.8 0.12 60)', dryD: 'oklch(0.72 0.13 55)',
+  red: 'oklch(0.76 0.12 20)', redD: 'oklch(0.7 0.13 20)', cherry: 'oklch(0.62 0.17 22)',
+  pink: 'oklch(0.86 0.08 350)', pinkD: 'oklch(0.8 0.09 5)',
+  yellow: 'oklch(0.88 0.11 92)', yellowD: 'oklch(0.82 0.12 85)',
+  orange: 'oklch(0.8 0.12 60)', orangeD: 'oklch(0.74 0.13 55)',
+  green: 'oklch(0.8 0.09 150)', lime: 'oklch(0.84 0.12 110)',
+  lilac: 'oklch(0.86 0.07 330)', lilacD: 'oklch(0.8 0.08 330)',
+  purple: 'oklch(0.72 0.09 300)', purpleL: 'oklch(0.84 0.06 300)',
+  blue: 'oklch(0.8 0.09 235)', blueD: 'oklch(0.72 0.1 235)',
+  cream: 'oklch(0.96 0.03 80)', creamD: 'oklch(0.9 0.04 75)',
+  skin: 'oklch(0.89 0.055 60)', skinD: 'oklch(0.82 0.07 50)',
+  wool: 'oklch(0.97 0.012 90)', grey: 'oklch(0.86 0.012 280)',
+  fish: 'oklch(0.8 0.1 215)', fishD: 'oklch(0.72 0.11 215)'
+};
+
+/* ---------- Parça yardımcıları: her nesne 100x100 kutuda çizilir ---------- */
+function c(l, t, w, h, bg, x) { return Object.assign({ l: l, t: t, w: w, h: h, r: '50%', bg: bg }, x || {}); }
+function b(l, t, w, h, r, bg, x) {
+  return Object.assign({ l: l, t: t, w: w, h: h, r: (typeof r === 'number' ? r + 'px' : r), bg: bg }, x || {});
+}
+function ring(n, cx, cy, rad, sz, bg, x) {
+  const out = [];
+  for (let i = 0; i < n; i++) {
+    const a = i / n * Math.PI * 2 - Math.PI / 2;
+    out.push(c(Math.round(cx + rad * Math.cos(a) - sz / 2), Math.round(cy + rad * Math.sin(a) - sz / 2), sz, sz, bg, x));
+  }
+  return out;
+}
+const RAIN = 'tbRain .9s linear infinite';
+
+/* ---------- Nesne kütüphanesi ---------- */
+const A = {};
+
+/* gök ve hava */
+A.cloud = [c(6, 30, 32, 32, G.w), c(28, 12, 46, 46, G.w), c(62, 30, 34, 34, G.w),
+  b(4, 44, 92, 24, 12, G.w, { sh: '0 5px 0 ' + G.cloudSh })];
+A.rain = A.cloud.concat([
+  b(22, 68, 7, 14, 4, G.waterD, { an: RAIN }),
+  b(46, 68, 7, 14, 4, G.waterD, { an: 'tbRain .9s linear .3s infinite' }),
+  b(70, 68, 7, 14, 4, G.waterD, { an: 'tbRain .9s linear .6s infinite' })]);
+A.sun = [c(20, 20, 60, 60, G.sun, { sh: '0 0 0 10px ' + G.sunHalo })];
+A.moon = [c(18, 18, 60, 60, 'oklch(0.93 0.07 95)', { sh: 'inset -16px 6px 0 oklch(0.88 0.03 250)' }),
+  c(80, 10, 12, 12, G.yellow), c(6, 72, 10, 10, G.yellow)];
+A.star = [b(28, 28, 44, 44, 12, G.yellow, { tf: 'rotate(45deg)' }), b(28, 28, 44, 44, 12, G.yellow),
+  c(40, 40, 20, 20, 'oklch(0.94 0.08 95)')];
+A.snow = [b(46, 12, 8, 76, 4, G.w, { sh: '0 0 0 2px oklch(0.88 0.04 240)' }),
+  b(46, 12, 8, 76, 4, G.w, { tf: 'rotate(60deg)', sh: '0 0 0 2px oklch(0.88 0.04 240)' }),
+  b(46, 12, 8, 76, 4, G.w, { tf: 'rotate(-60deg)', sh: '0 0 0 2px oklch(0.88 0.04 240)' }),
+  c(36, 36, 28, 28, G.w)];
+A.wind = [b(10, 26, 72, 11, 6, 'oklch(0.9 0.035 235)'), b(26, 46, 62, 11, 6, 'oklch(0.86 0.045 235)'),
+  b(16, 66, 48, 11, 6, 'oklch(0.9 0.035 235)'), c(66, 60, 22, 22, 'oklch(0.86 0.045 235)')];
+A.rainbow = [b(2, 30, 96, 50, '50px 50px 0 0', G.red), b(10, 38, 80, 42, '42px 42px 0 0', G.orange),
+  b(18, 46, 64, 34, '34px 34px 0 0', G.yellow), b(26, 54, 48, 26, '26px 26px 0 0', G.leaf),
+  b(34, 62, 32, 18, '18px 18px 0 0', G.blue), b(42, 70, 16, 10, '10px 10px 0 0', G.purple)];
+A.night = [c(14, 14, 68, 68, 'oklch(0.52 0.07 275)'), c(34, 30, 14, 14, G.yellow),
+  c(58, 44, 10, 10, G.yellow), c(42, 60, 8, 8, G.yellow), c(62, 24, 7, 7, G.w)];
+
+/* su ve toprak */
+A.drop = [c(26, 34, 48, 48, G.water), b(42, 12, 16, 32, 8, G.water),
+  c(38, 48, 14, 14, 'rgba(255,255,255,.6)')];
+A.bowl = [b(12, 40, 76, 10, 5, 'oklch(0.88 0.02 250)'), b(18, 46, 64, 36, '8px 8px 34px 34px', G.cream),
+  b(22, 48, 56, 14, 7, G.water)];
+A.soil = [b(8, 52, 84, 36, 16, G.soil), c(22, 58, 11, 11, G.soilD), c(48, 68, 13, 13, G.soilD),
+  c(68, 58, 10, 10, G.soilD)];
+A.stone = [b(14, 36, 72, 46, '50% 50% 44% 44%', G.stone, { sh: 'inset -8px -6px 0 ' + G.stoneD })];
+A.nest = [b(6, 40, 88, 14, 7, 'oklch(0.72 0.06 60)'), b(10, 46, 80, 40, '10px 10px 40px 40px', G.bark),
+  c(28, 38, 20, 22, G.cream), c(50, 38, 20, 22, G.cream),
+  b(14, 54, 72, 10, 5, 'oklch(0.56 0.06 55)', { tf: 'rotate(-6deg)' })];
+
+/* bitkiler */
+A.seed = [b(6, 78, 88, 12, 6, G.soil), c(36, 40, 28, 36, 'oklch(0.72 0.07 60)',
+  { tf: 'rotate(-12deg)', sh: 'inset -5px -4px 0 oklch(0.62 0.07 55)' })];
+A.sprout = [b(6, 78, 88, 12, 6, G.soil), b(47, 38, 7, 42, 4, G.stem),
+  c(26, 34, 28, 18, G.leaf, { tf: 'rotate(-24deg)' }), c(48, 28, 28, 18, G.leaf, { tf: 'rotate(24deg)' })];
+A.flower = [b(48, 50, 7, 42, 4, G.stem), c(28, 62, 24, 13, G.leaf, { tf: 'rotate(-24deg)' })]
+  .concat(ring(5, 50, 30, 17, 24, G.pink)).concat([c(38, 18, 24, 24, G.yellow)]);
+A.flowerBud = [b(48, 50, 7, 42, 4, G.stem), c(28, 62, 24, 13, G.leaf, { tf: 'rotate(-24deg)' }),
+  b(38, 16, 24, 38, '12px 12px 10px 10px', 'oklch(0.84 0.07 145)'), c(42, 12, 16, 16, G.leafD)];
+A.tulip = [b(48, 48, 7, 44, 4, G.stem), c(22, 62, 26, 14, G.leaf, { tf: 'rotate(-20deg)' }),
+  b(28, 22, 44, 38, '22px 22px 20px 20px', G.red), b(26, 12, 15, 26, 8, G.redD),
+  b(59, 12, 15, 26, 8, G.redD), b(42, 8, 16, 24, 8, G.red)];
+A.sunflower = [b(47, 58, 7, 36, 4, G.stem), c(22, 66, 26, 14, G.leaf, { tf: 'rotate(-20deg)' })]
+  .concat(ring(9, 50, 38, 25, 22, G.yellow)).concat([c(34, 22, 32, 32, 'oklch(0.5 0.07 55)')]);
+A.tree = [b(42, 54, 16, 42, 5, G.bark), c(4, 24, 38, 38, G.leaf), c(58, 24, 38, 38, G.leaf),
+  c(14, 2, 72, 66, G.leaf)];
+A.treeBare = [b(44, 46, 14, 50, 5, G.bark), b(22, 28, 32, 9, 5, G.bark, { tf: 'rotate(-35deg)' }),
+  b(48, 26, 32, 9, 5, G.bark, { tf: 'rotate(35deg)' }), b(30, 12, 26, 9, 5, G.bark, { tf: 'rotate(-18deg)' }),
+  b(48, 10, 26, 9, 5, G.bark, { tf: 'rotate(22deg)' })];
+A.treeSnow = [b(42, 54, 16, 42, 5, G.bark), c(4, 24, 38, 38, 'oklch(0.72 0.06 150)'),
+  c(58, 24, 38, 38, 'oklch(0.72 0.06 150)'), c(14, 2, 72, 66, 'oklch(0.76 0.05 150)'),
+  c(18, 0, 64, 34, G.w), c(2, 22, 36, 20, G.w), c(60, 22, 36, 20, G.w)];
+A.leaf = [c(16, 30, 66, 42, G.leaf, { tf: 'rotate(-20deg)' }),
+  b(22, 48, 58, 5, 3, G.leafD, { tf: 'rotate(-20deg)' }), b(72, 56, 18, 6, 3, G.stem, { tf: 'rotate(20deg)' })];
+A.leafDry = [c(16, 30, 66, 42, G.dry, { tf: 'rotate(-20deg)' }),
+  b(22, 48, 58, 5, 3, G.dryD, { tf: 'rotate(-20deg)' }), b(72, 56, 18, 6, 3, 'oklch(0.6 0.07 55)', { tf: 'rotate(20deg)' })];
+A.grass = [b(14, 46, 9, 46, 5, G.leaf, { tf: 'rotate(-14deg)' }), b(30, 34, 9, 58, 5, G.leafD),
+  b(46, 42, 9, 50, 5, G.leaf, { tf: 'rotate(10deg)' }), b(62, 32, 9, 60, 5, G.leafD),
+  b(76, 48, 9, 44, 5, G.leaf, { tf: 'rotate(16deg)' })];
+A.mushroom = [b(36, 46, 28, 50, '10px 10px 14px 14px', G.cream), b(8, 12, 84, 48, '42px 42px 12px 12px', G.red),
+  c(26, 24, 14, 14, G.w), c(56, 30, 11, 11, G.w)];
+A.acorn = [b(26, 40, 48, 46, '10px 10px 26px 26px', 'oklch(0.76 0.08 60)'),
+  b(22, 26, 56, 20, 10, 'oklch(0.58 0.06 55)'), b(46, 16, 8, 12, 4, 'oklch(0.5 0.05 55)')];
+A.wheat = [b(47, 44, 6, 50, 3, 'oklch(0.84 0.1 85)'),
+  c(32, 14, 19, 17, G.yellowD, { tf: 'rotate(-30deg)' }), c(49, 14, 19, 17, G.yellowD, { tf: 'rotate(30deg)' }),
+  c(30, 26, 19, 17, G.yellowD, { tf: 'rotate(-30deg)' }), c(51, 26, 19, 17, G.yellowD, { tf: 'rotate(30deg)' }),
+  c(30, 38, 19, 17, G.yellowD, { tf: 'rotate(-30deg)' }), c(51, 38, 19, 17, G.yellowD, { tf: 'rotate(30deg)' }),
+  c(42, 4, 16, 16, G.yellowD)];
+A.pinecone = [b(34, 24, 32, 62, '16px 16px 18px 18px', 'oklch(0.6 0.06 55)'),
+  c(26, 34, 22, 16, 'oklch(0.7 0.06 58)'), c(52, 34, 22, 16, 'oklch(0.7 0.06 58)'),
+  c(26, 50, 22, 16, 'oklch(0.7 0.06 58)'), c(52, 50, 22, 16, 'oklch(0.7 0.06 58)'),
+  c(38, 64, 24, 16, 'oklch(0.7 0.06 58)')];
+
+/* meyveler */
+A.apple = [c(16, 26, 68, 66, G.red, { sh: 'inset -10px -8px 0 ' + G.redD }),
+  b(47, 12, 6, 20, 3, 'oklch(0.5 0.06 60)'), c(53, 8, 28, 15, G.leaf, { tf: 'rotate(-20deg)' })];
+A.cherry = [b(30, 18, 5, 32, 3, G.stem, { tf: 'rotate(-14deg)' }), b(62, 22, 5, 30, 3, G.stem, { tf: 'rotate(12deg)' }),
+  c(46, 8, 26, 13, G.leaf, { tf: 'rotate(-18deg)' }), c(12, 46, 36, 36, G.cherry),
+  c(52, 52, 32, 32, 'oklch(0.58 0.18 18)')];
+A.grape = [b(46, 2, 6, 16, 3, 'oklch(0.5 0.05 55)'), c(52, 4, 30, 16, G.leaf, { tf: 'rotate(-20deg)' }),
+  c(18, 26, 26, 26, G.purple), c(42, 26, 26, 26, G.purpleL), c(66, 28, 24, 24, G.purple),
+  c(30, 48, 26, 26, G.purpleL), c(54, 48, 26, 26, G.purple), c(42, 68, 24, 24, G.purpleL)];
+A.orange = [c(14, 24, 72, 72, G.orange, { sh: 'inset -10px -8px 0 ' + G.orangeD }),
+  c(52, 12, 26, 15, G.leaf, { tf: 'rotate(-20deg)' })];
+A.strawberry = [b(24, 30, 52, 56, '26px 26px 24px 24px / 22px 22px 46px 46px', 'oklch(0.66 0.17 22)'),
+  b(22, 22, 56, 16, 8, G.leaf), b(44, 14, 12, 14, 6, G.leafD),
+  c(36, 46, 7, 7, G.cream), c(56, 52, 7, 7, G.cream), c(44, 64, 7, 7, G.cream)];
+A.watermelon = [b(8, 30, 84, 46, '0 0 46px 46px', G.leafD), b(13, 30, 74, 40, '0 0 40px 40px', G.w),
+  b(17, 30, 66, 35, '0 0 35px 35px', 'oklch(0.66 0.17 22)'), c(36, 42, 7, 9, G.ink), c(54, 46, 7, 9, G.ink)];
+A.pear = [c(26, 40, 48, 50, G.lime), c(34, 20, 32, 32, G.lime), b(48, 10, 5, 16, 3, 'oklch(0.5 0.05 55)'),
+  c(54, 8, 24, 12, G.leaf, { tf: 'rotate(-20deg)' })];
+A.lemon = [c(16, 32, 68, 52, 'oklch(0.9 0.13 98)', { tf: 'rotate(-12deg)', sh: 'inset -8px -6px 0 oklch(0.84 0.14 95)' }),
+  b(78, 36, 12, 9, 5, 'oklch(0.8 0.12 95)')];
+A.fig = [c(20, 32, 60, 56, 'oklch(0.58 0.09 320)', { sh: 'inset -8px -6px 0 oklch(0.5 0.1 318)' }),
+  b(46, 18, 7, 18, 4, G.stem), c(50, 14, 26, 13, G.leaf, { tf: 'rotate(-22deg)' })];
+
+/* hayvanlar */
+A.bird = [b(8, 40, 24, 13, 7, G.blueD, { tf: 'rotate(-14deg)' }), c(22, 34, 54, 46, G.blue),
+  c(54, 18, 32, 32, G.blue), b(80, 30, 15, 11, '2px 7px 7px 2px', G.orange), c(70, 26, 8, 8, G.ink),
+  c(30, 44, 30, 20, G.blueD, { tf: 'rotate(-10deg)' }), b(38, 76, 5, 15, 3, G.orange), b(54, 76, 5, 15, 3, G.orange)];
+A.chick = [c(20, 38, 58, 50, G.yellow), c(44, 14, 40, 40, G.yellow),
+  b(78, 30, 13, 10, '2px 6px 6px 2px', G.orange), c(64, 24, 7, 7, G.ink),
+  c(28, 50, 26, 18, G.yellowD), b(36, 84, 5, 13, 3, G.orange), b(54, 84, 5, 13, 3, G.orange)];
+A.egg = [c(20, 80, 60, 15, 'oklch(0.86 0.06 80)'),
+  b(26, 8, 48, 78, '50% 50% 46% 46% / 58% 58% 42% 42%', G.cream, { sh: 'inset -10px -8px 0 ' + G.creamD })];
+A.eggCrack = [c(20, 80, 60, 15, 'oklch(0.86 0.06 80)'),
+  b(26, 36, 48, 50, '10px 10px 46px 46px / 10px 10px 42px 42px', G.cream, { sh: 'inset -10px -8px 0 ' + G.creamD }),
+  b(24, 24, 52, 18, '26px 26px 4px 4px', G.cream, { tf: 'rotate(-8deg)' }),
+  c(42, 44, 18, 18, G.yellow)];
+A.butterfly = [c(4, 20, 44, 40, G.lilac, { bd: '4px solid #fff' }), c(12, 54, 38, 34, G.yellow, { bd: '4px solid #fff' }),
+  c(52, 20, 44, 40, G.lilac, { bd: '4px solid #fff' }), c(50, 54, 38, 34, G.yellow, { bd: '4px solid #fff' }),
+  b(45, 18, 10, 72, 5, G.ink), b(36, 6, 4, 16, 2, G.ink, { tf: 'rotate(-25deg)' }),
+  b(60, 6, 4, 16, 2, G.ink, { tf: 'rotate(25deg)' })];
+A.bee = [c(26, 16, 30, 22, 'rgba(255,255,255,.85)', { bd: '2px solid oklch(0.86 0.02 250)' }),
+  c(48, 14, 28, 20, 'rgba(255,255,255,.85)', { bd: '2px solid oklch(0.86 0.02 250)' }),
+  c(20, 34, 56, 46, G.yellow), b(36, 36, 10, 42, 5, G.ink), b(54, 38, 10, 38, 5, G.ink),
+  c(66, 38, 26, 26, G.ink), c(80, 44, 8, 8, G.w)];
+A.honeycomb = [c(36, 8, 28, 28, G.yellowD, { bd: '3px solid #fff' }), c(10, 24, 28, 28, G.yellowD, { bd: '3px solid #fff' }),
+  c(62, 24, 28, 28, G.yellowD, { bd: '3px solid #fff' }), c(36, 40, 28, 28, G.yellow, { bd: '3px solid #fff' }),
+  c(10, 56, 28, 28, G.yellowD, { bd: '3px solid #fff' }), c(62, 56, 28, 28, G.yellowD, { bd: '3px solid #fff' }),
+  c(36, 72, 28, 28, G.yellowD, { bd: '3px solid #fff' })];
+A.ant = [b(22, 64, 6, 20, 3, 'oklch(0.4 0.05 40)', { tf: 'rotate(22deg)' }),
+  b(48, 64, 6, 20, 3, 'oklch(0.4 0.05 40)'), b(70, 64, 6, 20, 3, 'oklch(0.4 0.05 40)', { tf: 'rotate(-22deg)' }),
+  c(10, 44, 24, 24, 'oklch(0.45 0.05 40)'), c(34, 40, 28, 28, 'oklch(0.45 0.05 40)'),
+  c(62, 42, 26, 26, 'oklch(0.45 0.05 40)'), b(80, 26, 4, 16, 2, 'oklch(0.45 0.05 40)', { tf: 'rotate(28deg)' }),
+  c(78, 48, 7, 7, G.w)];
+A.fish = [b(2, 42, 26, 22, 11, G.fishD, { tf: 'rotate(-18deg)' }), c(16, 32, 60, 44, G.fish),
+  c(36, 24, 26, 14, G.fishD), c(62, 42, 10, 10, G.ink), c(84, 20, 11, 11, 'rgba(255,255,255,.85)')];
+A.lamb = ring(6, 44, 56, 20, 30, G.wool).concat([c(60, 22, 32, 32, 'oklch(0.9 0.025 60)'),
+  c(84, 28, 15, 11, 'oklch(0.82 0.035 50)'), c(76, 32, 7, 7, G.ink),
+  b(32, 78, 9, 20, 4, 'oklch(0.8 0.03 55)'), b(56, 78, 9, 20, 4, 'oklch(0.8 0.03 55)')]);
+A.cat = [b(74, 50, 26, 10, 5, 'oklch(0.78 0.08 55)', { tf: 'rotate(-30deg)' }),
+  c(18, 44, 62, 46, 'oklch(0.82 0.07 60)'),
+  b(32, 8, 17, 18, '9px 9px 0 0', 'oklch(0.78 0.08 55)', { tf: 'rotate(-14deg)' }),
+  b(56, 8, 17, 18, '9px 9px 0 0', 'oklch(0.78 0.08 55)', { tf: 'rotate(14deg)' }),
+  c(31, 16, 42, 40, 'oklch(0.86 0.065 60)'), c(42, 30, 8, 9, G.ink), c(56, 30, 8, 9, G.ink),
+  c(48, 40, 10, 7, G.pinkD)];
+A.snail = [b(8, 64, 78, 22, 11, 'oklch(0.88 0.05 100)'), c(66, 50, 22, 22, 'oklch(0.88 0.05 100)'),
+  b(80, 38, 4, 14, 2, G.ink, { tf: 'rotate(18deg)' }), c(20, 22, 54, 54, 'oklch(0.78 0.1 60)'),
+  c(30, 32, 34, 34, 'oklch(0.88 0.07 62)'), c(39, 41, 16, 16, 'oklch(0.78 0.1 60)')];
+A.ladybug = [c(32, 12, 34, 28, G.ink), c(16, 26, 68, 62, 'oklch(0.62 0.18 25)'),
+  b(47, 30, 6, 56, 3, G.ink), c(24, 44, 15, 15, G.ink), c(60, 44, 15, 15, G.ink),
+  c(34, 64, 13, 13, G.ink), c(53, 64, 13, 13, G.ink)];
+A.caterpillar = [c(2, 50, 24, 24, G.leaf), c(20, 46, 28, 28, G.leafD), c(42, 48, 26, 26, G.leaf),
+  c(62, 42, 30, 30, G.leafD), c(80, 50, 8, 8, G.ink),
+  b(70, 26, 4, 16, 2, G.ink, { tf: 'rotate(-20deg)' }), b(84, 26, 4, 16, 2, G.ink, { tf: 'rotate(20deg)' })];
+A.feather = [b(32, 8, 34, 78, '17px 17px 17px 17px / 42px 42px 42px 42px', 'oklch(0.84 0.07 235)', { tf: 'rotate(12deg)' }),
+  b(47, 10, 5, 80, 3, 'oklch(0.7 0.08 235)', { tf: 'rotate(12deg)' })];
+A.web = [c(14, 14, 72, 72, 'rgba(255,255,255,.5)', { bd: '3px solid oklch(0.84 0.02 250)' }),
+  c(28, 28, 44, 44, 'transparent', { bd: '3px solid oklch(0.84 0.02 250)' }),
+  c(42, 42, 16, 16, 'transparent', { bd: '3px solid oklch(0.84 0.02 250)' }),
+  b(47, 10, 6, 80, 3, 'oklch(0.86 0.02 250)'), b(47, 10, 6, 80, 3, 'oklch(0.86 0.02 250)', { tf: 'rotate(60deg)' }),
+  b(47, 10, 6, 80, 3, 'oklch(0.86 0.02 250)', { tf: 'rotate(-60deg)' })];
+A.spiderling = [c(30, 34, 40, 36, 'oklch(0.48 0.05 300)'), c(38, 22, 24, 22, 'oklch(0.52 0.05 300)'),
+  b(14, 40, 20, 6, 3, 'oklch(0.48 0.05 300)', { tf: 'rotate(24deg)' }),
+  b(66, 40, 20, 6, 3, 'oklch(0.48 0.05 300)', { tf: 'rotate(-24deg)' }),
+  b(14, 56, 20, 6, 3, 'oklch(0.48 0.05 300)', { tf: 'rotate(-18deg)' }),
+  b(66, 56, 20, 6, 3, 'oklch(0.48 0.05 300)', { tf: 'rotate(18deg)' }), c(44, 28, 6, 6, G.w)];
+
+/* insan, nimet ve ev */
+A.baby = [c(26, 10, 48, 48, G.skin), c(40, 4, 22, 14, 'oklch(0.6 0.07 50)'),
+  c(28, 36, 15, 11, 'oklch(0.84 0.1 25)'), c(58, 36, 15, 11, 'oklch(0.84 0.1 25)'),
+  c(38, 28, 8, 8, G.ink), c(54, 28, 8, 8, G.ink), b(24, 56, 52, 36, '18px 18px 14px 14px', G.pinkD)];
+A.hand = [b(26, 14, 11, 30, 6, 'oklch(0.9 0.05 55)'), b(40, 8, 11, 36, 6, 'oklch(0.9 0.05 55)'),
+  b(54, 10, 11, 34, 6, 'oklch(0.9 0.05 55)'), b(68, 18, 11, 28, 6, 'oklch(0.9 0.05 55)'),
+  b(24, 38, 52, 48, '14px 14px 20px 20px', G.skin),
+  b(12, 42, 18, 12, 6, 'oklch(0.9 0.05 55)', { tf: 'rotate(-22deg)' })];
+A.eye = [c(8, 26, 84, 46, G.w, { bd: '4px solid ' + G.ink }), c(34, 34, 30, 30, 'oklch(0.6 0.1 235)'),
+  c(42, 42, 14, 14, G.ink)];
+A.ear = [c(24, 12, 46, 70, 'oklch(0.88 0.06 55)'), c(36, 28, 26, 36, G.skinD), c(44, 40, 13, 17, 'oklch(0.76 0.07 45)')];
+A.milk = [b(22, 20, 56, 12, 6, 'oklch(0.94 0.012 250)'),
+  b(26, 26, 48, 62, '8px 8px 18px 18px', 'rgba(255,255,255,.75)', { bd: '3px solid oklch(0.86 0.03 250)' }),
+  b(31, 42, 38, 42, '4px 4px 14px 14px', G.w)];
+A.bread = [b(16, 26, 68, 22, 11, 'oklch(0.86 0.08 75)'), b(12, 34, 76, 46, '22px 22px 14px 14px', 'oklch(0.79 0.09 70)'),
+  b(28, 40, 8, 26, 4, 'oklch(0.71 0.09 65)', { tf: 'rotate(20deg)' }),
+  b(46, 40, 8, 26, 4, 'oklch(0.71 0.09 65)', { tf: 'rotate(20deg)' }),
+  b(64, 40, 8, 26, 4, 'oklch(0.71 0.09 65)', { tf: 'rotate(20deg)' })];
+A.honeyJar = [b(16, 20, 68, 16, 8, 'oklch(0.72 0.1 60)'), b(20, 32, 60, 56, '10px 10px 18px 18px', 'oklch(0.86 0.12 80)'),
+  b(32, 50, 36, 22, 6, 'rgba(255,255,255,.85)'), c(42, 54, 16, 14, G.yellowD)];
+A.house = [b(14, 44, 72, 46, '6px 6px 10px 10px', G.cream),
+  b(8, 22, 84, 26, '14px 14px 6px 6px', G.red), b(40, 60, 22, 30, '6px 6px 0 0', G.bark),
+  b(22, 54, 16, 16, 4, G.blue)];
+A.cradle = [b(10, 40, 80, 36, '8px 8px 40px 40px', 'oklch(0.86 0.06 60)'),
+  b(6, 34, 88, 12, 6, 'oklch(0.76 0.07 58)'), c(34, 26, 32, 20, G.pink),
+  b(20, 76, 60, 10, 5, 'oklch(0.7 0.07 55)')];
+A.gift = [b(14, 36, 72, 52, 8, G.lilac), b(44, 36, 12, 52, 2, G.pinkD),
+  b(10, 28, 80, 14, 7, G.purpleL), c(30, 16, 24, 20, G.pinkD), c(46, 16, 24, 20, G.pinkD)];
+A.heart = [c(14, 22, 42, 42, G.pinkD), c(44, 22, 42, 42, G.pinkD),
+  b(22, 40, 56, 40, '0 0 28px 28px', G.pinkD, { tf: 'rotate(0deg)' })];
+
+/* ---------- Boya renkleri (5. etkinlik) ---------- */
+const PAINT = {
+  pink: { c: G.pink, n: 'pembe' }, green: { c: G.leaf, n: 'yeşil' }, orange: { c: G.orange, n: 'turuncu' },
+  white: { c: G.w, n: 'beyaz' }, red: { c: G.red, n: 'kırmızı' }, yellow: { c: G.yellow, n: 'sarı' },
+  blue: { c: G.blue, n: 'mavi' }, brown: { c: G.bark, n: 'kahverengi' }, purple: { c: G.purple, n: 'mor' },
+  grey: { c: 'oklch(0.76 0.015 280)', n: 'gri' }, black: { c: 'oklch(0.42 0.02 285)', n: 'siyah' },
+  cream: { c: G.cream, n: 'krem' }, lime: { c: G.lime, n: 'fıstık yeşili' }, gold: { c: 'oklch(0.86 0.13 88)', n: 'altın sarısı' }
+};
+
+/* ---------- Esma-i Hüsna kartları (3. etkinlik) ---------- */
+const ESMA = {
+  rezzak: { n: 'Rezzâk', m: 'Rızık veren', bg: 'oklch(0.92 0.08 92)', ic: 'bread' },
+  sani: { n: 'Sâni', m: 'Sanatla yapan', bg: 'oklch(0.9 0.05 300)', ic: 'butterfly' },
+  hafiz: { n: 'Hafîz', m: 'Koruyan', bg: 'oklch(0.9 0.05 235)', ic: 'egg' },
+  rahim: { n: 'Rahîm', m: 'Çok şefkatli', bg: 'oklch(0.92 0.05 350)', ic: 'heart' },
+  musavvir: { n: 'Musavvir', m: 'Şekil veren', bg: 'oklch(0.91 0.05 150)', ic: 'leaf' },
+  safi: { n: 'Şâfî', m: 'Şifa veren', bg: 'oklch(0.93 0.05 190)', ic: 'drop' },
+  muhyi: { n: 'Muhyî', m: 'Hayat veren', bg: 'oklch(0.92 0.07 130)', ic: 'sprout' },
+  munim: { n: 'Mün’im', m: 'Nimet veren', bg: 'oklch(0.93 0.06 70)', ic: 'honeyJar' },
+  kerim: { n: 'Kerîm', m: 'Çok cömert', bg: 'oklch(0.92 0.06 40)', ic: 'gift' },
+  latif: { n: 'Latîf', m: 'İncelikle yapan', bg: 'oklch(0.92 0.045 320)', ic: 'web' },
+  alim: { n: 'Alîm', m: 'Her şeyi bilen', bg: 'oklch(0.91 0.045 260)', ic: 'star' },
+  basir: { n: 'Basîr', m: 'Her şeyi gören', bg: 'oklch(0.91 0.05 215)', ic: 'eye' },
+  semi: { n: 'Semî', m: 'Her şeyi işiten', bg: 'oklch(0.92 0.05 110)', ic: 'ear' },
+  kadir: { n: 'Kadîr', m: 'Her şeye gücü yeten', bg: 'oklch(0.9 0.05 270)', ic: 'tree' },
+  muzeyyin: { n: 'Müzeyyin', m: 'Süsleyen', bg: 'oklch(0.92 0.06 20)', ic: 'flower' },
+  mukaddir: { n: 'Mukaddir', m: 'Ölçüyle yapan', bg: 'oklch(0.91 0.05 90)', ic: 'honeycomb' },
+  halik: { n: 'Hâlık', m: 'Yoktan yaratan', bg: 'oklch(0.9 0.05 180)', ic: 'seed' },
+  mudebbir: { n: 'Müdebbir', m: 'Her işi çekip çeviren', bg: 'oklch(0.91 0.05 240)', ic: 'moon' }
+};
+
+/* ---------- Simetri şekilleri (2. etkinlik) ----------
+   Yarım şekil 150x215 kutuda çizilir; diğer yarı scaleX(-1) ile aynalanır.
+   sp: nokta yerleri (en çok 4), ilk N tanesi kullanılır. */
+const SYM = {
+  bfly: {
+    n: 'kelebek', wing: 'oklch(0.9 0.05 300)', wingD: 'oklch(0.82 0.07 300)',
+    parts: [c(0, 0, 150, 120, 'oklch(0.9 0.05 300)', { bd: '5px solid oklch(0.82 0.07 300)' }),
+      c(40, 112, 110, 95, 'oklch(0.9 0.05 300)', { bd: '5px solid oklch(0.82 0.07 300)' })],
+    sp: [{ x: 21, y: 30, s: 44 }, { x: 91, y: 65, s: 34 }, { x: 62, y: 142, s: 40 }, { x: 100, y: 22, s: 28 }],
+    body: true
+  },
+  wing: {
+    n: 'kuş kanadı', parts: [b(40, 18, 110, 180, '0 55px 55px 0 / 0 90px 90px 0', 'oklch(0.86 0.07 235)', { bd: '5px solid oklch(0.78 0.09 235)' })],
+    sp: [{ x: 52, y: 42, s: 40 }, { x: 62, y: 100, s: 34 }, { x: 56, y: 150, s: 30 }, { x: 100, y: 70, s: 26 }],
+    body: true
+  },
+  leafS: {
+    n: 'yaprak', parts: [b(38, 14, 112, 188, '0 56px 56px 0 / 0 94px 94px 0', 'oklch(0.86 0.08 145)', { bd: '5px solid oklch(0.76 0.1 145)' })],
+    sp: [{ x: 56, y: 44, s: 38 }, { x: 68, y: 100, s: 32 }, { x: 58, y: 152, s: 28 }, { x: 102, y: 74, s: 24 }],
+    body: true
+  },
+  flowerS: {
+    n: 'çiçek', parts: [c(68, 6, 82, 82, 'oklch(0.92 0.05 350)', { bd: '5px solid oklch(0.84 0.07 350)' }),
+      c(54, 76, 86, 76, 'oklch(0.92 0.05 350)', { bd: '5px solid oklch(0.84 0.07 350)' }),
+      c(70, 142, 72, 68, 'oklch(0.92 0.05 350)', { bd: '5px solid oklch(0.84 0.07 350)' })],
+    sp: [{ x: 88, y: 26, s: 40 }, { x: 76, y: 96, s: 36 }, { x: 88, y: 158, s: 32 }, { x: 118, y: 66, s: 24 }],
+    body: false
+  },
+  fishS: {
+    n: 'balık', parts: [b(34, 30, 116, 156, '0 58px 58px 0 / 0 78px 78px 0', 'oklch(0.88 0.06 215)', { bd: '5px solid oklch(0.78 0.09 215)' }),
+      b(8, 86, 34, 46, '18px 0 0 18px', 'oklch(0.82 0.08 215)')],
+    sp: [{ x: 56, y: 60, s: 38 }, { x: 70, y: 112, s: 32 }, { x: 54, y: 150, s: 26 }, { x: 104, y: 86, s: 26 }],
+    body: true
+  },
+  shellS: {
+    n: 'deniz kabuğu', parts: [b(36, 24, 114, 170, '0 57px 24px 0 / 0 86px 48px 0', 'oklch(0.93 0.05 60)', { bd: '5px solid oklch(0.84 0.07 58)' })],
+    sp: [{ x: 54, y: 52, s: 38 }, { x: 66, y: 108, s: 32 }, { x: 52, y: 154, s: 26 }, { x: 102, y: 80, s: 24 }],
+    body: true
+  }
+};
+
+/* ---------- Nesne adları (sesli okuma ve geri bildirim için) ---------- */
+const NAMES = {
+  cloud: 'Bulut', rain: 'Yağmur', sun: 'Güneş', moon: 'Ay', star: 'Yıldız', snow: 'Kar',
+  wind: 'Rüzgâr', rainbow: 'Gökkuşağı', night: 'Gece', drop: 'Su damlası', bowl: 'Su kabı',
+  soil: 'Toprak', stone: 'Taş', nest: 'Yuva', seed: 'Tohum', sprout: 'Filiz', flower: 'Çiçek',
+  flowerBud: 'Gonca', tulip: 'Lale', sunflower: 'Ayçiçeği', tree: 'Ağaç', treeBare: 'Çıplak ağaç',
+  treeSnow: 'Karlı ağaç', leaf: 'Yaprak', leafDry: 'Kuru yaprak', grass: 'Çimen', mushroom: 'Mantar',
+  acorn: 'Palamut', wheat: 'Buğday', pinecone: 'Kozalak', apple: 'Elma', cherry: 'Kiraz',
+  grape: 'Üzüm', orange: 'Portakal', strawberry: 'Çilek', watermelon: 'Karpuz', pear: 'Armut',
+  lemon: 'Limon', fig: 'İncir', bird: 'Kuş', chick: 'Civciv', egg: 'Yumurta', eggCrack: 'Çatlayan yumurta',
+  butterfly: 'Kelebek', bee: 'Arı', honeycomb: 'Petek', ant: 'Karınca', fish: 'Balık', lamb: 'Kuzu',
+  cat: 'Kedi', snail: 'Salyangoz', ladybug: 'Uğur böceği', caterpillar: 'Tırtıl', feather: 'Tüy',
+  web: 'Örümcek ağı', spiderling: 'Örümcek', baby: 'Bebek', hand: 'El', eye: 'Göz', ear: 'Kulak',
+  milk: 'Süt', bread: 'Ekmek', honeyJar: 'Bal', house: 'Ev', cradle: 'Salıncak', gift: 'Hediye',
+  heart: 'Sevgi'
+};
+
+/* =========================================================
+   1. ETKİNLİK — BU KİMİN ESERİ?  (ihtiyaç → ikram → isim)
+   Risale-i Nur yöntemi: ihtiyacın tam zamanında karşılanması,
+   tesadüfle değil, şefkatli bir idare ile olur.
+   Seviye 1: B1-B4 · Seviye 2: B5-B8 · Seviye 3: B9-B10
+   ========================================================= */
+const B1 = [
+  /* --- Bölüm 1 --- */
+  { s: 'flowerBud', s2: 'flower', q: 'Çiçek susamış. Ona kim yardım eder?', nd: 'çiçek şimdi su istiyor', ok: 'rain', op: ['rain', 'sun', 'stone'], d: 'Yağmur yağdı, gonca açtı! Bulutu tam vaktinde gönderen Allah’tır. O Rahîm’dir.', e: 'rahim' },
+  { s: 'chick', q: 'Civciv acıkmış. Ona ne gerek?', nd: 'civciv karnını doyurmak istiyor', ok: 'wheat', op: ['wheat', 'stone', 'snow'], d: 'Küçük civcivin rızkını küçücük gagasına kadar gönderen Allah’tır. O Rezzâk’tır.', e: 'rezzak' },
+  { s: 'lamb', q: 'Kuzu otlamak istiyor. Ona ne gerek?', nd: 'kuzu yemek için çimen arıyor', ok: 'grass', op: ['grass', 'stone', 'drop'], d: 'Kuzunun önüne yumuşak çimeni seren Allah’tır. O Rezzâk’tır.', e: 'rezzak' },
+  { s: 'fish', q: 'Balık nerede yaşar? Ona ne gerek?', nd: 'balık suya muhtaç', ok: 'drop', op: ['drop', 'sun', 'soil'], d: 'Balığı suyun içinde rahatça yaşatan Allah’tır. O Hâlık’tır.', e: 'halik' },
+  { s: 'baby', q: 'Bebek acıkmış. En güzel yemeği hangisi?', nd: 'bebek süt istiyor', ok: 'milk', op: ['milk', 'stone', 'leaf'], d: 'Bebek dünyaya gelmeden sütünü hazırlayan Allah’tır. O Rahîm’dir.', e: 'rahim' },
+  /* --- Bölüm 2 --- */
+  { s: 'bird', q: 'Kuş yumurtalarını koymak için ne arıyor?', nd: 'kuşa sıcak bir yuva gerek', ok: 'nest', op: ['nest', 'web', 'bowl'], d: 'Kuşa yuva yapmayı öğreten Allah’tır. O Alîm’dir.', e: 'alim' },
+  { s: 'sprout', s2: 'tree', q: 'Filiz büyümek istiyor. Ona ne gerek?', nd: 'filiz ışık arıyor', ok: 'sun', op: ['sun', 'stone', 'snow'], d: 'Güneşi filizin üzerine bir lamba gibi tutan Allah’tır. O Münevvir’dir.', e: 'kadir' },
+  { s: 'cat', q: 'Kedi susamış. Ona ne verelim?', nd: 'kedi su içmek istiyor', ok: 'bowl', op: ['bowl', 'stone', 'leaf'], d: 'Her canlıya suyunu ulaştıran Allah’tır. O Rezzâk’tır.', e: 'rezzak' },
+  { s: 'butterfly', q: 'Kelebek karnını neyle doyurur?', nd: 'kelebek çiçeğin balını arıyor', ok: 'flower', op: ['flower', 'stone', 'snow'], d: 'Kelebeğin sofrasını çiçeğin içine koyan Allah’tır. O Mün’im’dir.', e: 'munim' },
+  { s: 'caterpillar', s2: 'butterfly', q: 'Tırtıl ne yiyerek büyür?', nd: 'tırtıl yaprak yemek istiyor', ok: 'leaf', op: ['leaf', 'stone', 'drop'], d: 'Tırtılı yaprakla besleyip sonra kelebek yapan Allah’tır. O Muhyî’dir.', e: 'muhyi' },
+  /* --- Bölüm 3 --- */
+  { s: 'seed', s2: 'sprout', q: 'Tohum uyanmak istiyor. Ona ne gerek?', nd: 'tohum suya muhtaç', ok: 'drop', op: ['drop', 'stone', 'star'], d: 'Küçük tohumun içinden kocaman bir ağaç çıkaran Allah’tır. O Kadîr’dir.', e: 'kadir' },
+  { s: 'grass', q: 'Çimenler kurumuş. Onları kim diriltir?', nd: 'toprak suya susamış', ok: 'rain', op: ['rain', 'wind', 'stone'], d: 'Kuru toprağı yağmurla yeniden yeşerten Allah’tır. O Muhyî’dir.', e: 'muhyi' },
+  { s: 'egg', s2: 'chick', q: 'Yumurta kırılmasın. Onu ne korur?', nd: 'yumurtaya yumuşak bir yatak gerek', ok: 'nest', op: ['nest', 'stone', 'wind'], d: 'Yumurtayı içindeki civcivle beraber koruyan Allah’tır. O Hafîz’dir.', e: 'hafiz' },
+  { s: 'mushroom', q: 'Mantar ne zaman topraktan çıkar?', nd: 'mantar nemli hava istiyor', ok: 'rain', op: ['rain', 'snow', 'stone'], d: 'Yağmurdan sonra mantarı şemsiye gibi açan Allah’tır. O Musavvir’dir.', e: 'musavvir' },
+  { s: 'ant', q: 'Karınca yuvasına ne taşır?', nd: 'karınca yiyecek tane arıyor', ok: 'seed', op: ['seed', 'stone', 'feather'], d: 'Küçücük karıncaya rızkını bulduran Allah’tır. O Rezzâk’tır.', e: 'rezzak' },
+  /* --- Bölüm 4 --- */
+  { s: 'bee', q: 'Arı bal yapacak. Önce nereye konar?', nd: 'arı çiçeğin özünü arıyor', ok: 'flower', op: ['flower', 'stone', 'snow'], d: 'Arıya çiçekten bal yapmayı öğreten Allah’tır. O Alîm’dir.', e: 'alim' },
+  { s: 'snail', q: 'Salyangoz ne zaman gezmeye çıkar?', nd: 'salyangoz ıslak toprağı sever', ok: 'rain', op: ['rain', 'sun', 'stone'], d: 'Salyangozun evini sırtına veren Allah’tır. O Latîf’tir.', e: 'latif' },
+  { s: 'tree', q: 'Ağacın kökleri ne arıyor?', nd: 'ağaç toprağın altından su içiyor', ok: 'drop', op: ['drop', 'wind', 'stone'], d: 'Suyu kökten yapraklara kadar çıkaran Allah’tır. O Kadîr’dir.', e: 'kadir' },
+  { s: 'baby', q: 'Bebek üşümüş. Onu ne ısıtır?', nd: 'bebek ısınmak istiyor', ok: 'sun', op: ['sun', 'snow', 'drop'], d: 'Güneşi hepimizi ısıtan bir soba yapan Allah’tır. O Rahîm’dir.', e: 'rahim' },
+  { s: 'leaf', q: 'Yaprak yeşil kalsın. Ona ne gerek?', nd: 'yaprak ışık içiyor', ok: 'sun', op: ['sun', 'stone', 'snow'], d: 'Yaprağı güneşle beslenen küçük bir mutfak yapan Allah’tır. O Sâni’dir.', e: 'sani' },
+  /* --- Bölüm 5 (Seviye 2) --- */
+  { s: 'honeycomb', q: 'Arılar bal yapacak. Peteğe bal nereden gelir?', nd: 'bal çiçeklerden toplanır', ok: 'flower', op: ['flower', 'drop', 'stone'], d: 'Çiçeğin özünü tatlı bala çeviren Allah’tır. O Mün’im’dir.', e: 'munim' },
+  { s: 'treeBare', s2: 'tree', q: 'Ağaç yapraklarını dökmüş. Baharda onu kim giydirir?', nd: 'ağaç yeniden yeşillenmek istiyor', ok: 'rain', op: ['rain', 'snow', 'stone'], d: 'Her bahar ağaca yeni bir elbise giydiren Allah’tır. O Müdebbir’dir.', e: 'mudebbir' },
+  { s: 'wheat', q: 'Buğday başak verecek. Ona ne gerek?', nd: 'başak yağmur bekliyor', ok: 'rain', op: ['rain', 'wind', 'stone'], d: 'Bir taneden koca başak çıkaran Allah’tır. O Kerîm’dir.', e: 'kerim' },
+  { s: 'eggCrack', s2: 'chick', q: 'Civciv yumurtadan çıkıyor. Ona ilk gereken ne?', nd: 'civciv sıcacık bir yer istiyor', ok: 'nest', op: ['nest', 'wind', 'drop'], d: 'Civcivi tam hazır olduğu günde dünyaya çıkaran Allah’tır. O Müdebbir’dir.', e: 'mudebbir' },
+  { s: 'bread', q: 'Ekmek bize geliyor. Peki ekmek neyden yapılır?', nd: 'ekmeğin aslı bir tanecik', ok: 'wheat', op: ['wheat', 'stone', 'leaf'], d: 'Toprağa atılan taneyi sofradaki ekmeğe çeviren Allah’tır. O Rezzâk’tır.', e: 'rezzak' },
+  /* --- Bölüm 6 --- */
+  { s: 'milk', q: 'Süt bize hangi hayvanın hediyesi?', nd: 'sütü anne hayvan verir', ok: 'lamb', op: ['lamb', 'fish', 'bee'], d: 'Otu bembeyaz süte çeviren Allah’tır. O Kadîr’dir.', e: 'kadir' },
+  { s: 'honeyJar', q: 'Bal kavanoza nereden geldi?', nd: 'balı küçük bir işçi yapar', ok: 'honeycomb', op: ['honeycomb', 'nest', 'web'], d: 'Küçük arıya bu tatlı ikramı yaptıran Allah’tır. O Mün’im’dir.', e: 'munim' },
+  { s: 'spiderling', q: 'Örümcek yemeğini neyle tutar?', nd: 'örümceğe bir ağ gerek', ok: 'web', op: ['web', 'nest', 'bowl'], d: 'Örümceğe ince ağ dokumayı öğreten Allah’tır. O Latîf’tir.', e: 'latif' },
+  { s: 'nest', q: 'Kuş yuvasını neyle örer?', nd: 'yuva için yumuşak otlar gerek', ok: 'grass', op: ['grass', 'stone', 'drop'], d: 'Kuşa eliyle değil ilhamla yuva yaptıran Allah’tır. O Alîm’dir.', e: 'alim' },
+  { s: 'cat', q: 'Kedi yağmurda ıslanmasın. Nereye sığınır?', nd: 'kediye bir barınak gerek', ok: 'house', op: ['house', 'web', 'bowl'], d: 'Her canlıya bir sığınak hazırlayan Allah’tır. O Hafîz’dir.', e: 'hafiz' },
+  /* --- Bölüm 7 --- */
+  { s: 'acorn', s2: 'tree', q: 'Palamut koca ağaç olacak. Önce nereye düşmeli?', nd: 'palamut toprağa girmek istiyor', ok: 'soil', op: ['soil', 'stone', 'snow'], d: 'Minik palamudun içine koca meşeyi yazan Allah’tır. O Kadîr’dir.', e: 'kadir' },
+  { s: 'snow', s2: 'drop', q: 'Kar eriyince toprağa ne verir?', nd: 'kar yavaş yavaş suya dönüşür', ok: 'drop', op: ['drop', 'wind', 'stone'], d: 'Kışın karı toprağa su deposu yapan Allah’tır. O Müdebbir’dir.', e: 'mudebbir' },
+  { s: 'bird', q: 'Kuş gökyüzünde uçacak. Kanadında ne var?', nd: 'uçmak için hafif tüyler gerek', ok: 'feather', op: ['feather', 'stone', 'leaf'], d: 'Kuşun kanadını havaya göre ölçen Allah’tır. O Mukaddir’dir.', e: 'mukaddir' },
+  { s: 'night', q: 'Gece karanlıkta yolumuzu ne aydınlatır?', nd: 'geceye yumuşak bir lamba gerek', ok: 'moon', op: ['moon', 'snow', 'stone'], d: 'Geceye ayı, gündüze güneşi lamba yapan Allah’tır. O Münevvir’dir.', e: 'mudebbir' },
+  { s: 'baby', q: 'Bebek uykusu gelmiş. Onu ne sallar?', nd: 'bebeğe yumuşak bir yatak gerek', ok: 'cradle', op: ['cradle', 'stone', 'web'], d: 'Annenin kalbine bu şefkati koyan Allah’tır. O Rahîm’dir.', e: 'rahim' },
+  /* --- Bölüm 8 --- */
+  { s: 'rainbow', q: 'Gökkuşağı çıkması için yağmurdan sonra ne gerek?', nd: 'renkler için ışık gerek', ok: 'sun', op: ['sun', 'snow', 'moon'], d: 'Yağmur damlasını yedi renge ayıran Allah’tır. O Müzeyyin’dir.', e: 'muzeyyin' },
+  { s: 'apple', q: 'Elma ağacı meyve verecek. Ona en çok ne gerek?', nd: 'meyve için su gerek', ok: 'rain', op: ['rain', 'stone', 'wind'], d: 'Odun gibi daldan tatlı elma çıkaran Allah’tır. O Kerîm’dir.', e: 'kerim' },
+  { s: 'pinecone', q: 'Kozalağın tohumları uzağa gitmek istiyor. Onları kim taşır?', nd: 'tohuma bir taşıyıcı gerek', ok: 'wind', op: ['wind', 'stone', 'drop'], d: 'Rüzgârı tohumların postacısı yapan Allah’tır. O Müdebbir’dir.', e: 'mudebbir' },
+  { s: 'fish', q: 'Balığın suyu temiz kalsın. Gökten ne iner?', nd: 'temiz su gökten gelir', ok: 'rain', op: ['rain', 'wind', 'soil'], d: 'Suyu buharlaştırıp tekrar temiz indiren Allah’tır. O Kuddûs’tür.', e: 'mudebbir' },
+  { s: 'ladybug', q: 'Uğur böceği yaprakta ne arıyor?', nd: 'o yapraktaki küçük yiyecekleri arıyor', ok: 'leaf', op: ['leaf', 'stone', 'snow'], d: 'En küçük böceğin bile sofrasını kuran Allah’tır. O Rezzâk’tır.', e: 'rezzak' },
+  /* --- Bölüm 9 (Seviye 3) --- */
+  { s: 'flowerBud', s2: 'flower', q: 'Gonca açmak için sabahı bekliyor. Onu ne açar?', nd: 'gonca ışığın sıcaklığını bekliyor', ok: 'sun', op: ['sun', 'moon', 'snow'], d: 'Goncayı tam vaktinde açan Allah’tır. O Fettâh’tır.', e: 'kadir' },
+  { s: 'drop', s2: 'cloud', q: 'Denizdeki su buluta nasıl çıkar?', nd: 'suyu yukarı çıkaran bir güç gerek', ok: 'sun', op: ['sun', 'wind', 'stone'], d: 'Güneşi suya merdiven yapan Allah’tır. O Kadîr’dir.', e: 'kadir' },
+  { s: 'lamb', q: 'Kuzu sıcakta serinlemek istiyor. Gölge nereden gelir?', nd: 'gölge için geniş bir çatı gerek', ok: 'tree', op: ['tree', 'stone', 'drop'], d: 'Ağacı yolculara bir gölgelik yapan Allah’tır. O Rahîm’dir.', e: 'rahim' },
+  { s: 'ant', q: 'Karıncalar kışa hazırlanıyor. Yazın ne toplar?', nd: 'kış için kuru yiyecek gerek', ok: 'wheat', op: ['wheat', 'drop', 'snow'], d: 'Karıncaya kışı hesap ettiren Allah’tır. O Alîm’dir.', e: 'alim' },
+  { s: 'butterfly', q: 'Kelebek çiçeği nasıl bulur? Ona yolu gösteren ne?', nd: 'kelebek rengi ve kokuyu tanır', ok: 'flower', op: ['flower', 'stone', 'web'], d: 'Çiçeğe rengi, kelebeğe o rengi tanıma ilmini veren Allah’tır. O Alîm’dir.', e: 'alim' },
+  /* --- Bölüm 10 --- */
+  { s: 'seed', s2: 'sunflower', q: 'Küçük çekirdek koca ayçiçeği olacak. İlk önce ne ister?', nd: 'çekirdek toprak ve su istiyor', ok: 'soil', op: ['soil', 'wind', 'stone'], d: 'Bir çekirdeğe koca bitkinin planını yazan Allah’tır. O Hâlık’tır.', e: 'halik' },
+  { s: 'eggCrack', s2: 'bird', q: 'Civciv büyüyüp uçacak. Vakti gelince ona ne verilir?', nd: 'uçmak için kanat ve tüy gerek', ok: 'feather', op: ['feather', 'nest', 'drop'], d: 'Civcivi adım adım uçabilen kuşa çeviren Allah’tır. O Musavvir’dir.', e: 'musavvir' },
+  { s: 'treeSnow', s2: 'tree', q: 'Ağaç kış boyu uyudu. Onu uyandıran ilk şey ne?', nd: 'ağaç ısınmayı bekliyor', ok: 'sun', op: ['sun', 'snow', 'stone'], d: 'Kışı bahara çeviren, ölmüş gibi ağacı dirilten Allah’tır. O Muhyî’dir.', e: 'muhyi' },
+  { s: 'web', q: 'Ağ görünmez kadar ince. Örümcek onu neyle örer?', nd: 'ipliği örümcek kendi yapar', ok: 'spiderling', op: ['spiderling', 'bee', 'ant'], d: 'Küçük bir böceğe ipek fabrikası veren Allah’tır. O Latîf’tir.', e: 'latif' },
+  { s: 'baby', q: 'Bebek konuşmayı bilmiyor ama istediğini alıyor. Ona kim bakıyor?', nd: 'bebeğin haline bakan şefkatli biri var', ok: 'heart', op: ['heart', 'stone', 'web'], d: 'Dilsiz bebeğin ihtiyacını annesinin kalbine duyuran Allah’tır. O Semî’dir.', e: 'semi' }
+];
+
+/* =========================================================
+   2. ETKİNLİK — SANAT GALERİSİ  (simetri, nakış, ölçü)
+   Risale-i Nur yöntemi: bir eserde iki yarının tıpatıp denk
+   gelmesi, ölçen ve nakşeden bir Sanatkârı gösterir.
+   ========================================================= */
+const B2 = [
+  /* Bölüm 1 — iki nokta, apayrı renkler */
+  { sh: 'bfly', cols: ['blue', 'pink'], pal: ['blue', 'pink', 'yellow'], q: 'Kelebeğin sağ kanadı boyanmış. Sol kanadı da aynısı gibi boya.', d: 'İki kanat tıpatıp aynı oldu! Bu nakşı işleyen Allah’tır. O Sâni’dir.', e: 'sani' },
+  { sh: 'leafS', cols: ['green', 'yellow'], pal: ['green', 'yellow', 'blue'], q: 'Yaprağın bir yarısı süslü. Öbür yarısını da aynı yap.', d: 'Yaprağın iki yanı aynı ölçüde! Her şeyi ölçüyle yapan Allah’tır. O Mukaddir’dir.', e: 'mukaddir' },
+  { sh: 'wing', cols: ['red', 'white'], pal: ['red', 'white', 'green'], q: 'Kuşun bir kanadı boyalı. Diğerini de aynı renklerle boya.', d: 'İki kanat eşit olmasa kuş uçamazdı. Bu dengeyi kuran Allah’tır. O Adl’dir.', e: 'mukaddir' },
+  { sh: 'flowerS', cols: ['purple', 'yellow'], pal: ['purple', 'yellow', 'brown'], q: 'Çiçeğin yarısı süslenmiş. Sen de diğer yarısını süsle.', d: 'Çiçeği böyle süsleyen Allah’tır. O Müzeyyin’dir.', e: 'muzeyyin' },
+  { sh: 'fishS', cols: ['orange', 'blue'], pal: ['orange', 'blue', 'white'], q: 'Balığın bir yanı desenli. Öbür yanını da aynı yap.', d: 'Balığın pullarını düzenle dizen Allah’tır. O Sâni’dir.', e: 'sani' },
+  /* Bölüm 2 */
+  { sh: 'bfly', cols: ['yellow', 'green'], pal: ['yellow', 'green', 'purple'], q: 'Bu kelebeğin desenini tamamla.', d: 'Hiçbir kelebek diğerine benzemez, ama her kelebeğin iki kanadı birbirine benzer. Bu sanat Allah’ındır.', e: 'sani' },
+  { sh: 'shellS', cols: ['pink', 'cream'], pal: ['pink', 'cream', 'blue'], q: 'Deniz kabuğunun yarısı boyalı. Diğer yarısını eşle.', d: 'Denizin dibindeki kabuğu bile süsleyen Allah’tır. O Müzeyyin’dir.', e: 'muzeyyin' },
+  { sh: 'leafS', cols: ['lime', 'red'], pal: ['lime', 'red', 'blue'], q: 'Yaprağın desenini tamamlar mısın?', d: 'Milyonlarca yaprağı şaşırmadan nakşeden Allah’tır. O Kadîr’dir.', e: 'kadir' },
+  { sh: 'wing', cols: ['blue', 'gold'], pal: ['blue', 'gold', 'grey'], q: 'Kanadın öbür yarısını aynı renklerle boya.', d: 'Kuşun kanadını havaya göre ölçen Allah’tır. O Mukaddir’dir.', e: 'mukaddir' },
+  { sh: 'flowerS', cols: ['red', 'white'], pal: ['red', 'white', 'green'], q: 'Çiçeğin iki yanını birbirine benzet.', d: 'Çiçeğin yapraklarını pergelle çizmiş gibi düzenleyen Allah’tır.', e: 'mukaddir' },
+  /* Bölüm 3 — üç nokta */
+  { sh: 'bfly', cols: ['blue', 'pink', 'yellow'], pal: ['blue', 'pink', 'yellow', 'green'], q: 'Kelebeğin üç süsünü de eşle.', d: 'Kanattaki her nokta yerli yerinde! Bu nakşı işleyen Allah’tır. O Sâni’dir.', e: 'sani' },
+  { sh: 'leafS', cols: ['green', 'yellow', 'orange'], pal: ['green', 'yellow', 'orange', 'blue'], q: 'Yaprağın üç desenini tamamla.', d: 'Bir yaprağın içine koca bir plan koyan Allah’tır. O Alîm’dir.', e: 'alim' },
+  { sh: 'fishS', cols: ['blue', 'white', 'orange'], pal: ['blue', 'white', 'orange', 'brown'], q: 'Balığın desenini tamamla.', d: 'Suyun içinde yüzen balığı süsleyen Allah’tır. O Müzeyyin’dir.', e: 'muzeyyin' },
+  { sh: 'wing', cols: ['brown', 'cream', 'red'], pal: ['brown', 'cream', 'red', 'blue'], q: 'Kanadın üç rengini de eşle.', d: 'Her tüyü ayrı ayrı yerleştiren Allah’tır. O Latîf’tir.', e: 'latif' },
+  { sh: 'shellS', cols: ['cream', 'purple', 'gold'], pal: ['cream', 'purple', 'gold', 'green'], q: 'Kabuğun süslerini tamamla.', d: 'Kimsenin görmediği yerde de güzel yapan Allah’tır. O Cemîl’dir.', e: 'muzeyyin' },
+  /* Bölüm 4 */
+  { sh: 'flowerS', cols: ['pink', 'gold', 'white'], pal: ['pink', 'gold', 'white', 'blue'], q: 'Çiçeğin üç süsünü eşle.', d: 'Çiçeği arıya davetiye gibi süsleyen Allah’tır. O Müzeyyin’dir.', e: 'muzeyyin' },
+  { sh: 'bfly', cols: ['purple', 'orange', 'white'], pal: ['purple', 'orange', 'white', 'green'], q: 'Desenleri karşı kanada taşı.', d: 'Kelebeğin kanadı bir sanat sergisi gibi. Bu sergiyi açan Allah’tır.', e: 'sani' },
+  { sh: 'leafS', cols: ['lime', 'brown', 'yellow'], pal: ['lime', 'brown', 'yellow', 'purple'], q: 'Yaprağın iki yanını denk getir.', d: 'Denk olmasa yaprak eğri büyürdü. Ölçüyü koyan Allah’tır. O Adl’dir.', e: 'mukaddir' },
+  { sh: 'wing', cols: ['grey', 'white', 'blue'], pal: ['grey', 'white', 'blue', 'red'], q: 'Kanattaki üç deseni eşle.', d: 'Güvercinin kanadını gökyüzüne göre yapan Allah’tır. O Mukaddir’dir.', e: 'mukaddir' },
+  { sh: 'fishS', cols: ['gold', 'red', 'white'], pal: ['gold', 'red', 'white', 'green'], q: 'Balığın üç süsünü tamamla.', d: 'Denizin içindeki bu renkleri seçen Allah’tır. O Basîr’dir.', e: 'basir' },
+  /* Bölüm 5 (Seviye 2) — yakın renkler */
+  { sh: 'bfly', cols: ['red', 'pink', 'white'], pal: ['red', 'pink', 'white', 'orange'], q: 'Dikkat! Renkler birbirine benziyor. İyi bak ve eşle.', d: 'İki yakın rengi bile şaşırmadan yerine koyan Allah’tır. O Basîr’dir.', e: 'basir' },
+  { sh: 'leafS', cols: ['green', 'lime', 'yellow'], pal: ['green', 'lime', 'yellow', 'brown'], q: 'Yeşillerin tonları farklı. Doğru olanı seç.', d: 'Yaprağın her tonunu ayrı ayrı boyayan Allah’tır. O Sâni’dir.', e: 'sani' },
+  { sh: 'fishS', cols: ['blue', 'purple', 'white'], pal: ['blue', 'purple', 'white', 'grey'], q: 'Mavi ile moru karıştırma. Desenleri eşle.', d: 'Balığın rengini suyun rengine göre ayarlayan Allah’tır. O Alîm’dir.', e: 'alim' },
+  { sh: 'shellS', cols: ['cream', 'white', 'gold'], pal: ['cream', 'white', 'gold', 'grey'], q: 'Açık renklere dikkat et ve tamamla.', d: 'En ince farkı bile gören Allah’tır. O Basîr’dir.', e: 'basir' },
+  { sh: 'wing', cols: ['brown', 'orange', 'cream'], pal: ['brown', 'orange', 'cream', 'red'], q: 'Kanattaki sıcak renkleri doğru eşle.', d: 'Kanadın her tüyünü bir ölçüyle dizen Allah’tır. O Mukaddir’dir.', e: 'mukaddir' },
+  /* Bölüm 6 */
+  { sh: 'flowerS', cols: ['pink', 'red', 'purple'], pal: ['pink', 'red', 'purple', 'orange'], q: 'Çiçeğin üç tonunu doğru yerine koy.', d: 'Bir çiçekte üç ayrı rengi yan yana koyup bozmayan Allah’tır.', e: 'muzeyyin' },
+  { sh: 'bfly', cols: ['yellow', 'gold', 'orange'], pal: ['yellow', 'gold', 'orange', 'cream'], q: 'Sarıların tonlarını karıştırmadan eşle.', d: 'Renklerin ölçüsünü bilen Allah’tır. O Alîm’dir.', e: 'alim' },
+  { sh: 'leafS', cols: ['green', 'green', 'lime'], pal: ['green', 'lime', 'yellow', 'blue'], q: 'Aynı renk iki kez kullanılmış olabilir. Dikkatli bak.', d: 'Aynı yeşili binlerce yaprağa aynı güzellikte veren Allah’tır.', e: 'kadir' },
+  { sh: 'wing', cols: ['blue', 'blue', 'white'], pal: ['blue', 'white', 'grey', 'purple'], q: 'Desenleri sırayla eşle.', d: 'Kanattaki düzeni kuran Allah’tır. O Nâzım’dır.', e: 'mudebbir' },
+  { sh: 'fishS', cols: ['orange', 'gold', 'cream'], pal: ['orange', 'gold', 'cream', 'yellow'], q: 'Balığın pullarındaki tonları eşle.', d: 'Balığın pullarını güneş gibi parlatan Allah’tır. O Müzeyyin’dir.', e: 'muzeyyin' },
+  /* Bölüm 7 — dört nokta */
+  { sh: 'bfly', cols: ['blue', 'pink', 'yellow', 'green'], pal: ['blue', 'pink', 'yellow', 'green', 'white'], q: 'Bu kelebeğin dört süsü var. Hepsini eşle.', d: 'Dört süs de yerli yerinde! Hiçbir şeyi şaşırmayan Allah’tır. O Hakîm’dir.', e: 'alim' },
+  { sh: 'leafS', cols: ['green', 'yellow', 'orange', 'red'], pal: ['green', 'yellow', 'orange', 'red', 'brown'], q: 'Yaprağın dört desenini tamamla.', d: 'Bir yaprakta dört mevsimin rengini toplayan Allah’tır.', e: 'mudebbir' },
+  { sh: 'wing', cols: ['white', 'grey', 'blue', 'black'], pal: ['white', 'grey', 'blue', 'black', 'cream'], q: 'Kanattaki dört rengi doğru eşle.', d: 'Kanadın desenini kuşun cinsine göre yazan Allah’tır. O Alîm’dir.', e: 'alim' },
+  { sh: 'flowerS', cols: ['pink', 'white', 'gold', 'purple'], pal: ['pink', 'white', 'gold', 'purple', 'red'], q: 'Çiçeğin dört süsünü tamamla.', d: 'Bir çiçeği bayram gibi süsleyen Allah’tır. O Cemîl’dir.', e: 'muzeyyin' },
+  { sh: 'shellS', cols: ['cream', 'gold', 'pink', 'white'], pal: ['cream', 'gold', 'pink', 'white', 'grey'], q: 'Kabuğun dört desenini eşle.', d: 'Denizin dibinde de ince ince işleyen Allah’tır. O Latîf’tir.', e: 'latif' },
+  /* Bölüm 8 */
+  { sh: 'fishS', cols: ['blue', 'white', 'orange', 'gold'], pal: ['blue', 'white', 'orange', 'gold', 'purple'], q: 'Balığın dört süsünü tamamla.', d: 'Suyun altındaki sanatı da gören Allah’tır. O Basîr’dir.', e: 'basir' },
+  { sh: 'bfly', cols: ['purple', 'pink', 'white', 'gold'], pal: ['purple', 'pink', 'white', 'gold', 'red'], q: 'Renkleri karıştırmadan dördünü eşle.', d: 'Kelebeğin kanadındaki ölçüyü bozmayan Allah’tır. O Adl’dir.', e: 'mukaddir' },
+  { sh: 'leafS', cols: ['lime', 'green', 'brown', 'yellow'], pal: ['lime', 'green', 'brown', 'yellow', 'orange'], q: 'Yaprağın dört tonunu yerine koy.', d: 'Yaprağın damarlarını ince ince çizen Allah’tır. O Latîf’tir.', e: 'latif' },
+  { sh: 'wing', cols: ['gold', 'brown', 'cream', 'red'], pal: ['gold', 'brown', 'cream', 'red', 'orange'], q: 'Dört deseni dikkatle eşle.', d: 'Her kanadı uçmaya tam uygun yapan Allah’tır. O Hakîm’dir.', e: 'alim' },
+  { sh: 'flowerS', cols: ['red', 'orange', 'gold', 'white'], pal: ['red', 'orange', 'gold', 'white', 'pink'], q: 'Çiçeğin süslerini tamamla.', d: 'Bir tohumdan bu renkleri çıkaran Allah’tır. O Kadîr’dir.', e: 'kadir' },
+  /* Bölüm 9 (Seviye 3) — beş renkli palet, çok yakın tonlar */
+  { sh: 'bfly', cols: ['pink', 'red', 'purple', 'white'], pal: ['pink', 'red', 'purple', 'white', 'orange'], q: 'Bu çok zor! Tonlara çok dikkat et.', d: 'Gözümüzün ayırt edemediği farkı bile ölçen Allah’tır. O Alîm’dir.', e: 'alim' },
+  { sh: 'leafS', cols: ['green', 'lime', 'yellow', 'brown'], pal: ['green', 'lime', 'yellow', 'brown', 'orange'], q: 'Yaprağın solmaya başlayan tonlarını eşle.', d: 'Yaprağın rengini yavaş yavaş değiştiren Allah’tır. O Müdebbir’dir.', e: 'mudebbir' },
+  { sh: 'fishS', cols: ['blue', 'purple', 'grey', 'white'], pal: ['blue', 'purple', 'grey', 'white', 'cream'], q: 'Soğuk renkleri doğru yerine koy.', d: 'Denizin derinliğine göre rengi ayarlayan Allah’tır. O Hakîm’dir.', e: 'alim' },
+  { sh: 'wing', cols: ['cream', 'white', 'grey', 'gold'], pal: ['cream', 'white', 'grey', 'gold', 'brown'], q: 'Açık tonları karıştırmadan eşle.', d: 'En açık renkleri bile ayrı ayrı bilen Allah’tır. O Basîr’dir.', e: 'basir' },
+  { sh: 'shellS', cols: ['pink', 'cream', 'gold', 'white'], pal: ['pink', 'cream', 'gold', 'white', 'purple'], q: 'Kabuğun ince süslerini tamamla.', d: 'Küçük bir kabuğa bu kadar emek veren Allah’tır. O Latîf’tir.', e: 'latif' },
+  /* Bölüm 10 */
+  { sh: 'flowerS', cols: ['purple', 'pink', 'red', 'gold'], pal: ['purple', 'pink', 'red', 'gold', 'white'], q: 'Son süsleme! Hepsini doğru eşle.', d: 'Her baharda milyonlarca çiçeği yeniden süsleyen Allah’tır. O Müzeyyin’dir.', e: 'muzeyyin' },
+  { sh: 'bfly', cols: ['green', 'lime', 'gold', 'yellow'], pal: ['green', 'lime', 'gold', 'yellow', 'cream'], q: 'Yakın tonlara dikkat ederek tamamla.', d: 'Kelebeğin kanadı bir mühür gibi: Sanatkârını gösteriyor.', e: 'sani' },
+  { sh: 'leafS', cols: ['brown', 'orange', 'red', 'gold'], pal: ['brown', 'orange', 'red', 'gold', 'yellow'], q: 'Sonbahar yaprağının tonlarını eşle.', d: 'Yaprağı düşerken bile süsleyen Allah’tır. O Cemîl’dir.', e: 'muzeyyin' },
+  { sh: 'wing', cols: ['blue', 'purple', 'white', 'black'], pal: ['blue', 'purple', 'white', 'black', 'grey'], q: 'Koyu ve açıkları doğru yerleştir.', d: 'Kanadın iki yarısını terazi gibi denk tutan Allah’tır. O Adl’dir.', e: 'mukaddir' },
+  { sh: 'fishS', cols: ['gold', 'orange', 'red', 'cream'], pal: ['gold', 'orange', 'red', 'cream', 'yellow'], q: 'Son desen! Dikkatle tamamla.', d: 'Baştan sona her nakşı aynı özenle yapan Allah’tır. O Sâni’dir.', e: 'sani' }
+];
+
+/* =========================================================
+   3. ETKİNLİK — ESMA-İ HÜSNA  (eser → fiil → isim)
+   Risale-i Nur yöntemi: her nimetin arkasında bir fiil,
+   her fiilin arkasında bir isim okunur.
+   ========================================================= */
+const B3 = [
+  /* Bölüm 1 — birbirinden çok farklı üç isim */
+  { n: 'apple', q: 'Bu tatlı elmayı sana kim gönderdi?', a: 'rezzak', op: ['rezzak', 'sani', 'hafiz'], ok: 'Evet! Rezzâk, bütün canlılara rızık veren demek.' },
+  { n: 'butterfly', q: 'Kelebeğin kanatlarını bu kadar güzel kim süsledi?', a: 'sani', op: ['rezzak', 'sani', 'hafiz'], ok: 'Evet! Sâni, her şeyi sanatla yapan demek.' },
+  { n: 'egg', q: 'Civciv yumurtanın içinde büyürken onu kim korudu?', a: 'hafiz', op: ['rezzak', 'sani', 'hafiz'], ok: 'Evet! Hafîz, her şeyi koruyan demek.' },
+  { n: 'milk', q: 'Bebeğe sütü kim hazırladı?', a: 'rezzak', op: ['rezzak', 'musavvir', 'basir'], ok: 'Evet! Rezzâk, bebeğin rızkını da veren demek.' },
+  { n: 'sprout', q: 'Kuru tohumdan canlı filizi kim çıkardı?', a: 'muhyi', op: ['muhyi', 'semi', 'muzeyyin'], ok: 'Evet! Muhyî, hayat veren demek.' },
+  /* Bölüm 2 */
+  { n: 'flower', q: 'Çiçeği bu güzel renklerle kim süsledi?', a: 'muzeyyin', op: ['muzeyyin', 'hafiz', 'semi'], ok: 'Evet! Müzeyyin, süsleyen demek.' },
+  { n: 'baby', q: 'Anneye bebeğini sevdiren kim?', a: 'rahim', op: ['rahim', 'musavvir', 'mukaddir'], ok: 'Evet! Rahîm, çok şefkatli demek.' },
+  { n: 'leaf', q: 'Her yaprağa ayrı bir şekil veren kim?', a: 'musavvir', op: ['musavvir', 'rezzak', 'semi'], ok: 'Evet! Musavvir, her şeye şekil veren demek.' },
+  { n: 'bread', q: 'Sofranı ekmekle kim doldurdu?', a: 'rezzak', op: ['rezzak', 'basir', 'latif'], ok: 'Evet! Rezzâk, rızık veren demek.' },
+  { n: 'seed', q: 'Tohumu toprağın altında kim korudu?', a: 'hafiz', op: ['hafiz', 'muzeyyin', 'semi'], ok: 'Evet! Hafîz, en küçük tohumu bile koruyan demek.' },
+  /* Bölüm 3 */
+  { n: 'eye', q: 'Sana gören gözü kim verdi? O da her şeyi görür.', a: 'basir', op: ['basir', 'rezzak', 'muhyi'], ok: 'Evet! Basîr, her şeyi gören demek.' },
+  { n: 'ear', q: 'Sana duyan kulağı kim verdi? O da her sesi işitir.', a: 'semi', op: ['semi', 'sani', 'hafiz'], ok: 'Evet! Semî, her şeyi işiten demek.' },
+  { n: 'honeyJar', q: 'Bu tatlı balı sana kim ikram etti?', a: 'munim', op: ['munim', 'musavvir', 'basir'], ok: 'Evet! Mün’im, nimet veren demek.' },
+  { n: 'chick', q: 'Yumurtadaki sıvıya can verip civciv yapan kim?', a: 'muhyi', op: ['muhyi', 'muzeyyin', 'semi'], ok: 'Evet! Muhyî, hayat veren demek.' },
+  { n: 'honeycomb', q: 'Peteğin her gözünü aynı ölçüde yapan kim?', a: 'mukaddir', op: ['mukaddir', 'rahim', 'semi'], ok: 'Evet! Mukaddir, her şeyi ölçüyle yapan demek.' },
+  /* Bölüm 4 */
+  { n: 'tree', q: 'Küçük çekirdekten koca ağacı kim çıkardı?', a: 'kadir', op: ['kadir', 'semi', 'muzeyyin'], ok: 'Evet! Kadîr, her şeye gücü yeten demek.' },
+  { n: 'gift', q: 'İstemeden verilen bu kadar nimet kimin cömertliği?', a: 'kerim', op: ['kerim', 'musavvir', 'basir'], ok: 'Evet! Kerîm, çok cömert demek.' },
+  { n: 'web', q: 'Örümceğin ağını bu kadar ince kim dokuttu?', a: 'latif', op: ['latif', 'rezzak', 'kadir'], ok: 'Evet! Latîf, incelikle yapan demek.' },
+  { n: 'bee', q: 'Arıya bal yapmayı kim öğretti?', a: 'alim', op: ['alim', 'hafiz', 'muzeyyin'], ok: 'Evet! Alîm, her şeyi bilen demek.' },
+  { n: 'drop', q: 'Hasta olunca seni iyileştiren kim?', a: 'safi', op: ['safi', 'musavvir', 'mukaddir'], ok: 'Evet! Şâfî, şifa veren demek. İlaç sebeptir, şifayı Allah verir.' },
+  /* Bölüm 5 (Seviye 2) — birbirine yakın isimler */
+  { n: 'grape', q: 'Üzümü salkım salkım sana kim ikram etti?', a: 'kerim', op: ['kerim', 'hafiz', 'basir'], ok: 'Evet! Kerîm, bol bol ikram eden demek.' },
+  { n: 'moon', q: 'Geceyi ve gündüzü sırayla kim getiriyor?', a: 'mudebbir', op: ['mudebbir', 'muzeyyin', 'safi'], ok: 'Evet! Müdebbir, her işi çekip çeviren demek.' },
+  { n: 'snow', q: 'Her kar tanesine ayrı bir desen veren kim?', a: 'musavvir', op: ['musavvir', 'rezzak', 'semi'], ok: 'Evet! Musavvir, her birine ayrı şekil veren demek.' },
+  { n: 'nest', q: 'Yavru kuşları yuvada kim koruyor?', a: 'hafiz', op: ['hafiz', 'muzeyyin', 'mukaddir'], ok: 'Evet! Hafîz, koruyan demek.' },
+  { n: 'rain', q: 'Susuz toprağa yağmuru acıyarak kim gönderdi?', a: 'rahim', op: ['rahim', 'musavvir', 'basir'], ok: 'Evet! Rahîm, şefkatle yardım eden demek.' },
+  /* Bölüm 6 */
+  { n: 'rainbow', q: 'Gökyüzünü yedi renkle kim süsledi?', a: 'muzeyyin', op: ['muzeyyin', 'sani', 'rezzak'], ok: 'Evet! Müzeyyin, süsleyen demek. Sanatla yapan Sâni de O’dur.' },
+  { n: 'wheat', q: 'Bir taneden yüzlerce tane veren kim?', a: 'kerim', op: ['kerim', 'rezzak', 'hafiz'], ok: 'Evet! Kerîm, az isteyene çok veren demek.' },
+  { n: 'hand', q: 'Parmaklarını tam işine yarayacak boyda kim yaptı?', a: 'mukaddir', op: ['mukaddir', 'musavvir', 'muhyi'], ok: 'Evet! Mukaddir, her şeyi ölçüyle yapan demek.' },
+  { n: 'ant', q: 'Karanlık yuvadaki karıncayı kim görüyor?', a: 'basir', op: ['basir', 'semi', 'alim'], ok: 'Evet! Basîr, karanlıktakini de gören demek.' },
+  { n: 'fish', q: 'Denizin dibindeki balığın sesini kim duyuyor?', a: 'semi', op: ['semi', 'basir', 'rezzak'], ok: 'Evet! Semî, en gizli sesi de işiten demek.' },
+  /* Bölüm 7 */
+  { n: 'caterpillar', q: 'Tırtılı kelebeğe çevirip yeni bir şekil veren kim?', a: 'musavvir', op: ['musavvir', 'muhyi', 'rezzak'], ok: 'Evet! Musavvir, şekil veren demek.' },
+  { n: 'treeBare', q: 'Kışın kurumuş ağaca baharda yeniden can veren kim?', a: 'muhyi', op: ['muhyi', 'muzeyyin', 'hafiz'], ok: 'Evet! Muhyî, ölmüş gibi olanı dirilten demek.' },
+  { n: 'feather', q: 'Kuşun tüyünü hem hafif hem sağlam kim yaptı?', a: 'latif', op: ['latif', 'kadir', 'rezzak'], ok: 'Evet! Latîf, incelikle yapan demek.' },
+  { n: 'star', q: 'Yıldızları gökte çarpışmadan kim yürütüyor?', a: 'mudebbir', op: ['mudebbir', 'kadir', 'muzeyyin'], ok: 'Evet! Müdebbir, her işi düzenle yürüten demek.' },
+  { n: 'cat', q: 'Anne kediye yavrusunu yalatıp sevdiren kim?', a: 'rahim', op: ['rahim', 'alim', 'hafiz'], ok: 'Evet! Rahîm. Annelerin şefkati O’nun şefkatinden bir damla.' },
+  /* Bölüm 8 */
+  { n: 'strawberry', q: 'Çileğe hem tat hem koku hem renk veren kim?', a: 'munim', op: ['munim', 'musavvir', 'hafiz'], ok: 'Evet! Mün’im, nimeti tam veren demek.' },
+  { n: 'bird', q: 'Kuşa uzun yolunu kim öğretti?', a: 'alim', op: ['alim', 'basir', 'kerim'], ok: 'Evet! Alîm, her şeyi bilen ve bildiren demek.' },
+  { n: 'acorn', q: 'Hiç yokken bu palamudu ilk kim var etti?', a: 'halik', op: ['halik', 'musavvir', 'rezzak'], ok: 'Evet! Hâlık, yoktan yaratan demek.' },
+  { n: 'sun', q: 'Koca güneşi bir lamba gibi kim yaktı?', a: 'kadir', op: ['kadir', 'mudebbir', 'muzeyyin'], ok: 'Evet! Kadîr, her şeye gücü yeten demek.' },
+  { n: 'ladybug', q: 'Uğur böceğinin benekleri tam ortadan eşit. Kim ölçtü?', a: 'mukaddir', op: ['mukaddir', 'muzeyyin', 'latif'], ok: 'Evet! Mukaddir, ölçüyle yapan demek.' },
+  /* Bölüm 9 (Seviye 3) — çıkarım gerektiren sorular */
+  { n: 'heart', q: 'Düşüp ağladığında annen koştu. Ona bu acımayı kim verdi?', a: 'rahim', op: ['rahim', 'kerim', 'latif'], ok: 'Evet! Rahîm. Şefkati kalplere koyan O’dur.' },
+  { n: 'hand', q: 'Elin kesilince yaran kendiliğinden kapandı. Bunu kim yaptı?', a: 'safi', op: ['safi', 'hafiz', 'muhyi'], ok: 'Evet! Şâfî, şifa veren demek.' },
+  { n: 'lamb', q: 'Kuzu doğar doğmaz annesini buldu. Ona kim bildirdi?', a: 'alim', op: ['alim', 'basir', 'rahim'], ok: 'Evet! Alîm. Bilmeyene bildiren O’dur.' },
+  { n: 'pinecone', q: 'Kozalak tohumlarını yağmurda kapatır, güneşte açar. Bu planı kim yaptı?', a: 'mudebbir', op: ['mudebbir', 'hafiz', 'musavvir'], ok: 'Evet! Müdebbir, her işi tedbirle yapan demek.' },
+  { n: 'night', q: 'Sen uyurken kalbin atmaya devam ediyor. Onu kim işletiyor?', a: 'hafiz', op: ['hafiz', 'kadir', 'mudebbir'], ok: 'Evet! Hafîz. Sen uyurken de koruyan O’dur.' },
+  /* Bölüm 10 */
+  { n: 'fig', q: 'İncirin içinde binlerce küçük çekirdek var. Her biri bir ağaç. Kimin cömertliği?', a: 'kerim', op: ['kerim', 'munim', 'rezzak'], ok: 'Evet! Kerîm. Bir verip bin veren O’dur.' },
+  { n: 'seed', q: 'Tohum da toprak da su da bir şey bilmiyor. Peki çiçeği kim biliyor?', a: 'alim', op: ['alim', 'kadir', 'sani'], ok: 'Evet! Alîm. Bilmeyen sebeplerin arkasında her şeyi bilen var.' },
+  { n: 'eggCrack', q: 'Yumurtanın içinde hiç civciv yoktu. Onu yoktan kim var etti?', a: 'halik', op: ['halik', 'muhyi', 'musavvir'], ok: 'Evet! Hâlık, yoktan yaratan demek.' },
+  { n: 'sunflower', q: 'Ayçiçeğinin tohumları sarmal sarmal dizilmiş, hiç boşluk yok. Kim dizdi?', a: 'mukaddir', op: ['mukaddir', 'muzeyyin', 'sani'], ok: 'Evet! Mukaddir, en ince ölçüyü koyan demek.' },
+  { n: 'heart', q: 'Bütün bu nimetleri veren, seni seviyor demektir. Sen O’na ne dersin?', a: 'munim', op: ['munim', 'kadir', 'basir'], ok: 'Evet! Mün’im nimet verendir. Biz de elhamdülillah deriz.' }
+];
+
+/* =========================================================
+   4. ETKİNLİK — GÖLGESİNİ BUL  (suret, şekil, ayırt etme)
+   Risale-i Nur yöntemi: her varlığa ötekinden ayrı bir suret
+   verilmesi, Musavvir ismini gösterir.
+   Seviye 1: apayrı şekiller · Seviye 2: benzer şekiller ·
+   Seviye 3: dört nesne, çok benzer şekiller
+   ========================================================= */
+const B4 = [
+  /* Bölüm 1 */
+  { it: ['apple', 'tree', 'mushroom'], d: 'Hepsi gölgesini buldu! Her birine ayrı şekil veren Allah’tır. O Musavvir’dir.' },
+  { it: ['sun', 'flower', 'fish'], d: 'Güneş yuvarlak, çiçek zarif, balık uzun. Her birine yakışan şekli veren Allah’tır.' },
+  { it: ['butterfly', 'star', 'house'], d: 'Her şeklin bir sahibi var. Bu şekilleri çizen Allah’tır. O Musavvir’dir.' },
+  { it: ['cloud', 'leaf', 'egg'], d: 'Bulut pamuk gibi, yumurta dümdüz. İkisini de yapan Allah’tır.' },
+  { it: ['bird', 'tulip', 'snail'], d: 'Kuşa kanat, salyangoza kabuk veren Allah’tır. O Hakîm’dir.' },
+  /* Bölüm 2 */
+  { it: ['cat', 'tree', 'drop'], d: 'Her canlıyı kendine has şekliyle tanıtan Allah’tır.' },
+  { it: ['bee', 'moon', 'wheat'], d: 'Arı küçücük, ay kocaman. İkisine de şekil veren Allah’tır. O Kadîr’dir.' },
+  { it: ['lamb', 'sunflower', 'feather'], d: 'Kuzuyu yumuşacık, tüyü hafifçecik yapan Allah’tır. O Latîf’tir.' },
+  { it: ['chick', 'rainbow', 'acorn'], d: 'Hiçbiri diğerine karışmadı. Her şeyi ayrı ayrı bilen Allah’tır. O Alîm’dir.' },
+  { it: ['ant', 'grape', 'nest'], d: 'Karıncanın küçük bedenini de özenle yapan Allah’tır.' },
+  /* Bölüm 3 */
+  { it: ['ladybug', 'treeBare', 'bowl'], d: 'Yapraksız ağacın bile kendine has bir şekli var. Onu çizen Allah’tır.' },
+  { it: ['caterpillar', 'snow', 'bread'], d: 'Kar tanesinin altı kolunu aynı yapan Allah’tır. O Mukaddir’dir.' },
+  { it: ['hand', 'cherry', 'web'], d: 'Elini tam işine göre şekillendiren Allah’tır. O Musavvir’dir.' },
+  { it: ['baby', 'pinecone', 'wind'], d: 'Seni annenin karnında şekillendiren Allah’tır. O Musavvir’dir.' },
+  { it: ['strawberry', 'eye', 'grass'], d: 'Gözünü görmeye, çileği yemeye uygun yapan Allah’tır.' },
+  /* Bölüm 4 */
+  { it: ['honeycomb', 'pear', 'sprout'], d: 'Peteğin gözlerini tek tek ölçen Allah’tır. O Mukaddir’dir.' },
+  { it: ['watermelon', 'spiderling', 'cradle'], d: 'Her birini görür görmez tanıdın. Çünkü her şeye ayrı bir yüz verilmiş.' },
+  { it: ['milk', 'fig', 'ear'], d: 'Kulağını sesi toplayacak biçimde kıvıran Allah’tır. O Hakîm’dir.' },
+  { it: ['honeyJar', 'tulip', 'stone'], d: 'Taşa da çiçeğe de kendi şeklini veren Allah’tır.' },
+  { it: ['gift', 'rain', 'seed'], d: 'Küçücük tohumun şeklinde koca bir ağaç saklı. Onu saklayan Allah’tır.' },
+  /* Bölüm 5 (Seviye 2) — benzer şekiller */
+  { it: ['apple', 'orange', 'pear'], d: 'Üçü de meyve ama şekilleri başka. Birbirine benzeyenleri bile ayıran Allah’tır.' },
+  { it: ['flower', 'tulip', 'sunflower'], d: 'Üç çiçek, üç ayrı suret. Hiçbirini karıştırmayan Allah’tır. O Musavvir’dir.' },
+  { it: ['bird', 'chick', 'butterfly'], d: 'Hepsi kanatlı ama her kanat başka. Bu farkı koyan Allah’tır.' },
+  { it: ['tree', 'treeBare', 'treeSnow'], d: 'Aynı ağaç üç ayrı elbise giydi. Onu mevsim mevsim giydiren Allah’tır.' },
+  { it: ['leaf', 'leafDry', 'feather'], d: 'Yaprak ile tüy birbirine benziyor ama işleri başka. İkisini de yapan Allah’tır.' },
+  /* Bölüm 6 */
+  { it: ['sun', 'moon', 'star'], d: 'Gökteki lambaların her biri ayrı. Onları asan Allah’tır. O Kadîr’dir.' },
+  { it: ['cherry', 'grape', 'strawberry'], d: 'Küçük meyvelerin her birine ayrı kalıp veren Allah’tır.' },
+  { it: ['ant', 'bee', 'ladybug'], d: 'Üç küçük böcek, üç ayrı şekil. En küçüğü de unutmayan Allah’tır.' },
+  { it: ['egg', 'eggCrack', 'seed'], d: 'Yumurta da tohum da birer sandık. İçindeki canlıyı koruyan Allah’tır. O Hafîz’dir.' },
+  { it: ['cloud', 'rain', 'snow'], d: 'Bulut, yağmur ve kar: hepsi su! Suyu üç kılığa sokan Allah’tır.' },
+  /* Bölüm 7 */
+  { it: ['seed', 'sprout', 'flowerBud'], d: 'Tohum, filiz, gonca: adım adım büyüten Allah’tır. O Müdebbir’dir.' },
+  { it: ['cat', 'lamb', 'snail'], d: 'Her canlının şekli yaşadığı yere uygun. Bunu ayarlayan Allah’tır.' },
+  { it: ['lemon', 'orange', 'fig'], d: 'Yuvarlak meyvelerin bile kalıpları farklı. Bu inceliği yapan Allah’tır. O Latîf’tir.' },
+  { it: ['nest', 'bowl', 'cradle'], d: 'Üçü de birer kucak gibi. Yavruları kucaklatan Allah’tır. O Rahîm’dir.' },
+  { it: ['bread', 'milk', 'honeyJar'], d: 'Sofrandaki her nimetin şekli de tadı da ayrı. Bunları veren Allah’tır.' },
+  /* Bölüm 8 */
+  { it: ['hand', 'eye', 'ear'], d: 'Elin tutmaya, gözün görmeye, kulağın duymaya göre şekillenmiş. Şekil veren Allah’tır.' },
+  { it: ['caterpillar', 'butterfly', 'bee'], d: 'Tırtıl kelebek olunca şekli bütünüyle değişti. Yeni şekli veren Allah’tır.' },
+  { it: ['acorn', 'pinecone', 'wheat'], d: 'Her tohum kabının şekli ayrı. Hepsini ayrı ayrı çizen Allah’tır.' },
+  { it: ['mushroom', 'tree', 'sunflower'], d: 'Hepsi topraktan çıktı ama hiçbiri diğerine benzemedi. Bu Allah’ın sanatı.' },
+  { it: ['fish', 'bird', 'feather'], d: 'Balığı suya, kuşu havaya göre şekillendiren Allah’tır. O Hakîm’dir.' },
+  /* Bölüm 9 (Seviye 3) — dört nesne */
+  { it: ['apple', 'orange', 'lemon', 'fig'], d: 'Dört yuvarlak meyve, dört ayrı suret! Benzerleri bile karıştırmayan Allah’tır.' },
+  { it: ['flower', 'flowerBud', 'tulip', 'sprout'], d: 'Gonca ile çiçek aynı bitkinin iki hali. Şekli yavaş yavaş açan Allah’tır.' },
+  { it: ['bird', 'chick', 'egg', 'nest'], d: 'Yumurta, civciv, kuş, yuva: bir ailenin hikâyesi. Bu hikâyeyi yazan Allah’tır.' },
+  { it: ['sun', 'moon', 'star', 'night'], d: 'Gökyüzünün dört yüzü. Hepsini yerli yerine koyan Allah’tır. O Müdebbir’dir.' },
+  { it: ['tree', 'treeBare', 'treeSnow', 'sprout'], d: 'Bir ağacın dört hali. Onu her mevsimde ayrı şekle sokan Allah’tır.' },
+  /* Bölüm 10 */
+  { it: ['ant', 'bee', 'ladybug', 'spiderling'], d: 'Dört küçük canlı, dört ayrı kalıp. Hiçbirini unutmayan Allah’tır.' },
+  { it: ['cloud', 'rain', 'snow', 'drop'], d: 'Suyun dört şekli! Bir şeyi dört kılığa sokan Allah’tır. O Kadîr’dir.' },
+  { it: ['leaf', 'leafDry', 'feather', 'grass'], d: 'İnce uzun şekillerin bile her biri ayrı. Bu inceliği gören Allah’tır. O Basîr’dir.' },
+  { it: ['seed', 'acorn', 'pinecone', 'egg'], d: 'Dört kapalı sandık. Her birinin içine ayrı bir canlı yazan Allah’tır.' },
+  { it: ['hand', 'eye', 'ear', 'baby'], d: 'Bütün bu şekiller sende toplandı. Seni en güzel surette yaratan Allah’tır.' }
+];
+
+/* =========================================================
+   5. ETKİNLİK — MEVSİMLERİ BOYA  (renk, değişim, hikmet)
+   Risale-i Nur yöntemi: yeryüzü her mevsim yeniden giydirilir;
+   her rengin bir hikmeti, her değişimin bir idarecisi vardır.
+   ========================================================= */
+const SCENE = {
+  spring: { sky: 'oklch(0.95 0.03 225)', gr: 'oklch(0.89 0.08 145)', sun: 1, fall: G.pink },
+  summer: { sky: 'oklch(0.93 0.05 225)', gr: 'oklch(0.85 0.1 140)', sun: 1, fall: null },
+  autumn: { sky: 'oklch(0.95 0.035 70)', gr: 'oklch(0.86 0.07 100)', sun: 0.7, fall: G.orange },
+  winter: { sky: 'oklch(0.9 0.025 250)', gr: 'oklch(0.97 0.008 250)', sun: 0.3, fall: G.w },
+  night: { sky: 'oklch(0.5 0.06 275)', gr: 'oklch(0.6 0.06 160)', sun: 0, fall: null },
+  day: { sky: 'oklch(0.94 0.04 225)', gr: 'oklch(0.88 0.08 145)', sun: 1, fall: null }
+};
+/* hangi nesnenin hangi parçaları boyanır */
+const PARTS5 = {
+  tree: [1, 2, 3], flower: [2, 3, 4, 5, 6], tulip: [2, 3, 4, 5], sunflower: [2, 3, 4, 5, 6, 7, 8, 9, 10],
+  apple: [0], cherry: [3, 4], grape: [2, 3, 4, 5, 6, 7], orange: [0], strawberry: [0], lemon: [0],
+  pear: [0, 1], fig: [0], leaf: [0], grass: [0, 1, 2, 3, 4], cloud: [0, 1, 2, 3], sun: [0], moon: [0],
+  chick: [0, 1], lamb: [0, 1, 2, 3, 4, 5], ladybug: [1], butterfly: [0, 2], fish: [1], bird: [1, 2],
+  mushroom: [1], wheat: [1, 2, 3, 4, 5, 6, 7], watermelon: [2], snow: [0, 1, 2, 3], milk: [2], bee: [2],
+  honeyJar: [1], drop: [0, 1], egg: [1], star: [0, 1], acorn: [0], bread: [1], caterpillar: [0, 1, 2, 3],
+  cat: [1, 4], stone: [0], soil: [0], sprout: [2, 3]
+};
+const B5 = [
+  /* Bölüm 1 — dört mevsim, tek ağaç */
+  { o: 'tree', sc: 'spring', tag: 'İlkbahar', q: 'İlkbahar geldi! Ağaç çiçek açıyor. Onu hangi renge boyayalım?', ok: 'pink', pal: ['pink', 'green', 'orange', 'white'], d: 'Pespembe çiçekler! Ağacı baharda yeniden süsleyen Allah’tır.' },
+  { o: 'tree', sc: 'summer', tag: 'Yaz', q: 'Yaz geldi! Yapraklar hangi renk olur?', ok: 'green', pal: ['pink', 'green', 'orange', 'white'], d: 'Yemyeşil oldu! Gölgesinde serinleyelim diye yeşerten Allah’tır.' },
+  { o: 'tree', sc: 'autumn', tag: 'Sonbahar', q: 'Sonbahar geldi! Şimdi yapraklar hangi renge döner?', ok: 'orange', pal: ['pink', 'green', 'orange', 'white'], d: 'Turuncu yapraklar süzülüyor. Yaprağı düşerken bile süsleyen Allah’tır.' },
+  { o: 'tree', sc: 'winter', tag: 'Kış', q: 'Kış geldi! Ağacın üstünü ne örter?', ok: 'white', pal: ['pink', 'green', 'orange', 'white'], d: 'Bembeyaz kar! Mevsimleri sırayla değiştiren Allah’tır. O Müdebbir’dir.' },
+  { o: 'sun', sc: 'day', tag: 'Gündüz', q: 'Güneş doğdu! Güneş hangi renk?', ok: 'yellow', pal: ['yellow', 'blue', 'green', 'purple'], d: 'Sapsarı güneş! Onu bize lamba yapan Allah’tır. O Kadîr’dir.' },
+  /* Bölüm 2 — meyveler */
+  { o: 'apple', sc: 'summer', tag: 'Elma', q: 'Elma olgunlaştı. Onu hangi renge boyayalım?', ok: 'red', pal: ['red', 'blue', 'purple', 'grey'], d: 'Kıpkırmızı elma! Olgunlaştığını rengiyle haber veren Allah’tır.' },
+  { o: 'lemon', sc: 'summer', tag: 'Limon', q: 'Limon hangi renktir?', ok: 'yellow', pal: ['yellow', 'red', 'blue', 'brown'], d: 'Sapsarı limon! Her meyveye kendi rengini giydiren Allah’tır.' },
+  { o: 'orange', sc: 'winter', tag: 'Portakal', q: 'Portakal kışın olgunlaşır. Rengi ne?', ok: 'orange', pal: ['orange', 'green', 'blue', 'white'], d: 'Turuncu portakal! Kışın bize vitamin gönderen Allah’tır. O Rahîm’dir.' },
+  { o: 'grape', sc: 'autumn', tag: 'Üzüm', q: 'Üzüm salkımı hangi renk?', ok: 'purple', pal: ['purple', 'yellow', 'white', 'brown'], d: 'Mosmor üzümler! Bir çubuktan bu tatlıyı çıkaran Allah’tır. O Kerîm’dir.' },
+  { o: 'strawberry', sc: 'spring', tag: 'Çilek', q: 'Çilek hangi renge boyanır?', ok: 'red', pal: ['red', 'blue', 'grey', 'brown'], d: 'Kırmızı çilek! Topraktan bu rengi çıkaran Allah’tır.' },
+  /* Bölüm 3 — gök ve hava */
+  { o: 'cloud', sc: 'day', tag: 'Bulut', q: 'Güzel havada bulut hangi renk?', ok: 'white', pal: ['white', 'red', 'green', 'brown'], d: 'Bembeyaz bulut! Onu pamuk gibi gökte tutan Allah’tır.' },
+  { o: 'moon', sc: 'night', tag: 'Gece', q: 'Gece oldu. Ay hangi renk parlar?', ok: 'cream', pal: ['cream', 'green', 'red', 'brown'], d: 'Ay ışıl ışıl! Geceye yumuşak bir lamba asan Allah’tır.' },
+  { o: 'drop', sc: 'spring', tag: 'Yağmur', q: 'Yağmur damlası hangi renk görünür?', ok: 'blue', pal: ['blue', 'red', 'orange', 'brown'], d: 'Masmavi damla! Her damlayı tek tek indiren Allah’tır.' },
+  { o: 'snow', sc: 'winter', tag: 'Kar', q: 'Kar tanesi hangi renk?', ok: 'white', pal: ['white', 'black', 'red', 'green'], d: 'Bembeyaz kar! Yeryüzüne beyaz bir yorgan örten Allah’tır.' },
+  { o: 'star', sc: 'night', tag: 'Yıldız', q: 'Gökteki yıldız hangi renk parlar?', ok: 'gold', pal: ['gold', 'green', 'brown', 'purple'], d: 'Altın gibi yıldız! Gökyüzünü kandillerle süsleyen Allah’tır. O Müzeyyin’dir.' },
+  /* Bölüm 4 — hayvanlar */
+  { o: 'chick', sc: 'spring', tag: 'Civciv', q: 'Civciv hangi renk?', ok: 'yellow', pal: ['yellow', 'blue', 'purple', 'green'], d: 'Sapsarı civciv! Ona yumuşacık tüyler giydiren Allah’tır.' },
+  { o: 'lamb', sc: 'spring', tag: 'Kuzu', q: 'Kuzunun yünü hangi renk?', ok: 'white', pal: ['white', 'green', 'red', 'blue'], d: 'Bembeyaz kuzu! Onu yünle giydiren, bizi de onunla ısıtan Allah’tır.' },
+  { o: 'ladybug', sc: 'summer', tag: 'Uğur böceği', q: 'Uğur böceğinin sırtı hangi renk?', ok: 'red', pal: ['red', 'blue', 'white', 'green'], d: 'Kıpkırmızı! Küçücük böceği bile süsleyen Allah’tır.' },
+  { o: 'fish', sc: 'summer', tag: 'Balık', q: 'Denizdeki balığı hangi renge boyayalım?', ok: 'blue', pal: ['blue', 'brown', 'pink', 'black'], d: 'Masmavi balık! Rengini suya uyduran Allah’tır. O Hakîm’dir.' },
+  { o: 'bee', sc: 'summer', tag: 'Arı', q: 'Arının gövdesi hangi renk?', ok: 'yellow', pal: ['yellow', 'blue', 'pink', 'green'], d: 'Sarı siyah çizgili arı! Ona bu elbiseyi giydiren Allah’tır.' },
+  /* Bölüm 5 (Seviye 2) — değişim ve sebep */
+  { o: 'apple', sc: 'spring', tag: 'Ham elma', q: 'Elma daha olgunlaşmadı. Ham elma hangi renk?', ok: 'green', pal: ['green', 'red', 'yellow', 'purple'], d: 'Yeşilken “daha bekle” diyor. Meyveye bu dili veren Allah’tır.' },
+  { o: 'leaf', sc: 'autumn', tag: 'Sonbahar', q: 'Sonbaharda yaprak dalından ayrılıyor. Rengi neye döner?', ok: 'orange', pal: ['orange', 'green', 'blue', 'pink'], d: 'Yaprak görevini bitirdi, güzelce uğurlandı. Her şeyi vaktinde yapan Allah’tır.' },
+  { o: 'grass', sc: 'spring', tag: 'Yağmurdan sonra', q: 'Yağmur yağdı. Kuru çimen hangi renge döner?', ok: 'green', pal: ['green', 'brown', 'grey', 'yellow'], d: 'Yemyeşil oldu! Ölü toprağı dirilten Allah’tır. O Muhyî’dir.' },
+  { o: 'grass', sc: 'summer', tag: 'Susuz yaz', q: 'Hiç yağmur yağmadı. Çimen hangi renge döner?', ok: 'yellow', pal: ['yellow', 'green', 'blue', 'pink'], d: 'Sararan çimen yağmur istiyor. O isteği de duyan Allah’tır. O Semî’dir.' },
+  { o: 'wheat', sc: 'summer', tag: 'Hasat', q: 'Buğday olgunlaştı. Tarla hangi renk?', ok: 'gold', pal: ['gold', 'green', 'red', 'blue'], d: 'Altın sarısı başaklar! Bir taneyi yüz yapan Allah’tır. O Kerîm’dir.' },
+  /* Bölüm 6 */
+  { o: 'cloud', sc: 'autumn', tag: 'Yağmur bulutu', q: 'Yağmur yüklü bulut hangi renk olur?', ok: 'grey', pal: ['grey', 'white', 'yellow', 'pink'], d: 'Gri bulut su taşıyor! Onu sulayıcı yapan Allah’tır.' },
+  { o: 'cherry', sc: 'summer', tag: 'Kiraz', q: 'Kirazlar olgunlaştı. Rengi ne oldu?', ok: 'red', pal: ['red', 'green', 'yellow', 'orange'], d: 'Kıpkırmızı kirazlar! Dalı küpe gibi süsleyen Allah’tır.' },
+  { o: 'sprout', sc: 'spring', tag: 'Filiz', q: 'Topraktan yeni filiz çıktı. Yaprakları hangi renk?', ok: 'lime', pal: ['lime', 'brown', 'orange', 'grey'], d: 'Taptaze yeşil! Sert toprağı yumuşak filize yol yapan Allah’tır.' },
+  { o: 'mushroom', sc: 'autumn', tag: 'Mantar', q: 'Bu mantarın şapkası hangi renk?', ok: 'red', pal: ['red', 'pink', 'orange', 'purple'], d: 'Kırmızı şapkalı mantar! Bir gecede bitiren Allah’tır. O Kadîr’dir.' },
+  { o: 'pear', sc: 'autumn', tag: 'Armut', q: 'Armut olgunlaşınca hangi renk olur?', ok: 'lime', pal: ['lime', 'red', 'purple', 'blue'], d: 'Sarı yeşil armut! Her meyveye ayrı tat ve renk veren Allah’tır.' },
+  /* Bölüm 7 */
+  { o: 'sunflower', sc: 'summer', tag: 'Ayçiçeği', q: 'Ayçiçeği güneşe benzer. Yaprakları hangi renk?', ok: 'yellow', pal: ['yellow', 'gold', 'orange', 'cream'], d: 'Sapsarı! Onu güneşe döndüren Allah’tır.' },
+  { o: 'tulip', sc: 'spring', tag: 'Lale', q: 'Baharın habercisi lale hangi renk açtı?', ok: 'red', pal: ['red', 'pink', 'orange', 'purple'], d: 'Kırmızı lale! Soğandan bu çiçeği çıkaran Allah’tır. O Sâni’dir.' },
+  { o: 'butterfly', sc: 'spring', tag: 'Kelebek', q: 'Kelebek çiçekler arasında saklanıyor. Kanadı hangi renk olsun?', ok: 'pink', pal: ['pink', 'black', 'brown', 'grey'], d: 'Çiçek renginde kanat! Onu renkle koruyan Allah’tır. O Hafîz’dir.' },
+  { o: 'caterpillar', sc: 'summer', tag: 'Tırtıl', q: 'Tırtıl yaprakta saklanıyor. Hangi renk olursa görünmez?', ok: 'green', pal: ['green', 'red', 'white', 'purple'], d: 'Yaprak rengi! Küçük tırtılı böyle koruyan Allah’tır. O Hafîz’dir.' },
+  { o: 'watermelon', sc: 'summer', tag: 'Karpuz', q: 'Karpuzu kestik. İçi hangi renk?', ok: 'red', pal: ['red', 'green', 'yellow', 'white'], d: 'Dışı yeşil, içi kırmızı! Yazın sıcağında bu serinliği gönderen Allah’tır.' },
+  /* Bölüm 8 */
+  { o: 'fig', sc: 'autumn', tag: 'İncir', q: 'İncir olgunlaşınca hangi renk olur?', ok: 'purple', pal: ['purple', 'blue', 'pink', 'grey'], d: 'Mor incir! İçine bin çekirdek saklayan Allah’tır.' },
+  { o: 'honeyJar', sc: 'summer', tag: 'Bal', q: 'Kavanozdaki bal hangi renk?', ok: 'gold', pal: ['gold', 'yellow', 'orange', 'brown'], d: 'Altın gibi bal! Arıya bu tatlıyı yaptıran Allah’tır. O Mün’im’dir.' },
+  { o: 'milk', sc: 'day', tag: 'Süt', q: 'Süt hangi renk?', ok: 'white', pal: ['white', 'cream', 'grey', 'yellow'], d: 'Bembeyaz süt! Yeşil ottan beyaz süt çıkaran Allah’tır. O Kadîr’dir.' },
+  { o: 'bread', sc: 'day', tag: 'Ekmek', q: 'Fırından çıkan ekmek hangi renk?', ok: 'brown', pal: ['brown', 'grey', 'black', 'purple'], d: 'Nar gibi kızarmış ekmek! Rızkımızı veren Allah’tır. O Rezzâk’tır.' },
+  { o: 'egg', sc: 'day', tag: 'Yumurta', q: 'Tavuğun yumurtası hangi renk?', ok: 'cream', pal: ['cream', 'grey', 'blue', 'pink'], d: 'Krem rengi yumurta! İçindeki canı kabukla koruyan Allah’tır.' },
+  /* Bölüm 9 (Seviye 3) — iki adımlı düşünme */
+  { o: 'tree', sc: 'winter', tag: 'Kar eriyince', q: 'Kar eridi, güneş ısıttı. Ağaçta ilk hangi renk görünür?', ok: 'lime', pal: ['lime', 'white', 'orange', 'brown'], d: 'Taze yeşil tomurcuklar! Kıştan sonra baharı getiren Allah’tır. O Muhyî’dir.' },
+  { o: 'cloud', sc: 'autumn', tag: 'Gün batımı', q: 'Güneş batarken bulutlar hangi renge boyanır?', ok: 'pink', pal: ['pink', 'green', 'white', 'grey'], d: 'Pembe bulutlar! Her akşam gökyüzüne yeni bir tablo çizen Allah’tır.' },
+  { o: 'leaf', sc: 'autumn', tag: 'Kuruyan yaprak', q: 'Yaprak yere düştü ve kurudu. Son rengi ne olur?', ok: 'brown', pal: ['brown', 'orange', 'yellow', 'green'], d: 'Kahverengi yaprak toprağa karışıp yeni ağaca gıda olur. Hiçbir şeyi boşa harcamayan Allah’tır.' },
+  { o: 'chick', sc: 'summer', tag: 'Büyüyen civciv', q: 'Civciv büyüdü, tavuk oldu. Tüyleri hangi renge döndü?', ok: 'brown', pal: ['brown', 'yellow', 'blue', 'pink'], d: 'Renk değişti ama o yine aynı canlı. Büyüten ve değiştiren Allah’tır.' },
+  { o: 'bird', sc: 'winter', tag: 'Kar kuşu', q: 'Bu kuş karda yaşıyor. Hangi renk olursa görünmez?', ok: 'white', pal: ['white', 'red', 'black', 'green'], d: 'Kar rengi tüyler! Her canlıyı yaşadığı yere göre giydiren Allah’tır.' },
+  /* Bölüm 10 */
+  { o: 'apple', sc: 'autumn', tag: 'Sarı elma', q: 'Bu elma kırmızı da yeşil de değil. Güneş rengi. Hangisi?', ok: 'yellow', pal: ['yellow', 'red', 'green', 'orange'], d: 'Aynı ağaçtan üç renk elma! Çeşit çeşit ikram eden Allah’tır. O Kerîm’dir.' },
+  { o: 'stone', sc: 'day', tag: 'Taş', q: 'Yolun kenarındaki taş hangi renk?', ok: 'grey', pal: ['grey', 'black', 'white', 'brown'], d: 'Gri taş da bir sanat! Canlıya da cansıza da şekil veren Allah’tır.' },
+  { o: 'soil', sc: 'spring', tag: 'Toprak', q: 'Bütün renkli çiçekler nereden çıktı? Toprak hangi renk?', ok: 'brown', pal: ['brown', 'black', 'grey', 'orange'], d: 'Tek renkli topraktan yüz renkli çiçek! Bu Allah’ın sanatı. O Sâni’dir.' },
+  { o: 'flower', sc: 'spring', tag: 'Arı için', q: 'Çiçek arıyı çağırmak istiyor. Hangi renk onu uzaktan gösterir?', ok: 'pink', pal: ['pink', 'green', 'brown', 'grey'], d: 'Parlak renk bir davetiye! Çiçeği arıya, arıyı çiçeğe yardım ettiren Allah’tır.' },
+  { o: 'tree', sc: 'spring', tag: 'Yeniden bahar', q: 'Bir yıl geçti, yine bahar! Ağaç yine hangi rengi giyer?', ok: 'pink', pal: ['pink', 'orange', 'white', 'brown'], d: 'Her yıl aynı güzellik yeniden! Mevsimleri şaşırmadan çeviren Allah’tır. O Müdebbir’dir.' }
+];
+
+const BANK = { g1: B1, g2: B2, g3: B3, g4: B4, g5: B5 };
+
+
+/* =========================================================
+   OYUN MANTIĞI — 5 etkinlik × 10 bölüm × 5 soru
+   ========================================================= */
+const C = { blue: G.blue, pink: G.pinkD, yellow: G.yellow, green: G.green, lilac: G.lilac, ink: G.ink };
+const GLOW_AN = 'tbPulse 1.1s ease-in-out infinite';
+const GAMES = {
+  g1: { t: 'Susamış Çiçek', sub: 'Bu Kimin Eseri?', c: C.blue, badge: 'Yağmur Rozeti' },
+  g2: { t: 'Kelebek Kanadı', sub: 'Sanat Galerisi', c: C.lilac, badge: 'Kanat Rozeti' },
+  g3: { t: 'İsimlerle Tanış', sub: 'Esma-i Hüsna', c: C.yellow, badge: 'İsim Rozeti' },
+  g4: { t: 'Gölgesini Bul', sub: 'Bu Kimin Eseri?', c: C.green, badge: 'Gölge Rozeti' },
+  g5: { t: 'Mevsimleri Boya', sub: 'Sanat Galerisi', c: 'oklch(0.84 0.1 60)', badge: 'Mevsim Rozeti' }
+};
+const GKEYS = ['g1', 'g2', 'g3', 'g4', 'g5'];
+const LEVEL = ch => (ch < 4 ? 1 : ch < 8 ? 2 : 3);
+const LEVEL_BG = { 1: 'oklch(0.93 0.06 150)', 2: 'oklch(0.93 0.07 92)', 3: 'oklch(0.92 0.05 330)' };
+const W2 = ['Hmm, öbür yanda bu nokta hangi renk? Bir bakalım.', 'Çok yaklaştın! Karşı tarafa bir daha bak.'];
+const OK2 = ['Harika, tıpatıp aynı!', 'Ne güzel eşledin!'];
+const INTRO4 = 'Her eserin bir gölgesi var. Her birini kendi gölgesine sürükle.';
+const W4 = ['Bu gölge ona pek uymadı. Başka bir gölgeye bakalım mı?', 'Çok yaklaştın! Şekline dikkatlice bak.'];
+const OK4 = ['İşte gölgesini buldu!', 'Tam oturdu, ne güzel!'];
+const HINT = 'İpucu Kelebeği geldi! Bak, nerede uçuyor?';
+const NAK = 'Bu burnu, bu kulağı, bu yüzü, bu saçı, bu kaşı, bu gözü... Allah yarattı!';
+const WORDS = ['Bu burnu,', 'bu kulağı,', 'bu yüzü,', 'bu saçı,', 'bu kaşı,', 'bu gözü', 'Allah yarattı.'];
+const RING = Array.from({ length: 14 }, (_, i) => { const a = i / 14 * Math.PI * 2; return { x: Math.round(95 + 96 * Math.cos(a)), y: Math.round(95 + 96 * Math.sin(a)) }; });
+const CONF = Array.from({ length: 14 }, (_, i) => ({ x: 20 + i * 58, c: [C.blue, C.pink, C.yellow, C.green, C.lilac][i % 5], d: (4 + (i * 7 % 5) * 0.6).toFixed(1), w: ((i * 3) % 7 * 0.5).toFixed(1) }));
+const FLAKES = Array.from({ length: 12 }, (_, i) => ({ x: 16 + i * 46, d: (3.6 + (i * 7 % 5) * 0.5).toFixed(1), w: ((i * 3) % 7 * 0.4).toFixed(1) }));
+const SLOTS = 12;
+const EMPTY = { l: 0, t: 0, w: 0, h: 0, r: '0px', bg: 'transparent', tf: 'none', bd: '0px solid transparent', sh: 'none', an: 'none' };
+const UNPAINTED = 'oklch(0.9 0.015 285)';
+const NOOP = function () {};
+
+function scalePx(s, k) { return String(s).replace(/(-?\d+(?:\.\d+)?)px/g, (m, n) => (Math.round(n * k * 10) / 10) + 'px'); }
+function part(p, k) {
+  return { l: p.l * k, t: p.t * k, w: p.w * k, h: p.h * k, r: scalePx(p.r, k), bg: p.bg, tf: p.tf || 'none',
+    bd: p.bd ? scalePx(p.bd, Math.max(k, 0.6)) : '0px solid transparent', sh: p.sh ? scalePx(p.sh, k) : 'none', an: p.an || 'none' };
+}
+function slots(parts, k) {
+  const o = {};
+  for (let i = 0; i < SLOTS; i++) o['p' + i] = parts[i] ? part(parts[i], k) : EMPTY;
+  return o;
+}
+/* tohumlu, her seferinde aynı sonucu veren karıştırma: doğru cevap hep aynı yerde durmasın */
+function mix(arr, seed) {
+  const a = arr.slice(); let s = seed * 9301 + 49297;
+  for (let i = a.length - 1; i > 0; i--) { s = (s * 9301 + 49297) % 233280; const j = Math.floor(s / 233280 * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; }
+  return a;
+}
+function daDe(word) {
+  const m = word.toLowerCase().match(/[aıoueiöü]/g); const v = m ? m[m.length - 1] : 'e';
+  return 'aıou'.indexOf(v) >= 0 ? 'da' : 'de';
+}
+function loadProg() {
+  try { const p = JSON.parse(window.localStorage.getItem('tb_prog_v1') || '{}'); return (p && typeof p === 'object') ? p : {}; } catch (e) { return {}; }
+}
+function saveProg(p) { try { window.localStorage.setItem('tb_prog_v1', JSON.stringify(p)); } catch (e) {} }
+
+class Component extends DCLogic {
+  state = { screen: 'home', game: 'g1', ch: 0, qi: 0, drag: null, wrongs: 0, msg: '', hint: false, ht: [], hx: 900, hy: -70,
+    solved: false, fill: [], sh: {}, g3ok: '', prog: loadProg(), nak: -1,
+    vw: window.innerWidth, vh: window.innerHeight, lock: false };
+
+  componentDidMount() {
+    this.timers = []; this.pos = {};
+    this.mv = e => { if (!this.start) return; const s = this.sc || 1;
+      this.setState({ drag: { id: this.start.id, dx: (e.clientX - this.start.x) / s, dy: (e.clientY - this.start.y) / s } }); };
+    this.up = e => { if (!this.start) return; const st = this.start; this.start = null;
+      const moved = Math.hypot(e.clientX - st.x, e.clientY - st.y);
+      const zone = moved > 12 ? this.findZone(e.clientX, e.clientY) : null;
+      this.setState({ drag: null });
+      if (zone) this.drop(st.id, zone);
+      else if (moved <= 12 && st.name) this.speak(st.name); };
+    this.rs = () => this.setState({ vw: window.innerWidth, vh: window.innerHeight });
+    window.addEventListener('pointermove', this.mv);
+    window.addEventListener('pointerup', this.up);
+    window.addEventListener('pointercancel', this.up);
+    window.addEventListener('resize', this.rs);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('pointermove', this.mv); window.removeEventListener('pointerup', this.up);
+    window.removeEventListener('pointercancel', this.up); window.removeEventListener('resize', this.rs);
+    this.clear();
+  }
+  later(fn, ms) { this.timers.push(setTimeout(fn, ms)); }
+  clear() { (this.timers || []).forEach(clearTimeout); this.timers = []; clearInterval(this.nakT); }
+  speak(t) {
+    if (this.props.voice === false) return;
+    try { const ss = window.speechSynthesis; ss.cancel(); const u = new SpeechSynthesisUtterance(t);
+      u.lang = 'tr-TR'; u.rate = 0.92; u.pitch = 1.15;
+      const v = ss.getVoices().find(v => (v.lang || '').toLowerCase().startsWith('tr')); if (v) u.voice = v;
+      ss.speak(u); } catch (e) {}
+  }
+  say(msg) { this.setState({ msg }); this.speak(msg); }
+  findZone(x, y) {
+    let best = null, bd = 1e9;
+    document.querySelectorAll('[data-zone]').forEach(el => {
+      const z = el.getAttribute('data-zone'); if (!z || z === '-') return;
+      const r = el.getBoundingClientRect();
+      const dx = Math.max(r.left - x, 0, x - r.right), dy = Math.max(r.top - y, 0, y - r.bottom);
+      const d = Math.hypot(dx, dy); if (d < bd) { bd = d; best = z; }
+    });
+    return bd < 46 * (this.sc || 1) ? best : null;
+  }
+
+  /* ----- akış ----- */
+  item(st) { const s = st || this.state; return BANK[s.game][s.ch * 5 + s.qi]; }
+  seed(st) { const s = st || this.state; return GKEYS.indexOf(s.game) * 100 + s.ch * 5 + s.qi + 1; }
+  question(game, it) { return game === 'g4' ? INTRO4 : it.q; }
+  fresh() { return { drag: null, wrongs: 0, hint: false, ht: [], solved: false, fill: [], sh: {}, g3ok: '', lock: false }; }
+  goHome() { this.clear(); this.start = null; this.setState(Object.assign(this.fresh(), { screen: 'home', msg: '', nak: -1 })); }
+  goBadges() { this.clear(); this.setState(Object.assign(this.fresh(), { screen: 'badges', msg: '' })); }
+  goMap(game) {
+    this.clear(); this.start = null;
+    this.setState(Object.assign(this.fresh(), { screen: 'map', game, msg: '', nak: -1 }));
+    this.speak(GAMES[game].t + '. Bir bölüm seç.');
+  }
+  done(game) { return this.state.prog[game] || 0; }
+  open(game, ch) { return this.props.unlockAll !== false || ch <= this.done(game); }
+  startCh(ch) {
+    const game = this.state.game;
+    if (!this.open(game, ch)) { this.speak('Önce bir önceki bölümü bitirelim.'); return; }
+    this.clear(); this.start = null;
+    const q = this.question(game, BANK[game][ch * 5]);
+    this.setState(Object.assign(this.fresh(), { screen: game, ch, qi: 0, msg: q, nak: -1 }));
+    this.speak(q);
+  }
+  solve(msg, ms) {
+    this.setState({ solved: true, lock: true, hint: false, wrongs: 0 }); this.say(msg);
+    this.later(() => this.next(), ms || 4200);
+  }
+  next() {
+    const s = this.state;
+    if (s.qi < 4) {
+      const st = Object.assign(this.fresh(), { qi: s.qi + 1 });
+      const q = this.question(s.game, BANK[s.game][s.ch * 5 + s.qi + 1]);
+      st.msg = q; this.setState(st); this.speak(q);
+    } else this.reward();
+  }
+  reward() {
+    this.clear();
+    const s = this.state, prog = Object.assign({}, s.prog);
+    prog[s.game] = Math.max(prog[s.game] || 0, s.ch + 1); saveProg(prog);
+    this.setState({ screen: 'reward', nak: -1, prog, lock: false, hint: false, drag: null });
+    this.later(() => {
+      this.speak(NAK); let i = 0; this.setState({ nak: 0 });
+      this.nakT = setInterval(() => { i++; if (i > 6) { clearInterval(this.nakT); return; } this.setState({ nak: i }); }, 850);
+    }, 900);
+  }
+  nextCh() { if (this.state.ch < 9) this.startCh(this.state.ch + 1); else this.goMap(this.state.game); }
+
+  /* ----- ipucu ve yanlış ----- */
+  hintTargets() {
+    const s = this.state, it = this.item(), g = s.game;
+    if (g === 'g1') return ['o' + this.opts.indexOf(it.ok), 'target'];
+    if (g === 'g2') { const i = it.cols.findIndex((c, k) => !s.fill[k]); return ['c' + this.opts.indexOf(it.cols[i]), 'spot' + i]; }
+    if (g === 'g3') return ['nimet', 'card' + this.opts.indexOf(it.a)];
+    if (g === 'g4') { const i = it.it.findIndex(k => !s.sh[k]); return ['i' + i, 'sh' + i]; }
+    return ['c' + this.opts.indexOf(it.ok), 'target'];
+  }
+  wrong(msg) {
+    const w = this.state.wrongs + 1; this.setState({ wrongs: w });
+    if (w >= (this.props.hintAfter ?? 2) && !this.state.hint) {
+      const ht = this.hintTargets(); const p = this.pos[ht[0]] || { x: 400, y: 150 };
+      this.setState({ hint: true, ht, hx: 900, hy: -70 });
+      this.later(() => this.setState({ hx: p.x, hy: p.y }), 60);
+      this.say(msg + ' ' + HINT);
+    } else this.say(msg);
+  }
+  drop(id, zone) {
+    const s = this.state; if (s.lock) return;
+    const it = this.item(), g = s.screen;
+    if (g === 'g1') {
+      if (zone !== 'target' || id[0] !== 'o') return;
+      const a = this.opts[+id.slice(1)];
+      if (a === it.ok) this.solve(it.d, 5200);
+      else { const n = NAMES[a]; this.wrong(n + ' ' + daDe(n) + ' güzel bir nimet! Ama ' + it.nd + '. Bir daha bakalım mı?'); }
+    } else if (g === 'g2') {
+      if (zone.indexOf('spot') !== 0 || id[0] !== 'c') return;
+      const i = +zone.slice(4); if (s.fill[i]) return;
+      if (it.cols[i] === this.opts[+id.slice(1)]) {
+        const fill = s.fill.slice(); fill[i] = true;
+        const n = it.cols.filter((c, k) => fill[k]).length;
+        if (n === it.cols.length) { this.setState({ fill }); this.solve(it.d, 5000); }
+        else { this.setState({ fill, hint: false, wrongs: 0 }); this.say(OK2[n % 2]); }
+      } else this.wrong(W2[s.wrongs % 2]);
+    } else if (g === 'g3') {
+      if (zone.indexOf('card') !== 0 || id !== 'nimet') return;
+      const k = this.opts[+zone.slice(4)];
+      if (k === it.a) { this.setState({ g3ok: k }); this.solve(it.ok, 4200); }
+      else this.wrong(ESMA[k].n + ', ' + ESMA[k].m.toLowerCase() + ' demek. O da çok güzel bir isim! Ama bu nimete bir daha bakalım mı?');
+    } else if (g === 'g4') {
+      if (zone.indexOf('sh') !== 0 || id[0] !== 'i') return;
+      const mine = it.it[+id.slice(1)], target = it.it[+zone.slice(2)];
+      if (s.sh[target] || s.sh[mine]) return;
+      if (mine === target) {
+        const sh = Object.assign({}, s.sh); sh[mine] = true; const n = Object.keys(sh).length;
+        if (n === it.it.length) { this.setState({ sh }); this.solve(it.d, 5200); }
+        else { this.setState({ sh, hint: false, wrongs: 0 }); this.say(OK4[n % 2]); }
+      } else this.wrong(W4[s.wrongs % 2]);
+    } else if (g === 'g5') {
+      if (zone !== 'target' || id[0] !== 'c') return;
+      const c = this.opts[+id.slice(1)];
+      if (c === it.ok) this.solve(it.d, 5000);
+      else this.wrong(s.wrongs % 2 === 0 ? 'Bu ' + PAINT[c].n + ' de çok güzel bir renk! Ama burada başka bir renk gerek.' : 'Hmm, bir düşünelim. Bir daha deneyelim mi?');
+    }
+  }
+
+  /* ----- çizim ----- */
+  renderVals() {
+    const s = this.state, p = this.props;
+    const frame = p.showFrame !== false;
+    const W = 844 + (frame ? 28 : 0), H = 390 + (frame ? 28 : 0);
+    const sc = Math.min((s.vw - 24) / W, (s.vh - 24) / H, 1.8); this.sc = sc;
+    const inGame = !!GAMES[s.screen];
+    const glow = k => s.hint && s.ht.indexOf(k) >= 0;
+    const pos = {}; this.pos = pos;
+    const groups = [], cards = [];
+    /* bir grup: sürüklenebilir nesne, hedef bölge ya da süs */
+    const add = (parts, x, y, w, h, k, o) => {
+      o = o || {};
+      const d = o.id && s.drag && s.drag.id === o.id ? s.drag : null;
+      const g = Object.assign({
+        x, y, w, h, zone: o.zone || '-', br: o.br || '30px', f: o.f || 'none', to: o.to || '50% 50%',
+        op: o.op === undefined ? 1 : o.op, cur: o.id ? 'grab' : 'default', click: o.click || NOOP,
+        z: d ? 50 : (o.z || 5),
+        tf: d ? 'translate(' + d.dx + 'px,' + d.dy + 'px) scale(1.08)' : (o.tf || 'translate(0px,0px) scale(1)'),
+        tr: d ? 'none' : 'transform .45s cubic-bezier(.3,1.6,.5,1), opacity .4s, filter .6s',
+        an: o.an || ((o.id && glow(o.id) && !d) || (o.zone && glow(o.zone)) ? GLOW_AN : 'none'),
+        down: o.id ? (e => { if (this.state.lock) return; e.preventDefault(); this.start = { id: o.id, name: o.name, x: e.clientX, y: e.clientY }; this.setState({ drag: { id: o.id, dx: 0, dy: 0 } }); }) : NOOP
+      }, slots(parts, k));
+      if (o.id) pos[o.id] = { x: x + w / 2 - 32, y: y - 34 };
+      groups.push(g);
+    };
+    const atom = (key, x, y, size, o) => add(A[key], x, y, size, size, size / 100, o);
+    const swatch = (i, key, x, y, size) => add(
+      [{ l: 0, t: 0, w: 100, h: 100, r: '50%', bg: PAINT[key].c, bd: '5px solid #fff', sh: '0 4px 0 rgba(60,50,90,.14), 0 0 0 2px oklch(0.88 0.03 250)' }],
+      x, y, size, size, size / 100, { id: 'c' + i, name: PAINT[key].n, br: '50%' });
+
+    let se = SCENE.day, flakes = [], tag = '', n = 5;
+    if (inGame) {
+      const it = this.item(), seed = this.seed();
+      if (s.screen === 'g1') {
+        this.opts = mix(it.op, seed);
+        atom(s.solved ? (it.s2 || it.s) : it.s, 600, 132, 190, { zone: 'target', br: '60px', z: 4, an: s.solved ? 'tbPop .6s ease-out both' : undefined });
+        if (s.solved) atom(it.ok, 560, 70, 84, { an: 'tbPop .6s ease-out both', z: 6 });
+        this.opts.forEach((a, i) => atom(a, 62 + i * 140, 240, 100, { id: 'o' + i, name: NAMES[a], op: s.solved && a === it.ok ? 0 : 1 }));
+      } else if (s.screen === 'g2') {
+        this.opts = mix(it.pal, seed);
+        const S = SYM[it.sh];
+        add(S.parts, 264, 80, 150, 215, 1, { z: 3, to: '100% 50%', tf: 'none', an: s.solved ? 'tbFlapL .45s ease-in-out 6' : 'none' });
+        add(S.parts, 430, 80, 150, 215, 1, { z: 3, to: '0% 50%', tf: 'scaleX(-1)', an: s.solved ? 'tbFlapR .45s ease-in-out 6' : 'none' });
+        if (S.body) add([{ l: 14, t: 16, w: 16, h: 200, r: '8px', bg: G.ink }, { l: 0, t: 0, w: 4, h: 26, r: '2px', bg: G.ink, tf: 'rotate(-25deg)' }, { l: 40, t: 0, w: 4, h: 26, r: '2px', bg: G.ink, tf: 'rotate(25deg)' }], 400, 58, 44, 220, 1, { z: 4, tf: 'none' });
+        else add([{ l: 0, t: 0, w: 44, h: 44, r: '50%', bg: G.yellow, bd: '4px solid #fff' }, { l: 18, t: 44, w: 8, h: 90, r: '4px', bg: G.stem }], 400, 150, 44, 140, 1, { z: 4, tf: 'none' });
+        it.cols.forEach((cKey, i) => {
+          const q = S.sp[i], on = !!s.fill[i];
+          add([{ l: 0, t: 0, w: q.s, h: q.s, r: '50%', bg: on ? PAINT[cKey].c : 'rgba(255,255,255,.6)', bd: on ? '0px solid transparent' : '3px dashed oklch(0.6 0.08 300)' }],
+            264 + q.x, 80 + q.y, q.s, q.s, 1, { zone: 'spot' + i, br: '50%', z: 6, tf: 'none' });
+          add([{ l: 0, t: 0, w: q.s, h: q.s, r: '50%', bg: PAINT[cKey].c }], 430 + 150 - q.x - q.s, 80 + q.y, q.s, q.s, 1, { br: '50%', z: 6, tf: 'none' });
+        });
+        const np = this.opts.length, size = np > 4 ? 50 : (np > 3 ? 60 : 64), gap = np > 4 ? 6 : 8;
+        const y0 = 220 - (np * size + (np - 1) * gap) / 2;
+        this.opts.forEach((cKey, i) => swatch(i, cKey, 744 - size / 2, y0 + i * (size + gap), size));
+        n = 5;
+      } else if (s.screen === 'g3') {
+        this.opts = mix(it.op, seed);
+        atom(it.n, 84, 150, 130, { id: 'nimet', name: NAMES[it.n], br: '40px', op: s.solved ? 0 : 1 });
+        this.opts.forEach((k, i) => {
+          const E = ESMA[k], ok = s.g3ok === k;
+          cards.push(Object.assign({ zone: 'card' + i, x: 296 + i * 172, bg: E.bg, name: E.n, m: E.m,
+            bd: ok ? '5px solid oklch(0.62 0.14 150)' : '5px solid #fff', tf: ok ? 'scale(1.05)' : 'scale(1)',
+            an: glow('card' + i) ? GLOW_AN : 'none', click: () => this.speak(E.n + ': ' + E.m.toLowerCase() + '.') }, slots(A[E.ic], 0.84)));
+          pos['card' + i] = { x: 296 + i * 172 + 46, y: 62 };
+        });
+      } else if (s.screen === 'g4') {
+        const N = it.it.length, order = mix(it.it.map((_, i) => i), seed), order2 = mix(it.it.map((_, i) => i), seed + 7);
+        const xs = N === 4 ? [92, 272, 452, 632] : [142, 362, 582];
+        this.opts = it.it;
+        order.forEach((idx, slot) => {
+          const k = it.it[idx], on = !!s.sh[k];
+          atom(k, xs[slot] + 10, 106, 100, { zone: 'sh' + idx, br: '34px', z: 3, f: on ? 'none' : 'brightness(0)', op: on ? 1 : 0.2, tf: 'none' });
+        });
+        order2.forEach((idx, slot) => {
+          const k = it.it[idx];
+          atom(k, xs[slot] + 10, 258, 100, { id: 'i' + idx, name: NAMES[k], op: s.sh[k] ? 0 : 1 });
+        });
+      } else if (s.screen === 'g5') {
+        this.opts = mix(it.pal, seed);
+        se = SCENE[it.sc]; tag = it.tag;
+        const paint = PARTS5[it.o], col = s.solved ? PAINT[it.ok].c : UNPAINTED;
+        const parts = A[it.o].map((q, i) => paint.indexOf(i) >= 0 ? Object.assign({}, q, { bg: col, sh: undefined }) : q);
+        add(parts, 217, 138, 190, 190, 1.9, { zone: 'target', br: '70px', z: 4, tf: 'none' });
+        const P = [[636, 104], [722, 104], [636, 196], [722, 196]];
+        this.opts.forEach((cKey, i) => swatch(i, cKey, P[i][0], P[i][1], 72));
+        if (s.solved && se.fall) flakes = FLAKES.map(k => Object.assign({}, k, { c: se.fall }));
+      }
+    }
+
+    const part2 = (i, base, big) => {
+      const on = s.nak === i || s.nak === 6;
+      return { bg: on ? (i === 2 || i === 3 ? base : C.pink) : base, tf: on ? 'scale(' + (big || 1.25) + ')' : 'scale(1)',
+        sh: on ? '0 0 0 5px rgba(255,238,160,.95), 0 0 26px 8px rgba(255,214,110,.7)' : 'none' };
+    };
+    const dots = Array.from({ length: 5 }, (_, i) => ({ bg: inGame && (i < s.qi || (i === s.qi && s.solved)) ? C.green : 'oklch(0.88 0.02 280)' }));
+    const total = GKEYS.reduce((a, k) => a + (s.prog[k] || 0), 0);
+    const GM = GAMES[s.game];
+    const chapters = Array.from({ length: 10 }, (_, i) => {
+      const dn = i < this.done(s.game), op = this.open(s.game, i), lv = LEVEL(i);
+      return { n: i + 1, lv: 'Seviye ' + lv, bg: dn ? GM.c : (op ? LEVEL_BG[lv] : 'oklch(0.93 0.008 280)'), op: op ? 1 : 0.55,
+        dot: dn ? 'oklch(0.62 0.14 150)' : (op ? '#fff' : 'oklch(0.86 0.01 280)'), st: dn ? 'Tamam' : (op ? 'Oyna' : 'Kilitli'), go: () => this.startCh(i) };
+    });
+    const badgeList = GKEYS.map(k => {
+      const dn = s.prog[k] || 0, o = { name: GAMES[k].badge, cnt: dn + ' / 10', c: dn ? GAMES[k].c : 'oklch(0.91 0.008 280)', op: dn ? 1 : 0.6 };
+      for (let i = 0; i < 10; i++) o['d' + i] = i < dn ? GAMES[k].c : 'oklch(0.9 0.008 280)';
+      return o;
+    });
+    const bdg = {}, pr = {};
+    GKEYS.forEach(k => { const dn = s.prog[k] || 0; bdg[k] = dn >= 10 ? GAMES[k].c : (dn ? 'oklch(0.86 0.06 150)' : 'oklch(0.9 0.01 280)'); pr[k] = dn + ' / 10 bölüm'; });
+    return {
+      scale: sc, framePad: frame ? '14px' : '0px', frameBg: frame ? '#25222D' : 'transparent',
+      frameSh: frame ? '0 30px 60px rgba(40,30,60,.25)' : 'none',
+      isHome: s.screen === 'home', isMap: s.screen === 'map', isBadges: s.screen === 'badges', isReward: s.screen === 'reward',
+      isG1: s.screen === 'g1', isG2: s.screen === 'g2', isG3: s.screen === 'g3', isG4: s.screen === 'g4', isG5: s.screen === 'g5',
+      inGame, groups: inGame ? groups : [], cards,
+      goHome: () => this.goHome(), goBadges: () => this.goBadges(), goBack: () => this.goMap(s.game),
+      goG1: () => this.goMap('g1'), goG2: () => this.goMap('g2'), goG3: () => this.goMap('g3'), goG4: () => this.goMap('g4'), goG5: () => this.goMap('g5'),
+      mapTitle: GM.t, mapSub: GM.sub + ' · 10 bölüm, 50 soru', mapDone: this.done(s.game) + ' / 10', chapters,
+      chip: 'Bölüm ' + (s.ch + 1) + ' · Seviye ' + LEVEL(s.ch), tag,
+      se: { sky: se.sky, ground: se.gr, sun: se.sun }, flakes, dots, msg: s.msg, bdg, pr,
+      badgeList, badgeCount: total,
+      nextCh: () => this.nextCh(), replay: () => this.speak(s.msg),
+      welcome: () => this.speak('Tefekkür Bahçesine hoş geldin! Bir bahçeye dokun.'),
+      hint: s.hint, hx: s.hx, hy: s.hy,
+      rw: { c: GM.c, name: 'Bölüm ' + (s.ch + 1) + ' Rozeti' }, ring: RING, confetti: CONF,
+      f: { nose: part2(0, 'oklch(0.84 0.07 45)'), ear: part2(1, 'oklch(0.88 0.06 55)'), face: part2(2, 'oklch(0.92 0.045 60)', 1.04),
+        hair: part2(3, 'oklch(0.62 0.07 50)', 1.06), brow: part2(4, 'oklch(0.5 0.06 50)', 1.3), eye: part2(5, C.ink, 1.35) },
+      words: WORDS.map((t, i) => ({ t, op: s.nak >= i ? 1 : 0.3, col: s.nak === i ? 'oklch(0.55 0.13 15)' : C.ink, wt: i === 6 ? 800 : 700 }))
+    };
+  }
+}
+
+</script>
+</body>
+</html>

@@ -1,0 +1,3741 @@
+{
+ "sorular": {
+  "g1": [
+   {
+    "s": "flowerBud",
+    "s2": "flower",
+    "q": "Çiçek susamış. Ona kim yardım eder?",
+    "nd": "çiçek şimdi su istiyor",
+    "ok": "rain",
+    "op": [
+     "rain",
+     "sun",
+     "stone"
+    ],
+    "d": "Yağmur yağdı, gonca açtı! Bulutu tam vaktinde gönderen Allah’tır. O Rahîm’dir.",
+    "e": "rahim"
+   },
+   {
+    "s": "chick",
+    "q": "Civciv acıkmış. Ona ne gerek?",
+    "nd": "civciv karnını doyurmak istiyor",
+    "ok": "wheat",
+    "op": [
+     "wheat",
+     "stone",
+     "snow"
+    ],
+    "d": "Küçük civcivin rızkını küçücük gagasına kadar gönderen Allah’tır. O Rezzâk’tır.",
+    "e": "rezzak"
+   },
+   {
+    "s": "lamb",
+    "q": "Kuzu otlamak istiyor. Ona ne gerek?",
+    "nd": "kuzu yemek için çimen arıyor",
+    "ok": "grass",
+    "op": [
+     "grass",
+     "stone",
+     "drop"
+    ],
+    "d": "Kuzunun önüne yumuşak çimeni seren Allah’tır. O Rezzâk’tır.",
+    "e": "rezzak"
+   },
+   {
+    "s": "fish",
+    "q": "Balık nerede yaşar? Ona ne gerek?",
+    "nd": "balık suya muhtaç",
+    "ok": "drop",
+    "op": [
+     "drop",
+     "sun",
+     "soil"
+    ],
+    "d": "Balığı suyun içinde rahatça yaşatan Allah’tır. O Hâlık’tır.",
+    "e": "halik"
+   },
+   {
+    "s": "baby",
+    "q": "Bebek acıkmış. En güzel yemeği hangisi?",
+    "nd": "bebek süt istiyor",
+    "ok": "milk",
+    "op": [
+     "milk",
+     "stone",
+     "leaf"
+    ],
+    "d": "Bebek dünyaya gelmeden sütünü hazırlayan Allah’tır. O Rahîm’dir.",
+    "e": "rahim"
+   },
+   {
+    "s": "bird",
+    "q": "Kuş yumurtalarını koymak için ne arıyor?",
+    "nd": "kuşa sıcak bir yuva gerek",
+    "ok": "nest",
+    "op": [
+     "nest",
+     "web",
+     "bowl"
+    ],
+    "d": "Kuşa yuva yapmayı öğreten Allah’tır. O Alîm’dir.",
+    "e": "alim"
+   },
+   {
+    "s": "sprout",
+    "s2": "tree",
+    "q": "Filiz büyümek istiyor. Ona ne gerek?",
+    "nd": "filiz ışık arıyor",
+    "ok": "sun",
+    "op": [
+     "sun",
+     "stone",
+     "snow"
+    ],
+    "d": "Güneşi filizin üzerine bir lamba gibi tutan Allah’tır. O Münevvir’dir.",
+    "e": "kadir"
+   },
+   {
+    "s": "cat",
+    "q": "Kedi susamış. Ona ne verelim?",
+    "nd": "kedi su içmek istiyor",
+    "ok": "bowl",
+    "op": [
+     "bowl",
+     "stone",
+     "leaf"
+    ],
+    "d": "Her canlıya suyunu ulaştıran Allah’tır. O Rezzâk’tır.",
+    "e": "rezzak"
+   },
+   {
+    "s": "butterfly",
+    "q": "Kelebek karnını neyle doyurur?",
+    "nd": "kelebek çiçeğin balını arıyor",
+    "ok": "flower",
+    "op": [
+     "flower",
+     "stone",
+     "snow"
+    ],
+    "d": "Kelebeğin sofrasını çiçeğin içine koyan Allah’tır. O Mün’im’dir.",
+    "e": "munim"
+   },
+   {
+    "s": "caterpillar",
+    "s2": "butterfly",
+    "q": "Tırtıl ne yiyerek büyür?",
+    "nd": "tırtıl yaprak yemek istiyor",
+    "ok": "leaf",
+    "op": [
+     "leaf",
+     "stone",
+     "drop"
+    ],
+    "d": "Tırtılı yaprakla besleyip sonra kelebek yapan Allah’tır. O Muhyî’dir.",
+    "e": "muhyi"
+   },
+   {
+    "s": "seed",
+    "s2": "sprout",
+    "q": "Tohum uyanmak istiyor. Ona ne gerek?",
+    "nd": "tohum suya muhtaç",
+    "ok": "drop",
+    "op": [
+     "drop",
+     "stone",
+     "star"
+    ],
+    "d": "Küçük tohumun içinden kocaman bir ağaç çıkaran Allah’tır. O Kadîr’dir.",
+    "e": "kadir"
+   },
+   {
+    "s": "grass",
+    "q": "Çimenler kurumuş. Onları kim diriltir?",
+    "nd": "toprak suya susamış",
+    "ok": "rain",
+    "op": [
+     "rain",
+     "wind",
+     "stone"
+    ],
+    "d": "Kuru toprağı yağmurla yeniden yeşerten Allah’tır. O Muhyî’dir.",
+    "e": "muhyi"
+   },
+   {
+    "s": "egg",
+    "s2": "chick",
+    "q": "Yumurta kırılmasın. Onu ne korur?",
+    "nd": "yumurtaya yumuşak bir yatak gerek",
+    "ok": "nest",
+    "op": [
+     "nest",
+     "stone",
+     "wind"
+    ],
+    "d": "Yumurtayı içindeki civcivle beraber koruyan Allah’tır. O Hafîz’dir.",
+    "e": "hafiz"
+   },
+   {
+    "s": "mushroom",
+    "q": "Mantar ne zaman topraktan çıkar?",
+    "nd": "mantar nemli hava istiyor",
+    "ok": "rain",
+    "op": [
+     "rain",
+     "snow",
+     "stone"
+    ],
+    "d": "Yağmurdan sonra mantarı şemsiye gibi açan Allah’tır. O Musavvir’dir.",
+    "e": "musavvir"
+   },
+   {
+    "s": "ant",
+    "q": "Karınca yuvasına ne taşır?",
+    "nd": "karınca yiyecek tane arıyor",
+    "ok": "seed",
+    "op": [
+     "seed",
+     "stone",
+     "feather"
+    ],
+    "d": "Küçücük karıncaya rızkını bulduran Allah’tır. O Rezzâk’tır.",
+    "e": "rezzak"
+   },
+   {
+    "s": "bee",
+    "q": "Arı bal yapacak. Önce nereye konar?",
+    "nd": "arı çiçeğin özünü arıyor",
+    "ok": "flower",
+    "op": [
+     "flower",
+     "stone",
+     "snow"
+    ],
+    "d": "Arıya çiçekten bal yapmayı öğreten Allah’tır. O Alîm’dir.",
+    "e": "alim"
+   },
+   {
+    "s": "snail",
+    "q": "Salyangoz ne zaman gezmeye çıkar?",
+    "nd": "salyangoz ıslak toprağı sever",
+    "ok": "rain",
+    "op": [
+     "rain",
+     "sun",
+     "stone"
+    ],
+    "d": "Salyangozun evini sırtına veren Allah’tır. O Latîf’tir.",
+    "e": "latif"
+   },
+   {
+    "s": "tree",
+    "q": "Ağacın kökleri ne arıyor?",
+    "nd": "ağaç toprağın altından su içiyor",
+    "ok": "drop",
+    "op": [
+     "drop",
+     "wind",
+     "stone"
+    ],
+    "d": "Suyu kökten yapraklara kadar çıkaran Allah’tır. O Kadîr’dir.",
+    "e": "kadir"
+   },
+   {
+    "s": "baby",
+    "q": "Bebek üşümüş. Onu ne ısıtır?",
+    "nd": "bebek ısınmak istiyor",
+    "ok": "sun",
+    "op": [
+     "sun",
+     "snow",
+     "drop"
+    ],
+    "d": "Güneşi hepimizi ısıtan bir soba yapan Allah’tır. O Rahîm’dir.",
+    "e": "rahim"
+   },
+   {
+    "s": "leaf",
+    "q": "Yaprak yeşil kalsın. Ona ne gerek?",
+    "nd": "yaprak ışık içiyor",
+    "ok": "sun",
+    "op": [
+     "sun",
+     "stone",
+     "snow"
+    ],
+    "d": "Yaprağı güneşle beslenen küçük bir mutfak yapan Allah’tır. O Sâni’dir.",
+    "e": "sani"
+   },
+   {
+    "s": "honeycomb",
+    "q": "Arılar bal yapacak. Peteğe bal nereden gelir?",
+    "nd": "bal çiçeklerden toplanır",
+    "ok": "flower",
+    "op": [
+     "flower",
+     "drop",
+     "stone"
+    ],
+    "d": "Çiçeğin özünü tatlı bala çeviren Allah’tır. O Mün’im’dir.",
+    "e": "munim"
+   },
+   {
+    "s": "treeBare",
+    "s2": "tree",
+    "q": "Ağaç yapraklarını dökmüş. Baharda onu kim giydirir?",
+    "nd": "ağaç yeniden yeşillenmek istiyor",
+    "ok": "rain",
+    "op": [
+     "rain",
+     "snow",
+     "stone"
+    ],
+    "d": "Her bahar ağaca yeni bir elbise giydiren Allah’tır. O Müdebbir’dir.",
+    "e": "mudebbir"
+   },
+   {
+    "s": "wheat",
+    "q": "Buğday başak verecek. Ona ne gerek?",
+    "nd": "başak yağmur bekliyor",
+    "ok": "rain",
+    "op": [
+     "rain",
+     "wind",
+     "stone"
+    ],
+    "d": "Bir taneden koca başak çıkaran Allah’tır. O Kerîm’dir.",
+    "e": "kerim"
+   },
+   {
+    "s": "eggCrack",
+    "s2": "chick",
+    "q": "Civciv yumurtadan çıkıyor. Ona ilk gereken ne?",
+    "nd": "civciv sıcacık bir yer istiyor",
+    "ok": "nest",
+    "op": [
+     "nest",
+     "wind",
+     "drop"
+    ],
+    "d": "Civcivi tam hazır olduğu günde dünyaya çıkaran Allah’tır. O Müdebbir’dir.",
+    "e": "mudebbir"
+   },
+   {
+    "s": "bread",
+    "q": "Ekmek bize geliyor. Peki ekmek neyden yapılır?",
+    "nd": "ekmeğin aslı bir tanecik",
+    "ok": "wheat",
+    "op": [
+     "wheat",
+     "stone",
+     "leaf"
+    ],
+    "d": "Toprağa atılan taneyi sofradaki ekmeğe çeviren Allah’tır. O Rezzâk’tır.",
+    "e": "rezzak"
+   },
+   {
+    "s": "milk",
+    "q": "Süt bize hangi hayvanın hediyesi?",
+    "nd": "sütü anne hayvan verir",
+    "ok": "lamb",
+    "op": [
+     "lamb",
+     "fish",
+     "bee"
+    ],
+    "d": "Otu bembeyaz süte çeviren Allah’tır. O Kadîr’dir.",
+    "e": "kadir"
+   },
+   {
+    "s": "honeyJar",
+    "q": "Bal kavanoza nereden geldi?",
+    "nd": "balı küçük bir işçi yapar",
+    "ok": "honeycomb",
+    "op": [
+     "honeycomb",
+     "nest",
+     "web"
+    ],
+    "d": "Küçük arıya bu tatlı ikramı yaptıran Allah’tır. O Mün’im’dir.",
+    "e": "munim"
+   },
+   {
+    "s": "spiderling",
+    "q": "Örümcek yemeğini neyle tutar?",
+    "nd": "örümceğe bir ağ gerek",
+    "ok": "web",
+    "op": [
+     "web",
+     "nest",
+     "bowl"
+    ],
+    "d": "Örümceğe ince ağ dokumayı öğreten Allah’tır. O Latîf’tir.",
+    "e": "latif"
+   },
+   {
+    "s": "nest",
+    "q": "Kuş yuvasını neyle örer?",
+    "nd": "yuva için yumuşak otlar gerek",
+    "ok": "grass",
+    "op": [
+     "grass",
+     "stone",
+     "drop"
+    ],
+    "d": "Kuşa eliyle değil ilhamla yuva yaptıran Allah’tır. O Alîm’dir.",
+    "e": "alim"
+   },
+   {
+    "s": "cat",
+    "q": "Kedi yağmurda ıslanmasın. Nereye sığınır?",
+    "nd": "kediye bir barınak gerek",
+    "ok": "house",
+    "op": [
+     "house",
+     "web",
+     "bowl"
+    ],
+    "d": "Her canlıya bir sığınak hazırlayan Allah’tır. O Hafîz’dir.",
+    "e": "hafiz"
+   },
+   {
+    "s": "acorn",
+    "s2": "tree",
+    "q": "Palamut koca ağaç olacak. Önce nereye düşmeli?",
+    "nd": "palamut toprağa girmek istiyor",
+    "ok": "soil",
+    "op": [
+     "soil",
+     "stone",
+     "snow"
+    ],
+    "d": "Minik palamudun içine koca meşeyi yazan Allah’tır. O Kadîr’dir.",
+    "e": "kadir"
+   },
+   {
+    "s": "snow",
+    "s2": "drop",
+    "q": "Kar eriyince toprağa ne verir?",
+    "nd": "kar yavaş yavaş suya dönüşür",
+    "ok": "drop",
+    "op": [
+     "drop",
+     "wind",
+     "stone"
+    ],
+    "d": "Kışın karı toprağa su deposu yapan Allah’tır. O Müdebbir’dir.",
+    "e": "mudebbir"
+   },
+   {
+    "s": "bird",
+    "q": "Kuş gökyüzünde uçacak. Kanadında ne var?",
+    "nd": "uçmak için hafif tüyler gerek",
+    "ok": "feather",
+    "op": [
+     "feather",
+     "stone",
+     "leaf"
+    ],
+    "d": "Kuşun kanadını havaya göre ölçen Allah’tır. O Mukaddir’dir.",
+    "e": "mukaddir"
+   },
+   {
+    "s": "night",
+    "q": "Gece karanlıkta yolumuzu ne aydınlatır?",
+    "nd": "geceye yumuşak bir lamba gerek",
+    "ok": "moon",
+    "op": [
+     "moon",
+     "snow",
+     "stone"
+    ],
+    "d": "Geceye ayı, gündüze güneşi lamba yapan Allah’tır. O Münevvir’dir.",
+    "e": "mudebbir"
+   },
+   {
+    "s": "baby",
+    "q": "Bebek uykusu gelmiş. Onu ne sallar?",
+    "nd": "bebeğe yumuşak bir yatak gerek",
+    "ok": "cradle",
+    "op": [
+     "cradle",
+     "stone",
+     "web"
+    ],
+    "d": "Annenin kalbine bu şefkati koyan Allah’tır. O Rahîm’dir.",
+    "e": "rahim"
+   },
+   {
+    "s": "rainbow",
+    "q": "Gökkuşağı çıkması için yağmurdan sonra ne gerek?",
+    "nd": "renkler için ışık gerek",
+    "ok": "sun",
+    "op": [
+     "sun",
+     "snow",
+     "moon"
+    ],
+    "d": "Yağmur damlasını yedi renge ayıran Allah’tır. O Müzeyyin’dir.",
+    "e": "muzeyyin"
+   },
+   {
+    "s": "apple",
+    "q": "Elma ağacı meyve verecek. Ona en çok ne gerek?",
+    "nd": "meyve için su gerek",
+    "ok": "rain",
+    "op": [
+     "rain",
+     "stone",
+     "wind"
+    ],
+    "d": "Odun gibi daldan tatlı elma çıkaran Allah’tır. O Kerîm’dir.",
+    "e": "kerim"
+   },
+   {
+    "s": "pinecone",
+    "q": "Kozalağın tohumları uzağa gitmek istiyor. Onları kim taşır?",
+    "nd": "tohuma bir taşıyıcı gerek",
+    "ok": "wind",
+    "op": [
+     "wind",
+     "stone",
+     "drop"
+    ],
+    "d": "Rüzgârı tohumların postacısı yapan Allah’tır. O Müdebbir’dir.",
+    "e": "mudebbir"
+   },
+   {
+    "s": "fish",
+    "q": "Balığın suyu temiz kalsın. Gökten ne iner?",
+    "nd": "temiz su gökten gelir",
+    "ok": "rain",
+    "op": [
+     "rain",
+     "wind",
+     "soil"
+    ],
+    "d": "Suyu buharlaştırıp tekrar temiz indiren Allah’tır. O Kuddûs’tür.",
+    "e": "mudebbir"
+   },
+   {
+    "s": "ladybug",
+    "q": "Uğur böceği yaprakta ne arıyor?",
+    "nd": "o yapraktaki küçük yiyecekleri arıyor",
+    "ok": "leaf",
+    "op": [
+     "leaf",
+     "stone",
+     "snow"
+    ],
+    "d": "En küçük böceğin bile sofrasını kuran Allah’tır. O Rezzâk’tır.",
+    "e": "rezzak"
+   },
+   {
+    "s": "flowerBud",
+    "s2": "flower",
+    "q": "Gonca açmak için sabahı bekliyor. Onu ne açar?",
+    "nd": "gonca ışığın sıcaklığını bekliyor",
+    "ok": "sun",
+    "op": [
+     "sun",
+     "moon",
+     "snow"
+    ],
+    "d": "Goncayı tam vaktinde açan Allah’tır. O Fettâh’tır.",
+    "e": "kadir"
+   },
+   {
+    "s": "drop",
+    "s2": "cloud",
+    "q": "Denizdeki su buluta nasıl çıkar?",
+    "nd": "suyu yukarı çıkaran bir güç gerek",
+    "ok": "sun",
+    "op": [
+     "sun",
+     "wind",
+     "stone"
+    ],
+    "d": "Güneşi suya merdiven yapan Allah’tır. O Kadîr’dir.",
+    "e": "kadir"
+   },
+   {
+    "s": "lamb",
+    "q": "Kuzu sıcakta serinlemek istiyor. Gölge nereden gelir?",
+    "nd": "gölge için geniş bir çatı gerek",
+    "ok": "tree",
+    "op": [
+     "tree",
+     "stone",
+     "drop"
+    ],
+    "d": "Ağacı yolculara bir gölgelik yapan Allah’tır. O Rahîm’dir.",
+    "e": "rahim"
+   },
+   {
+    "s": "ant",
+    "q": "Karıncalar kışa hazırlanıyor. Yazın ne toplar?",
+    "nd": "kış için kuru yiyecek gerek",
+    "ok": "wheat",
+    "op": [
+     "wheat",
+     "drop",
+     "snow"
+    ],
+    "d": "Karıncaya kışı hesap ettiren Allah’tır. O Alîm’dir.",
+    "e": "alim"
+   },
+   {
+    "s": "butterfly",
+    "q": "Kelebek çiçeği nasıl bulur? Ona yolu gösteren ne?",
+    "nd": "kelebek rengi ve kokuyu tanır",
+    "ok": "flower",
+    "op": [
+     "flower",
+     "stone",
+     "web"
+    ],
+    "d": "Çiçeğe rengi, kelebeğe o rengi tanıma ilmini veren Allah’tır. O Alîm’dir.",
+    "e": "alim"
+   },
+   {
+    "s": "seed",
+    "s2": "sunflower",
+    "q": "Küçük çekirdek koca ayçiçeği olacak. İlk önce ne ister?",
+    "nd": "çekirdek toprak ve su istiyor",
+    "ok": "soil",
+    "op": [
+     "soil",
+     "wind",
+     "stone"
+    ],
+    "d": "Bir çekirdeğe koca bitkinin planını yazan Allah’tır. O Hâlık’tır.",
+    "e": "halik"
+   },
+   {
+    "s": "eggCrack",
+    "s2": "bird",
+    "q": "Civciv büyüyüp uçacak. Vakti gelince ona ne verilir?",
+    "nd": "uçmak için kanat ve tüy gerek",
+    "ok": "feather",
+    "op": [
+     "feather",
+     "nest",
+     "drop"
+    ],
+    "d": "Civcivi adım adım uçabilen kuşa çeviren Allah’tır. O Musavvir’dir.",
+    "e": "musavvir"
+   },
+   {
+    "s": "treeSnow",
+    "s2": "tree",
+    "q": "Ağaç kış boyu uyudu. Onu uyandıran ilk şey ne?",
+    "nd": "ağaç ısınmayı bekliyor",
+    "ok": "sun",
+    "op": [
+     "sun",
+     "snow",
+     "stone"
+    ],
+    "d": "Kışı bahara çeviren, ölmüş gibi ağacı dirilten Allah’tır. O Muhyî’dir.",
+    "e": "muhyi"
+   },
+   {
+    "s": "web",
+    "q": "Ağ görünmez kadar ince. Örümcek onu neyle örer?",
+    "nd": "ipliği örümcek kendi yapar",
+    "ok": "spiderling",
+    "op": [
+     "spiderling",
+     "bee",
+     "ant"
+    ],
+    "d": "Küçük bir böceğe ipek fabrikası veren Allah’tır. O Latîf’tir.",
+    "e": "latif"
+   },
+   {
+    "s": "baby",
+    "q": "Bebek konuşmayı bilmiyor ama istediğini alıyor. Ona kim bakıyor?",
+    "nd": "bebeğin haline bakan şefkatli biri var",
+    "ok": "heart",
+    "op": [
+     "heart",
+     "stone",
+     "web"
+    ],
+    "d": "Dilsiz bebeğin ihtiyacını annesinin kalbine duyuran Allah’tır. O Semî’dir.",
+    "e": "semi"
+   }
+  ],
+  "g2": [
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "daire",
+      "c": "blue"
+     },
+     {
+      "s": "kare",
+      "c": "pink"
+     }
+    ],
+    "iz": true,
+    "q": "Kelebeğin sol kanadındaki şekilleri sağ kanada taşı. İki kanat aynı olsun.",
+    "d": "İki kanat tıpatıp aynı oldu! Bu nakşı işleyen Allah’tır. O Sâni’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "pink",
+     "blue"
+    ],
+    "q": "Her kelebeği kendi rengindeki çiçeğe kondur.",
+    "d": "Her kelebek çiçeğini buldu! Çiçekleri rengârenk süsleyen Allah’tır. O Müzeyyin’dir."
+   },
+   {
+    "tur": "B",
+    "sira": [
+     "caterpillar",
+     "cocoon",
+     "butterfly"
+    ],
+    "q": "Tırtıl nasıl kelebek olur? Resimleri sırasına koy.",
+    "d": "Tırtıl, koza, kelebek! Küçücük tırtıla kanat takan Allah’tır. O Musavvir’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "ucgen",
+      "c": "yellow"
+     },
+     {
+      "s": "daire",
+      "c": "red"
+     }
+    ],
+    "iz": true,
+    "q": "Kelebeğin sol kanadındaki şekilleri sağ kanada taşı. İki kanat aynı olsun.",
+    "d": "Ne güzel bir denge! Kelebeğin kanatlarını birbirine eş yaratan Allah’tır."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "yellow",
+     "red"
+    ],
+    "q": "Her kelebeği kendi rengindeki çiçeğe kondur.",
+    "d": "Ne güzel renkler! Kelebeği de çiçeği de boyayan Allah’tır. O Sâni’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "green",
+     "purple"
+    ],
+    "q": "Her kelebeği kendi rengindeki çiçeğe kondur.",
+    "d": "Hepsi yerine kondu! Kelebeğe çiçeği sevdiren Allah’tır. O Rahîm’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "kare",
+      "c": "green"
+     },
+     {
+      "s": "elmas",
+      "c": "orange"
+     }
+    ],
+    "iz": true,
+    "q": "Kelebeğin sol kanadındaki şekilleri sağ kanada taşı. İki kanat aynı olsun.",
+    "d": "Kanatlar ayna gibi oldu! Her şeyi ölçüyle yapan Allah’tır. O Mukaddir’dir."
+   },
+   {
+    "tur": "B",
+    "sira": [
+     "seed",
+     "sprout",
+     "flower"
+    ],
+    "q": "Tohum nasıl çiçek olur? Resimleri sırasına koy.",
+    "d": "Tohum, filiz, çiçek! Kupkuru tohuma hayat veren Allah’tır. O Muhyî’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "orange",
+     "blue"
+    ],
+    "q": "Her kelebeği kendi rengindeki çiçeğe kondur.",
+    "d": "Renkler eşleşti! Her rengi ayrı ayrı yaratan Allah’tır. O Hâlık’tır."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "daire",
+      "c": "purple"
+     },
+     {
+      "s": "ucgen",
+      "c": "blue"
+     }
+    ],
+    "iz": true,
+    "q": "Kelebeğin sol kanadındaki şekilleri sağ kanada taşı. İki kanat aynı olsun.",
+    "d": "Kelebek şimdi uçabilir! Onu böyle süsleyen Allah’tır. O Müzeyyin’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "elmas",
+      "c": "pink"
+     },
+     {
+      "s": "kare",
+      "c": "yellow"
+     }
+    ],
+    "iz": true,
+    "q": "Kelebeğin sol kanadındaki şekilleri sağ kanada taşı. İki kanat aynı olsun.",
+    "d": "İki kanat tıpatıp aynı oldu! Bu nakşı işleyen Allah’tır. O Sâni’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "red",
+     "green"
+    ],
+    "q": "Her kelebeği kendi rengindeki çiçeğe kondur.",
+    "d": "Her kelebek çiçeğini buldu! Çiçekleri rengârenk süsleyen Allah’tır. O Müzeyyin’dir."
+   },
+   {
+    "tur": "B",
+    "sira": [
+     "egg",
+     "eggCrack",
+     "chick"
+    ],
+    "q": "Civciv yumurtadan nasıl çıkar? Resimleri sırasına koy.",
+    "d": "Yumurta çatladı, civciv çıktı! Onu kabuğun içinde koruyan Allah’tır. O Hafîz’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "ucgen",
+      "c": "red"
+     },
+     {
+      "s": "daire",
+      "c": "green"
+     }
+    ],
+    "iz": true,
+    "q": "Kelebeğin sol kanadındaki şekilleri sağ kanada taşı. İki kanat aynı olsun.",
+    "d": "Ne güzel bir denge! Kelebeğin kanatlarını birbirine eş yaratan Allah’tır."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "purple",
+     "yellow"
+    ],
+    "q": "Her kelebeği kendi rengindeki çiçeğe kondur.",
+    "d": "Ne güzel renkler! Kelebeği de çiçeği de boyayan Allah’tır. O Sâni’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "blue",
+     "orange"
+    ],
+    "q": "Her kelebeği kendi rengindeki çiçeğe kondur.",
+    "d": "Hepsi yerine kondu! Kelebeğe çiçeği sevdiren Allah’tır. O Rahîm’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "kare",
+      "c": "blue"
+     },
+     {
+      "s": "ucgen",
+      "c": "orange"
+     }
+    ],
+    "iz": true,
+    "q": "Kelebeğin sol kanadındaki şekilleri sağ kanada taşı. İki kanat aynı olsun.",
+    "d": "Kanatlar ayna gibi oldu! Her şeyi ölçüyle yapan Allah’tır. O Mukaddir’dir."
+   },
+   {
+    "tur": "B",
+    "sira": [
+     "cloud",
+     "rain",
+     "rainbow"
+    ],
+    "q": "Gökkuşağı ne zaman çıkar? Resimleri sırasına koy.",
+    "d": "Bulut, yağmur, gökkuşağı! Gökyüzünü renklerle süsleyen Allah’tır. O Müzeyyin’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "pink",
+     "green"
+    ],
+    "q": "Her kelebeği kendi rengindeki çiçeğe kondur.",
+    "d": "Renkler eşleşti! Her rengi ayrı ayrı yaratan Allah’tır. O Hâlık’tır."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "daire",
+      "c": "yellow"
+     },
+     {
+      "s": "elmas",
+      "c": "purple"
+     }
+    ],
+    "iz": true,
+    "q": "Kelebeğin sol kanadındaki şekilleri sağ kanada taşı. İki kanat aynı olsun.",
+    "d": "Kelebek şimdi uçabilir! Onu böyle süsleyen Allah’tır. O Müzeyyin’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "daire",
+      "c": "blue"
+     },
+     {
+      "s": "kare",
+      "c": "pink"
+     },
+     {
+      "s": "ucgen",
+      "c": "yellow"
+     }
+    ],
+    "iz": true,
+    "q": "Sol kanatta üç şekil var. Her birini sağ kanattaki yerine sürükle.",
+    "d": "İki kanat tıpatıp aynı oldu! Bu nakşı işleyen Allah’tır. O Sâni’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "pink",
+     "blue",
+     "yellow"
+    ],
+    "q": "Üç kelebek, üç çiçek. Renkleri aynı olanları buluştur.",
+    "d": "Her kelebek çiçeğini buldu! Çiçekleri rengârenk süsleyen Allah’tır. O Müzeyyin’dir."
+   },
+   {
+    "tur": "B",
+    "sira": [
+     "caterpillar",
+     "cocoon",
+     "butterfly"
+    ],
+    "q": "Kelebek olmadan önce ne vardı? Resimleri sırasına koy.",
+    "d": "Önce tırtıl, sonra koza, en son kelebek! Ona bu yolu öğreten Allah’tır. O Alîm’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "elmas",
+      "c": "green"
+     },
+     {
+      "s": "daire",
+      "c": "red"
+     },
+     {
+      "s": "kare",
+      "c": "purple"
+     }
+    ],
+    "iz": true,
+    "q": "Sol kanatta üç şekil var. Her birini sağ kanattaki yerine sürükle.",
+    "d": "Ne güzel bir denge! Kelebeğin kanatlarını birbirine eş yaratan Allah’tır."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "red",
+     "green",
+     "purple"
+    ],
+    "q": "Üç kelebek, üç çiçek. Renkleri aynı olanları buluştur.",
+    "d": "Ne güzel renkler! Kelebeği de çiçeği de boyayan Allah’tır. O Sâni’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "orange",
+     "blue",
+     "pink"
+    ],
+    "q": "Üç kelebek, üç çiçek. Renkleri aynı olanları buluştur.",
+    "d": "Hepsi yerine kondu! Kelebeğe çiçeği sevdiren Allah’tır. O Rahîm’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "ucgen",
+      "c": "orange"
+     },
+     {
+      "s": "elmas",
+      "c": "blue"
+     },
+     {
+      "s": "daire",
+      "c": "pink"
+     }
+    ],
+    "iz": true,
+    "q": "Sol kanatta üç şekil var. Her birini sağ kanattaki yerine sürükle.",
+    "d": "Kanatlar ayna gibi oldu! Her şeyi ölçüyle yapan Allah’tır. O Mukaddir’dir."
+   },
+   {
+    "tur": "B",
+    "sira": [
+     "flowerBud",
+     "flower",
+     "apple"
+    ],
+    "q": "Elma dalda nasıl yetişir? Resimleri sırasına koy.",
+    "d": "Gonca açtı, çiçek elma oldu! Bize meyveleri gönderen Allah’tır. O Rezzâk’tır."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "yellow",
+     "purple",
+     "green"
+    ],
+    "q": "Üç kelebek, üç çiçek. Renkleri aynı olanları buluştur.",
+    "d": "Renkler eşleşti! Her rengi ayrı ayrı yaratan Allah’tır. O Hâlık’tır."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "kare",
+      "c": "yellow"
+     },
+     {
+      "s": "ucgen",
+      "c": "green"
+     },
+     {
+      "s": "elmas",
+      "c": "red"
+     }
+    ],
+    "iz": true,
+    "q": "Sol kanatta üç şekil var. Her birini sağ kanattaki yerine sürükle.",
+    "d": "Kelebek şimdi uçabilir! Onu böyle süsleyen Allah’tır. O Müzeyyin’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "daire",
+      "c": "purple"
+     },
+     {
+      "s": "kare",
+      "c": "orange"
+     },
+     {
+      "s": "ucgen",
+      "c": "blue"
+     }
+    ],
+    "iz": true,
+    "q": "Sol kanatta üç şekil var. Her birini sağ kanattaki yerine sürükle.",
+    "d": "İki kanat tıpatıp aynı oldu! Bu nakşı işleyen Allah’tır. O Sâni’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "blue",
+     "red",
+     "orange"
+    ],
+    "q": "Üç kelebek, üç çiçek. Renkleri aynı olanları buluştur.",
+    "d": "Her kelebek çiçeğini buldu! Çiçekleri rengârenk süsleyen Allah’tır. O Müzeyyin’dir."
+   },
+   {
+    "tur": "B",
+    "sira": [
+     "flower",
+     "bee",
+     "honeyJar"
+    ],
+    "q": "Bal nasıl olur? Resimleri sırasına koy.",
+    "d": "Çiçek, arı, bal! Küçük arıya bal yapmayı öğreten Allah’tır. O Kerîm’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "elmas",
+      "c": "pink"
+     },
+     {
+      "s": "daire",
+      "c": "yellow"
+     },
+     {
+      "s": "kare",
+      "c": "green"
+     }
+    ],
+    "iz": true,
+    "q": "Sol kanatta üç şekil var. Her birini sağ kanattaki yerine sürükle.",
+    "d": "Ne güzel bir denge! Kelebeğin kanatlarını birbirine eş yaratan Allah’tır."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "green",
+     "pink",
+     "yellow"
+    ],
+    "q": "Üç kelebek, üç çiçek. Renkleri aynı olanları buluştur.",
+    "d": "Ne güzel renkler! Kelebeği de çiçeği de boyayan Allah’tır. O Sâni’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "purple",
+     "orange",
+     "red"
+    ],
+    "q": "Üç kelebek, üç çiçek. Renkleri aynı olanları buluştur.",
+    "d": "Hepsi yerine kondu! Kelebeğe çiçeği sevdiren Allah’tır. O Rahîm’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "ucgen",
+      "c": "red"
+     },
+     {
+      "s": "kare",
+      "c": "blue"
+     },
+     {
+      "s": "daire",
+      "c": "orange"
+     }
+    ],
+    "iz": true,
+    "q": "Sol kanatta üç şekil var. Her birini sağ kanattaki yerine sürükle.",
+    "d": "Kanatlar ayna gibi oldu! Her şeyi ölçüyle yapan Allah’tır. O Mukaddir’dir."
+   },
+   {
+    "tur": "B",
+    "sira": [
+     "seed",
+     "wheat",
+     "bread"
+    ],
+    "q": "Ekmek soframıza nasıl gelir? Resimleri sırasına koy.",
+    "d": "Tohum, buğday, ekmek! Bir taneden soframızı dolduran Allah’tır. O Rezzâk’tır."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "yellow",
+     "blue",
+     "green"
+    ],
+    "q": "Üç kelebek, üç çiçek. Renkleri aynı olanları buluştur.",
+    "d": "Renkler eşleşti! Her rengi ayrı ayrı yaratan Allah’tır. O Hâlık’tır."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "kare",
+      "c": "purple"
+     },
+     {
+      "s": "elmas",
+      "c": "yellow"
+     },
+     {
+      "s": "ucgen",
+      "c": "pink"
+     }
+    ],
+    "iz": true,
+    "q": "Sol kanatta üç şekil var. Her birini sağ kanattaki yerine sürükle.",
+    "d": "Kelebek şimdi uçabilir! Onu böyle süsleyen Allah’tır. O Müzeyyin’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "daire",
+      "c": "blue"
+     },
+     {
+      "s": "daire",
+      "c": "pink"
+     },
+     {
+      "s": "daire",
+      "c": "yellow"
+     }
+    ],
+    "iz": false,
+    "q": "Bu sefer yerler boş. Her şekli, karşı kanatta tam aynı yere koy.",
+    "d": "İki kanat tıpatıp aynı oldu! Bu nakşı işleyen Allah’tır. O Sâni’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "yellow",
+     "orange",
+     "gold"
+    ],
+    "q": "Renkler birbirine benziyor. Dikkatle bak, her kelebeği kendi rengine kondur.",
+    "d": "Her kelebek çiçeğini buldu! Çiçekleri rengârenk süsleyen Allah’tır. O Müzeyyin’dir."
+   },
+   {
+    "tur": "B",
+    "sira": [
+     "sprout",
+     "tree",
+     "apple"
+    ],
+    "q": "Küçük filiz büyüyünce ne olur? Resimleri sırasına koy.",
+    "d": "Filiz ağaç oldu, ağaç meyve verdi! Onu büyüten Allah’tır. O Mün’im’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "kare",
+      "c": "green"
+     },
+     {
+      "s": "ucgen",
+      "c": "green"
+     },
+     {
+      "s": "daire",
+      "c": "green"
+     }
+    ],
+    "iz": false,
+    "q": "Bu sefer yerler boş. Her şekli, karşı kanatta tam aynı yere koy.",
+    "d": "Ne güzel bir denge! Kelebeğin kanatlarını birbirine eş yaratan Allah’tır."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "green",
+     "lime",
+     "blue"
+    ],
+    "q": "Renkler birbirine benziyor. Dikkatle bak, her kelebeği kendi rengine kondur.",
+    "d": "Ne güzel renkler! Kelebeği de çiçeği de boyayan Allah’tır. O Sâni’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "pink",
+     "red",
+     "orange"
+    ],
+    "q": "Renkler birbirine benziyor. Dikkatle bak, her kelebeği kendi rengine kondur.",
+    "d": "Hepsi yerine kondu! Kelebeğe çiçeği sevdiren Allah’tır. O Rahîm’dir."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "ucgen",
+      "c": "red"
+     },
+     {
+      "s": "ucgen",
+      "c": "purple"
+     },
+     {
+      "s": "ucgen",
+      "c": "orange"
+     }
+    ],
+    "iz": false,
+    "q": "Bu sefer yerler boş. Her şekli, karşı kanatta tam aynı yere koy.",
+    "d": "Kanatlar ayna gibi oldu! Her şeyi ölçüyle yapan Allah’tır. O Mukaddir’dir."
+   },
+   {
+    "tur": "B",
+    "sira": [
+     "caterpillar",
+     "cocoon",
+     "butterfly"
+    ],
+    "q": "Son sıralama! Tırtılın kelebeğe dönüşünü sırasına koy.",
+    "d": "Tırtıl, koza, kelebek! Her canlıya en güzel şekli veren Allah’tır. O Musavvir’dir."
+   },
+   {
+    "tur": "C",
+    "renkler": [
+     "blue",
+     "purple",
+     "pink"
+    ],
+    "q": "Renkler birbirine benziyor. Dikkatle bak, her kelebeği kendi rengine kondur.",
+    "d": "Renkler eşleşti! Her rengi ayrı ayrı yaratan Allah’tır. O Hâlık’tır."
+   },
+   {
+    "tur": "A",
+    "sekiller": [
+     {
+      "s": "elmas",
+      "c": "blue"
+     },
+     {
+      "s": "kare",
+      "c": "blue"
+     },
+     {
+      "s": "daire",
+      "c": "blue"
+     }
+    ],
+    "iz": false,
+    "q": "Bu sefer yerler boş. Her şekli, karşı kanatta tam aynı yere koy.",
+    "d": "Kelebek şimdi uçabilir! Onu böyle süsleyen Allah’tır. O Müzeyyin’dir."
+   }
+  ],
+  "g3": [
+   {
+    "n": "apple",
+    "q": "Bu tatlı elmayı sana kim gönderdi?",
+    "a": "rezzak",
+    "op": [
+     "rezzak",
+     "sani",
+     "hafiz"
+    ],
+    "ok": "Evet! Rezzâk, bütün canlılara rızık veren demek."
+   },
+   {
+    "n": "butterfly",
+    "q": "Kelebeğin kanatlarını bu kadar güzel kim süsledi?",
+    "a": "sani",
+    "op": [
+     "rezzak",
+     "sani",
+     "hafiz"
+    ],
+    "ok": "Evet! Sâni, her şeyi sanatla yapan demek."
+   },
+   {
+    "n": "egg",
+    "q": "Civciv yumurtanın içinde büyürken onu kim korudu?",
+    "a": "hafiz",
+    "op": [
+     "rezzak",
+     "sani",
+     "hafiz"
+    ],
+    "ok": "Evet! Hafîz, her şeyi koruyan demek."
+   },
+   {
+    "n": "milk",
+    "q": "Bebeğe sütü kim hazırladı?",
+    "a": "rezzak",
+    "op": [
+     "rezzak",
+     "musavvir",
+     "basir"
+    ],
+    "ok": "Evet! Rezzâk, bebeğin rızkını da veren demek."
+   },
+   {
+    "n": "sprout",
+    "q": "Kuru tohumdan canlı filizi kim çıkardı?",
+    "a": "muhyi",
+    "op": [
+     "muhyi",
+     "semi",
+     "muzeyyin"
+    ],
+    "ok": "Evet! Muhyî, hayat veren demek."
+   },
+   {
+    "n": "flower",
+    "q": "Çiçeği bu güzel renklerle kim süsledi?",
+    "a": "muzeyyin",
+    "op": [
+     "muzeyyin",
+     "hafiz",
+     "semi"
+    ],
+    "ok": "Evet! Müzeyyin, süsleyen demek."
+   },
+   {
+    "n": "baby",
+    "q": "Anneye bebeğini sevdiren kim?",
+    "a": "rahim",
+    "op": [
+     "rahim",
+     "musavvir",
+     "mukaddir"
+    ],
+    "ok": "Evet! Rahîm, çok şefkatli demek."
+   },
+   {
+    "n": "leaf",
+    "q": "Her yaprağa ayrı bir şekil veren kim?",
+    "a": "musavvir",
+    "op": [
+     "musavvir",
+     "rezzak",
+     "semi"
+    ],
+    "ok": "Evet! Musavvir, her şeye şekil veren demek."
+   },
+   {
+    "n": "bread",
+    "q": "Sofranı ekmekle kim doldurdu?",
+    "a": "rezzak",
+    "op": [
+     "rezzak",
+     "basir",
+     "latif"
+    ],
+    "ok": "Evet! Rezzâk, rızık veren demek."
+   },
+   {
+    "n": "seed",
+    "q": "Tohumu toprağın altında kim korudu?",
+    "a": "hafiz",
+    "op": [
+     "hafiz",
+     "muzeyyin",
+     "semi"
+    ],
+    "ok": "Evet! Hafîz, en küçük tohumu bile koruyan demek."
+   },
+   {
+    "n": "eye",
+    "q": "Sana gören gözü kim verdi? O da her şeyi görür.",
+    "a": "basir",
+    "op": [
+     "basir",
+     "rezzak",
+     "muhyi"
+    ],
+    "ok": "Evet! Basîr, her şeyi gören demek."
+   },
+   {
+    "n": "ear",
+    "q": "Sana duyan kulağı kim verdi? O da her sesi işitir.",
+    "a": "semi",
+    "op": [
+     "semi",
+     "sani",
+     "hafiz"
+    ],
+    "ok": "Evet! Semî, her şeyi işiten demek."
+   },
+   {
+    "n": "honeyJar",
+    "q": "Bu tatlı balı sana kim ikram etti?",
+    "a": "munim",
+    "op": [
+     "munim",
+     "musavvir",
+     "basir"
+    ],
+    "ok": "Evet! Mün’im, nimet veren demek."
+   },
+   {
+    "n": "chick",
+    "q": "Yumurtadaki sıvıya can verip civciv yapan kim?",
+    "a": "muhyi",
+    "op": [
+     "muhyi",
+     "muzeyyin",
+     "semi"
+    ],
+    "ok": "Evet! Muhyî, hayat veren demek."
+   },
+   {
+    "n": "honeycomb",
+    "q": "Peteğin her gözünü aynı ölçüde yapan kim?",
+    "a": "mukaddir",
+    "op": [
+     "mukaddir",
+     "rahim",
+     "semi"
+    ],
+    "ok": "Evet! Mukaddir, her şeyi ölçüyle yapan demek."
+   },
+   {
+    "n": "tree",
+    "q": "Küçük çekirdekten koca ağacı kim çıkardı?",
+    "a": "kadir",
+    "op": [
+     "kadir",
+     "semi",
+     "muzeyyin"
+    ],
+    "ok": "Evet! Kadîr, her şeye gücü yeten demek."
+   },
+   {
+    "n": "gift",
+    "q": "İstemeden verilen bu kadar nimet kimin cömertliği?",
+    "a": "kerim",
+    "op": [
+     "kerim",
+     "musavvir",
+     "basir"
+    ],
+    "ok": "Evet! Kerîm, çok cömert demek."
+   },
+   {
+    "n": "web",
+    "q": "Örümceğin ağını bu kadar ince kim dokuttu?",
+    "a": "latif",
+    "op": [
+     "latif",
+     "rezzak",
+     "kadir"
+    ],
+    "ok": "Evet! Latîf, incelikle yapan demek."
+   },
+   {
+    "n": "bee",
+    "q": "Arıya bal yapmayı kim öğretti?",
+    "a": "alim",
+    "op": [
+     "alim",
+     "hafiz",
+     "muzeyyin"
+    ],
+    "ok": "Evet! Alîm, her şeyi bilen demek."
+   },
+   {
+    "n": "drop",
+    "q": "Hasta olunca seni iyileştiren kim?",
+    "a": "safi",
+    "op": [
+     "safi",
+     "musavvir",
+     "mukaddir"
+    ],
+    "ok": "Evet! Şâfî, şifa veren demek. İlaç sebeptir, şifayı Allah verir."
+   },
+   {
+    "n": "grape",
+    "q": "Üzümü salkım salkım sana kim ikram etti?",
+    "a": "kerim",
+    "op": [
+     "kerim",
+     "hafiz",
+     "basir"
+    ],
+    "ok": "Evet! Kerîm, bol bol ikram eden demek."
+   },
+   {
+    "n": "moon",
+    "q": "Geceyi ve gündüzü sırayla kim getiriyor?",
+    "a": "mudebbir",
+    "op": [
+     "mudebbir",
+     "muzeyyin",
+     "safi"
+    ],
+    "ok": "Evet! Müdebbir, her işi çekip çeviren demek."
+   },
+   {
+    "n": "snow",
+    "q": "Her kar tanesine ayrı bir desen veren kim?",
+    "a": "musavvir",
+    "op": [
+     "musavvir",
+     "rezzak",
+     "semi"
+    ],
+    "ok": "Evet! Musavvir, her birine ayrı şekil veren demek."
+   },
+   {
+    "n": "nest",
+    "q": "Yavru kuşları yuvada kim koruyor?",
+    "a": "hafiz",
+    "op": [
+     "hafiz",
+     "muzeyyin",
+     "mukaddir"
+    ],
+    "ok": "Evet! Hafîz, koruyan demek."
+   },
+   {
+    "n": "rain",
+    "q": "Susuz toprağa yağmuru acıyarak kim gönderdi?",
+    "a": "rahim",
+    "op": [
+     "rahim",
+     "musavvir",
+     "basir"
+    ],
+    "ok": "Evet! Rahîm, şefkatle yardım eden demek."
+   },
+   {
+    "n": "rainbow",
+    "q": "Gökyüzünü yedi renkle kim süsledi?",
+    "a": "muzeyyin",
+    "op": [
+     "muzeyyin",
+     "sani",
+     "rezzak"
+    ],
+    "ok": "Evet! Müzeyyin, süsleyen demek. Sanatla yapan Sâni de O’dur."
+   },
+   {
+    "n": "wheat",
+    "q": "Bir taneden yüzlerce tane veren kim?",
+    "a": "kerim",
+    "op": [
+     "kerim",
+     "rezzak",
+     "hafiz"
+    ],
+    "ok": "Evet! Kerîm, az isteyene çok veren demek."
+   },
+   {
+    "n": "hand",
+    "q": "Parmaklarını tam işine yarayacak boyda kim yaptı?",
+    "a": "mukaddir",
+    "op": [
+     "mukaddir",
+     "musavvir",
+     "muhyi"
+    ],
+    "ok": "Evet! Mukaddir, her şeyi ölçüyle yapan demek."
+   },
+   {
+    "n": "ant",
+    "q": "Karanlık yuvadaki karıncayı kim görüyor?",
+    "a": "basir",
+    "op": [
+     "basir",
+     "semi",
+     "alim"
+    ],
+    "ok": "Evet! Basîr, karanlıktakini de gören demek."
+   },
+   {
+    "n": "fish",
+    "q": "Denizin dibindeki balığın sesini kim duyuyor?",
+    "a": "semi",
+    "op": [
+     "semi",
+     "basir",
+     "rezzak"
+    ],
+    "ok": "Evet! Semî, en gizli sesi de işiten demek."
+   },
+   {
+    "n": "caterpillar",
+    "q": "Tırtılı kelebeğe çevirip yeni bir şekil veren kim?",
+    "a": "musavvir",
+    "op": [
+     "musavvir",
+     "muhyi",
+     "rezzak"
+    ],
+    "ok": "Evet! Musavvir, şekil veren demek."
+   },
+   {
+    "n": "treeBare",
+    "q": "Kışın kurumuş ağaca baharda yeniden can veren kim?",
+    "a": "muhyi",
+    "op": [
+     "muhyi",
+     "muzeyyin",
+     "hafiz"
+    ],
+    "ok": "Evet! Muhyî, ölmüş gibi olanı dirilten demek."
+   },
+   {
+    "n": "feather",
+    "q": "Kuşun tüyünü hem hafif hem sağlam kim yaptı?",
+    "a": "latif",
+    "op": [
+     "latif",
+     "kadir",
+     "rezzak"
+    ],
+    "ok": "Evet! Latîf, incelikle yapan demek."
+   },
+   {
+    "n": "star",
+    "q": "Yıldızları gökte çarpışmadan kim yürütüyor?",
+    "a": "mudebbir",
+    "op": [
+     "mudebbir",
+     "kadir",
+     "muzeyyin"
+    ],
+    "ok": "Evet! Müdebbir, her işi düzenle yürüten demek."
+   },
+   {
+    "n": "cat",
+    "q": "Anne kediye yavrusunu yalatıp sevdiren kim?",
+    "a": "rahim",
+    "op": [
+     "rahim",
+     "alim",
+     "hafiz"
+    ],
+    "ok": "Evet! Rahîm. Annelerin şefkati O’nun şefkatinden bir damla."
+   },
+   {
+    "n": "strawberry",
+    "q": "Çileğe hem tat hem koku hem renk veren kim?",
+    "a": "munim",
+    "op": [
+     "munim",
+     "musavvir",
+     "hafiz"
+    ],
+    "ok": "Evet! Mün’im, nimeti tam veren demek."
+   },
+   {
+    "n": "bird",
+    "q": "Kuşa uzun yolunu kim öğretti?",
+    "a": "alim",
+    "op": [
+     "alim",
+     "basir",
+     "kerim"
+    ],
+    "ok": "Evet! Alîm, her şeyi bilen ve bildiren demek."
+   },
+   {
+    "n": "acorn",
+    "q": "Hiç yokken bu palamudu ilk kim var etti?",
+    "a": "halik",
+    "op": [
+     "halik",
+     "musavvir",
+     "rezzak"
+    ],
+    "ok": "Evet! Hâlık, yoktan yaratan demek."
+   },
+   {
+    "n": "sun",
+    "q": "Koca güneşi bir lamba gibi kim yaktı?",
+    "a": "kadir",
+    "op": [
+     "kadir",
+     "mudebbir",
+     "muzeyyin"
+    ],
+    "ok": "Evet! Kadîr, her şeye gücü yeten demek."
+   },
+   {
+    "n": "ladybug",
+    "q": "Uğur böceğinin benekleri tam ortadan eşit. Kim ölçtü?",
+    "a": "mukaddir",
+    "op": [
+     "mukaddir",
+     "muzeyyin",
+     "latif"
+    ],
+    "ok": "Evet! Mukaddir, ölçüyle yapan demek."
+   },
+   {
+    "n": "heart",
+    "q": "Düşüp ağladığında annen koştu. Ona bu acımayı kim verdi?",
+    "a": "rahim",
+    "op": [
+     "rahim",
+     "kerim",
+     "latif"
+    ],
+    "ok": "Evet! Rahîm. Şefkati kalplere koyan O’dur."
+   },
+   {
+    "n": "hand",
+    "q": "Elin kesilince yaran kendiliğinden kapandı. Bunu kim yaptı?",
+    "a": "safi",
+    "op": [
+     "safi",
+     "hafiz",
+     "muhyi"
+    ],
+    "ok": "Evet! Şâfî, şifa veren demek."
+   },
+   {
+    "n": "lamb",
+    "q": "Kuzu doğar doğmaz annesini buldu. Ona kim bildirdi?",
+    "a": "alim",
+    "op": [
+     "alim",
+     "basir",
+     "rahim"
+    ],
+    "ok": "Evet! Alîm. Bilmeyene bildiren O’dur."
+   },
+   {
+    "n": "pinecone",
+    "q": "Kozalak tohumlarını yağmurda kapatır, güneşte açar. Bu planı kim yaptı?",
+    "a": "mudebbir",
+    "op": [
+     "mudebbir",
+     "hafiz",
+     "musavvir"
+    ],
+    "ok": "Evet! Müdebbir, her işi tedbirle yapan demek."
+   },
+   {
+    "n": "night",
+    "q": "Sen uyurken kalbin atmaya devam ediyor. Onu kim işletiyor?",
+    "a": "hafiz",
+    "op": [
+     "hafiz",
+     "kadir",
+     "mudebbir"
+    ],
+    "ok": "Evet! Hafîz. Sen uyurken de koruyan O’dur."
+   },
+   {
+    "n": "fig",
+    "q": "İncirin içinde binlerce küçük çekirdek var. Her biri bir ağaç. Kimin cömertliği?",
+    "a": "kerim",
+    "op": [
+     "kerim",
+     "munim",
+     "rezzak"
+    ],
+    "ok": "Evet! Kerîm. Bir verip bin veren O’dur."
+   },
+   {
+    "n": "seed",
+    "q": "Tohum da toprak da su da bir şey bilmiyor. Peki çiçeği kim biliyor?",
+    "a": "alim",
+    "op": [
+     "alim",
+     "kadir",
+     "sani"
+    ],
+    "ok": "Evet! Alîm. Bilmeyen sebeplerin arkasında her şeyi bilen var."
+   },
+   {
+    "n": "eggCrack",
+    "q": "Yumurtanın içinde hiç civciv yoktu. Onu yoktan kim var etti?",
+    "a": "halik",
+    "op": [
+     "halik",
+     "muhyi",
+     "musavvir"
+    ],
+    "ok": "Evet! Hâlık, yoktan yaratan demek."
+   },
+   {
+    "n": "sunflower",
+    "q": "Ayçiçeğinin tohumları sarmal sarmal dizilmiş, hiç boşluk yok. Kim dizdi?",
+    "a": "mukaddir",
+    "op": [
+     "mukaddir",
+     "muzeyyin",
+     "sani"
+    ],
+    "ok": "Evet! Mukaddir, en ince ölçüyü koyan demek."
+   },
+   {
+    "n": "heart",
+    "q": "Bütün bu nimetleri veren, seni seviyor demektir. Sen O’na ne dersin?",
+    "a": "munim",
+    "op": [
+     "munim",
+     "kadir",
+     "basir"
+    ],
+    "ok": "Evet! Mün’im nimet verendir. Biz de elhamdülillah deriz."
+   }
+  ,
+   {
+    "n": "orange",
+    "q": "Bu sulu portakalı sana kim hediye etti?",
+    "a": "rezzak",
+    "op": [
+     "semi",
+     "rezzak",
+     "halik"
+    ],
+    "ok": "Evet! Rezzâk, bütün canlılara rızık veren demek."
+   },
+   {
+    "n": "pear",
+    "q": "Bu tatlı armut bir nimet. Bize nimetleri kim verir?",
+    "a": "munim",
+    "op": [
+     "basir",
+     "munim",
+     "kadir"
+    ],
+    "ok": "Evet! Münîm, nimet veren demek."
+   },
+   {
+    "n": "cherry",
+    "q": "Bu kırmızı kirazları bize kim cömertçe ikram etti?",
+    "a": "kerim",
+    "op": [
+     "kerim",
+     "alim",
+     "sani"
+    ],
+    "ok": "Evet! Kerîm, çok cömert olan demek."
+   },
+   {
+    "n": "lemon",
+    "q": "Limon bize şifa olsun diye hangi ismi hatırlatır?",
+    "a": "safi",
+    "op": [
+     "mudebbir",
+     "safi",
+     "rahim"
+    ],
+    "ok": "Evet! Şâfî, şifa veren demek."
+   },
+   {
+    "n": "watermelon",
+    "q": "Karpuzun suyunu damla damla kim ince ince yerleştirdi?",
+    "a": "latif",
+    "op": [
+     "latif",
+     "halik",
+     "semi"
+    ],
+    "ok": "Evet! Latîf, ince ince yapan demek."
+   },
+   {
+    "n": "mushroom",
+    "q": "Bu mantarı yoktan kim yarattı?",
+    "a": "halik",
+    "op": [
+     "halik",
+     "musavvir",
+     "rezzak"
+    ],
+    "ok": "Evet! Hâlık, yoktan yaratan demek."
+   },
+   {
+    "n": "snail",
+    "q": "Salyangozun kabuğunu kim ölçüyle yaptı?",
+    "a": "mukaddir",
+    "op": [
+     "mukaddir",
+     "muhyi",
+     "basir"
+    ],
+    "ok": "Evet! Mukaddir, ölçüyle yapan demek."
+   },
+   {
+    "n": "cocoon",
+    "q": "Tırtılın etrafındaki kozaya bu güzel şekli kim verdi?",
+    "a": "musavvir",
+    "op": [
+     "musavvir",
+     "alim",
+     "kerim"
+    ],
+    "ok": "Evet! Musavvir, şekil veren demek."
+   },
+   {
+    "n": "cradle",
+    "q": "Bebeği şefkatle saran bu beşiği kim hazırladı?",
+    "a": "rahim",
+    "op": [
+     "rahim",
+     "kadir",
+     "sani"
+    ],
+    "ok": "Evet! Rahîm, çok şefkatli demek."
+   },
+   {
+    "n": "house",
+    "q": "Bu güzel evi kim sanatla yaptı?",
+    "a": "sani",
+    "op": [
+     "sani",
+     "munim",
+     "hafiz"
+    ],
+    "ok": "Evet! Sâni, her şeyi sanatla yapan demek."
+   },
+   {
+    "n": "bowl",
+    "q": "Karnımızı doyuran bu kâseyi kim rızıkla doldurur?",
+    "a": "rezzak",
+    "op": [
+     "rezzak",
+     "basir",
+     "muzeyyin"
+    ],
+    "ok": "Evet! Rezzâk, rızık veren demek."
+   },
+   {
+    "n": "stone",
+    "q": "Bu ağır taşı yerinde tutmaya kimin gücü yeter?",
+    "a": "kadir",
+    "op": [
+     "kadir",
+     "latif",
+     "basir"
+    ],
+    "ok": "Evet! Kadîr, her şeye gücü yeten demek."
+   },
+   {
+    "n": "grass",
+    "q": "Toprağın üstündeki yeşil otlara kim hayat verdi?",
+    "a": "muhyi",
+    "op": [
+     "muhyi",
+     "musavvir",
+     "semi"
+    ],
+    "ok": "Evet! Muhyî, hayat veren demek."
+   },
+   {
+    "n": "tulip",
+    "q": "Bu rengârenk laleyi kim böyle süsledi?",
+    "a": "muzeyyin",
+    "op": [
+     "muzeyyin",
+     "hafiz",
+     "halik"
+    ],
+    "ok": "Evet! Müzeyyin, süsleyen demek."
+   },
+   {
+    "n": "flowerBud",
+    "q": "Küçük tomurcuğu açıp çiçek yapan kim?",
+    "a": "muhyi",
+    "op": [
+     "muhyi",
+     "mukaddir",
+     "rezzak"
+    ],
+    "ok": "Evet! Muhyî, hayat veren demek."
+   },
+   {
+    "n": "leafDry",
+    "q": "Yaprağı sarartıp mevsimleri değiştiren kim?",
+    "a": "mudebbir",
+    "op": [
+     "mudebbir",
+     "safi",
+     "munim"
+    ],
+    "ok": "Evet! Müdebbir, her işi çekip çeviren demek."
+   },
+   {
+    "n": "treeSnow",
+    "q": "Kar altında bu ağacı ayakta tutan kim?",
+    "a": "kadir",
+    "op": [
+     "kadir",
+     "rahim",
+     "alim"
+    ],
+    "ok": "Evet! Kadîr, her şeye gücü yeten demek."
+   },
+   {
+    "n": "spiderling",
+    "q": "Örümcek yavrusuna bu ince ağı kim ördürdü?",
+    "a": "latif",
+    "op": [
+     "latif",
+     "sani",
+     "kerim"
+    ],
+    "ok": "Evet! Latîf, ince işleri en güzel yapan demek."
+   },
+   {
+    "n": "cloud",
+    "q": "Bulutları gökyüzünde kim çekip çeviriyor?",
+    "a": "mudebbir",
+    "op": [
+     "mudebbir",
+     "semi",
+     "musavvir"
+    ],
+    "ok": "Evet! Müdebbir, her işi çekip çeviren demek."
+   },
+   {
+    "n": "wind",
+    "q": "Rüzgârın ne zaman eseceğini kim bilir?",
+    "a": "alim",
+    "op": [
+     "alim",
+     "basir",
+     "kadir"
+    ],
+    "ok": "Evet! Alîm, her şeyi bilen demek."
+   }],
+  "g4": [
+   {
+    "it": [
+     "apple",
+     "tree",
+     "mushroom"
+    ],
+    "d": "Hepsi gölgesini buldu! Her birine ayrı şekil veren Allah’tır. O Musavvir’dir."
+   },
+   {
+    "it": [
+     "sun",
+     "flower",
+     "fish"
+    ],
+    "d": "Güneş yuvarlak, çiçek zarif, balık uzun. Her birine yakışan şekli veren Allah’tır."
+   },
+   {
+    "it": [
+     "butterfly",
+     "star",
+     "house"
+    ],
+    "d": "Her şeklin bir sahibi var. Bu şekilleri çizen Allah’tır. O Musavvir’dir."
+   },
+   {
+    "it": [
+     "cloud",
+     "leaf",
+     "egg"
+    ],
+    "d": "Bulut pamuk gibi, yumurta dümdüz. İkisini de yapan Allah’tır."
+   },
+   {
+    "it": [
+     "bird",
+     "tulip",
+     "snail"
+    ],
+    "d": "Kuşa kanat, salyangoza kabuk veren Allah’tır. O Hakîm’dir."
+   },
+   {
+    "it": [
+     "cat",
+     "tree",
+     "drop"
+    ],
+    "d": "Her canlıyı kendine has şekliyle tanıtan Allah’tır."
+   },
+   {
+    "it": [
+     "bee",
+     "moon",
+     "wheat"
+    ],
+    "d": "Arı küçücük, ay kocaman. İkisine de şekil veren Allah’tır. O Kadîr’dir."
+   },
+   {
+    "it": [
+     "lamb",
+     "sunflower",
+     "feather"
+    ],
+    "d": "Kuzuyu yumuşacık, tüyü hafifçecik yapan Allah’tır. O Latîf’tir."
+   },
+   {
+    "it": [
+     "chick",
+     "rainbow",
+     "acorn"
+    ],
+    "d": "Hiçbiri diğerine karışmadı. Her şeyi ayrı ayrı bilen Allah’tır. O Alîm’dir."
+   },
+   {
+    "it": [
+     "ant",
+     "grape",
+     "nest"
+    ],
+    "d": "Karıncanın küçük bedenini de özenle yapan Allah’tır."
+   },
+   {
+    "it": [
+     "ladybug",
+     "treeBare",
+     "bowl"
+    ],
+    "d": "Yapraksız ağacın bile kendine has bir şekli var. Onu çizen Allah’tır."
+   },
+   {
+    "it": [
+     "caterpillar",
+     "snow",
+     "bread"
+    ],
+    "d": "Kar tanesinin altı kolunu aynı yapan Allah’tır. O Mukaddir’dir."
+   },
+   {
+    "it": [
+     "hand",
+     "cherry",
+     "web"
+    ],
+    "d": "Elini tam işine göre şekillendiren Allah’tır. O Musavvir’dir."
+   },
+   {
+    "it": [
+     "baby",
+     "pinecone",
+     "wind"
+    ],
+    "d": "Seni annenin karnında şekillendiren Allah’tır. O Musavvir’dir."
+   },
+   {
+    "it": [
+     "strawberry",
+     "eye",
+     "grass"
+    ],
+    "d": "Gözünü görmeye, çileği yemeye uygun yapan Allah’tır."
+   },
+   {
+    "it": [
+     "honeycomb",
+     "pear",
+     "sprout"
+    ],
+    "d": "Peteğin gözlerini tek tek ölçen Allah’tır. O Mukaddir’dir."
+   },
+   {
+    "it": [
+     "watermelon",
+     "spiderling",
+     "cradle"
+    ],
+    "d": "Her birini görür görmez tanıdın. Çünkü her şeye ayrı bir yüz verilmiş."
+   },
+   {
+    "it": [
+     "milk",
+     "fig",
+     "ear"
+    ],
+    "d": "Kulağını sesi toplayacak biçimde kıvıran Allah’tır. O Hakîm’dir."
+   },
+   {
+    "it": [
+     "honeyJar",
+     "tulip",
+     "stone"
+    ],
+    "d": "Taşa da çiçeğe de kendi şeklini veren Allah’tır."
+   },
+   {
+    "it": [
+     "gift",
+     "rain",
+     "seed"
+    ],
+    "d": "Küçücük tohumun şeklinde koca bir ağaç saklı. Onu saklayan Allah’tır."
+   },
+   {
+    "it": [
+     "apple",
+     "orange",
+     "pear"
+    ],
+    "d": "Üçü de meyve ama şekilleri başka. Birbirine benzeyenleri bile ayıran Allah’tır."
+   },
+   {
+    "it": [
+     "flower",
+     "tulip",
+     "sunflower"
+    ],
+    "d": "Üç çiçek, üç ayrı suret. Hiçbirini karıştırmayan Allah’tır. O Musavvir’dir."
+   },
+   {
+    "it": [
+     "bird",
+     "chick",
+     "butterfly"
+    ],
+    "d": "Hepsi kanatlı ama her kanat başka. Bu farkı koyan Allah’tır."
+   },
+   {
+    "it": [
+     "tree",
+     "treeBare",
+     "treeSnow"
+    ],
+    "d": "Aynı ağaç üç ayrı elbise giydi. Onu mevsim mevsim giydiren Allah’tır."
+   },
+   {
+    "it": [
+     "leaf",
+     "leafDry",
+     "feather"
+    ],
+    "d": "Yaprak ile tüy birbirine benziyor ama işleri başka. İkisini de yapan Allah’tır."
+   },
+   {
+    "it": [
+     "sun",
+     "moon",
+     "star"
+    ],
+    "d": "Gökteki lambaların her biri ayrı. Onları asan Allah’tır. O Kadîr’dir."
+   },
+   {
+    "it": [
+     "cherry",
+     "grape",
+     "strawberry"
+    ],
+    "d": "Küçük meyvelerin her birine ayrı kalıp veren Allah’tır."
+   },
+   {
+    "it": [
+     "ant",
+     "bee",
+     "ladybug"
+    ],
+    "d": "Üç küçük böcek, üç ayrı şekil. En küçüğü de unutmayan Allah’tır."
+   },
+   {
+    "it": [
+     "egg",
+     "eggCrack",
+     "seed"
+    ],
+    "d": "Yumurta da tohum da birer sandık. İçindeki canlıyı koruyan Allah’tır. O Hafîz’dir."
+   },
+   {
+    "it": [
+     "cloud",
+     "rain",
+     "snow"
+    ],
+    "d": "Bulut, yağmur ve kar: hepsi su! Suyu üç kılığa sokan Allah’tır."
+   },
+   {
+    "it": [
+     "seed",
+     "sprout",
+     "flowerBud"
+    ],
+    "d": "Tohum, filiz, gonca: adım adım büyüten Allah’tır. O Müdebbir’dir."
+   },
+   {
+    "it": [
+     "cat",
+     "lamb",
+     "snail"
+    ],
+    "d": "Her canlının şekli yaşadığı yere uygun. Bunu ayarlayan Allah’tır."
+   },
+   {
+    "it": [
+     "lemon",
+     "orange",
+     "fig"
+    ],
+    "d": "Yuvarlak meyvelerin bile kalıpları farklı. Bu inceliği yapan Allah’tır. O Latîf’tir."
+   },
+   {
+    "it": [
+     "nest",
+     "bowl",
+     "cradle"
+    ],
+    "d": "Üçü de birer kucak gibi. Yavruları kucaklatan Allah’tır. O Rahîm’dir."
+   },
+   {
+    "it": [
+     "bread",
+     "milk",
+     "honeyJar"
+    ],
+    "d": "Sofrandaki her nimetin şekli de tadı da ayrı. Bunları veren Allah’tır."
+   },
+   {
+    "it": [
+     "hand",
+     "eye",
+     "ear"
+    ],
+    "d": "Elin tutmaya, gözün görmeye, kulağın duymaya göre şekillenmiş. Şekil veren Allah’tır."
+   },
+   {
+    "it": [
+     "caterpillar",
+     "butterfly",
+     "bee"
+    ],
+    "d": "Tırtıl kelebek olunca şekli bütünüyle değişti. Yeni şekli veren Allah’tır."
+   },
+   {
+    "it": [
+     "acorn",
+     "pinecone",
+     "wheat"
+    ],
+    "d": "Her tohum kabının şekli ayrı. Hepsini ayrı ayrı çizen Allah’tır."
+   },
+   {
+    "it": [
+     "mushroom",
+     "tree",
+     "sunflower"
+    ],
+    "d": "Hepsi topraktan çıktı ama hiçbiri diğerine benzemedi. Bu Allah’ın sanatı."
+   },
+   {
+    "it": [
+     "fish",
+     "bird",
+     "feather"
+    ],
+    "d": "Balığı suya, kuşu havaya göre şekillendiren Allah’tır. O Hakîm’dir."
+   },
+   {
+    "it": [
+     "apple",
+     "orange",
+     "lemon",
+     "fig"
+    ],
+    "d": "Dört yuvarlak meyve, dört ayrı suret! Benzerleri bile karıştırmayan Allah’tır."
+   },
+   {
+    "it": [
+     "flower",
+     "flowerBud",
+     "tulip",
+     "sprout"
+    ],
+    "d": "Gonca ile çiçek aynı bitkinin iki hali. Şekli yavaş yavaş açan Allah’tır."
+   },
+   {
+    "it": [
+     "bird",
+     "chick",
+     "egg",
+     "nest"
+    ],
+    "d": "Yumurta, civciv, kuş, yuva: bir ailenin hikâyesi. Bu hikâyeyi yazan Allah’tır."
+   },
+   {
+    "it": [
+     "sun",
+     "moon",
+     "star",
+     "night"
+    ],
+    "d": "Gökyüzünün dört yüzü. Hepsini yerli yerine koyan Allah’tır. O Müdebbir’dir."
+   },
+   {
+    "it": [
+     "tree",
+     "treeBare",
+     "treeSnow",
+     "sprout"
+    ],
+    "d": "Bir ağacın dört hali. Onu her mevsimde ayrı şekle sokan Allah’tır."
+   },
+   {
+    "it": [
+     "ant",
+     "bee",
+     "ladybug",
+     "spiderling"
+    ],
+    "d": "Dört küçük canlı, dört ayrı kalıp. Hiçbirini unutmayan Allah’tır."
+   },
+   {
+    "it": [
+     "cloud",
+     "rain",
+     "snow",
+     "drop"
+    ],
+    "d": "Suyun dört şekli! Bir şeyi dört kılığa sokan Allah’tır. O Kadîr’dir."
+   },
+   {
+    "it": [
+     "leaf",
+     "leafDry",
+     "feather",
+     "grass"
+    ],
+    "d": "İnce uzun şekillerin bile her biri ayrı. Bu inceliği gören Allah’tır. O Basîr’dir."
+   },
+   {
+    "it": [
+     "seed",
+     "acorn",
+     "pinecone",
+     "egg"
+    ],
+    "d": "Dört kapalı sandık. Her birinin içine ayrı bir canlı yazan Allah’tır."
+   },
+   {
+    "it": [
+     "hand",
+     "eye",
+     "ear",
+     "baby"
+    ],
+    "d": "Bütün bu şekiller sende toplandı. Seni en güzel surette yaratan Allah’tır."
+   }
+  ],
+  "g5": [
+   {
+    "o": "tree",
+    "sc": "spring",
+    "tag": "İlkbahar",
+    "q": "İlkbahar geldi! Ağaç çiçek açıyor. Onu hangi renge boyayalım?",
+    "ok": "pink",
+    "pal": [
+     "pink",
+     "green",
+     "orange",
+     "white"
+    ],
+    "d": "Pespembe çiçekler! Ağacı baharda yeniden süsleyen Allah’tır."
+   },
+   {
+    "o": "tree",
+    "sc": "summer",
+    "tag": "Yaz",
+    "q": "Yaz geldi! Yapraklar hangi renk olur?",
+    "ok": "green",
+    "pal": [
+     "pink",
+     "green",
+     "orange",
+     "white"
+    ],
+    "d": "Yemyeşil oldu! Gölgesinde serinleyelim diye yeşerten Allah’tır."
+   },
+   {
+    "o": "tree",
+    "sc": "autumn",
+    "tag": "Sonbahar",
+    "q": "Sonbahar geldi! Şimdi yapraklar hangi renge döner?",
+    "ok": "orange",
+    "pal": [
+     "pink",
+     "green",
+     "orange",
+     "white"
+    ],
+    "d": "Turuncu yapraklar süzülüyor. Yaprağı düşerken bile süsleyen Allah’tır."
+   },
+   {
+    "o": "tree",
+    "sc": "winter",
+    "tag": "Kış",
+    "q": "Kış geldi! Ağacın üstünü ne örter?",
+    "ok": "white",
+    "pal": [
+     "pink",
+     "green",
+     "orange",
+     "white"
+    ],
+    "d": "Bembeyaz kar! Mevsimleri sırayla değiştiren Allah’tır. O Müdebbir’dir."
+   },
+   {
+    "o": "sun",
+    "sc": "day",
+    "tag": "Gündüz",
+    "q": "Güneş doğdu! Güneş hangi renk?",
+    "ok": "yellow",
+    "pal": [
+     "yellow",
+     "blue",
+     "green",
+     "purple"
+    ],
+    "d": "Sapsarı güneş! Onu bize lamba yapan Allah’tır. O Kadîr’dir."
+   },
+   {
+    "o": "apple",
+    "sc": "summer",
+    "tag": "Elma",
+    "q": "Elma olgunlaştı. Onu hangi renge boyayalım?",
+    "ok": "red",
+    "pal": [
+     "red",
+     "blue",
+     "purple",
+     "grey"
+    ],
+    "d": "Kıpkırmızı elma! Olgunlaştığını rengiyle haber veren Allah’tır."
+   },
+   {
+    "o": "lemon",
+    "sc": "summer",
+    "tag": "Limon",
+    "q": "Limon hangi renktir?",
+    "ok": "yellow",
+    "pal": [
+     "yellow",
+     "red",
+     "blue",
+     "brown"
+    ],
+    "d": "Sapsarı limon! Her meyveye kendi rengini giydiren Allah’tır."
+   },
+   {
+    "o": "orange",
+    "sc": "winter",
+    "tag": "Portakal",
+    "q": "Portakal kışın olgunlaşır. Rengi ne?",
+    "ok": "orange",
+    "pal": [
+     "orange",
+     "green",
+     "blue",
+     "white"
+    ],
+    "d": "Turuncu portakal! Kışın bize vitamin gönderen Allah’tır. O Rahîm’dir."
+   },
+   {
+    "o": "grape",
+    "sc": "autumn",
+    "tag": "Üzüm",
+    "q": "Üzüm salkımı hangi renk?",
+    "ok": "purple",
+    "pal": [
+     "purple",
+     "yellow",
+     "white",
+     "brown"
+    ],
+    "d": "Mosmor üzümler! Bir çubuktan bu tatlıyı çıkaran Allah’tır. O Kerîm’dir."
+   },
+   {
+    "o": "strawberry",
+    "sc": "spring",
+    "tag": "Çilek",
+    "q": "Çilek hangi renge boyanır?",
+    "ok": "red",
+    "pal": [
+     "red",
+     "blue",
+     "grey",
+     "brown"
+    ],
+    "d": "Kırmızı çilek! Topraktan bu rengi çıkaran Allah’tır."
+   },
+   {
+    "o": "cloud",
+    "sc": "day",
+    "tag": "Bulut",
+    "q": "Güzel havada bulut hangi renk?",
+    "ok": "white",
+    "pal": [
+     "white",
+     "red",
+     "green",
+     "brown"
+    ],
+    "d": "Bembeyaz bulut! Onu pamuk gibi gökte tutan Allah’tır."
+   },
+   {
+    "o": "moon",
+    "sc": "night",
+    "tag": "Gece",
+    "q": "Gece oldu. Ay hangi renk parlar?",
+    "ok": "cream",
+    "pal": [
+     "cream",
+     "green",
+     "red",
+     "brown"
+    ],
+    "d": "Ay ışıl ışıl! Geceye yumuşak bir lamba asan Allah’tır."
+   },
+   {
+    "o": "drop",
+    "sc": "spring",
+    "tag": "Yağmur",
+    "q": "Yağmur damlası hangi renk görünür?",
+    "ok": "blue",
+    "pal": [
+     "blue",
+     "red",
+     "orange",
+     "brown"
+    ],
+    "d": "Masmavi damla! Her damlayı tek tek indiren Allah’tır."
+   },
+   {
+    "o": "snow",
+    "sc": "winter",
+    "tag": "Kar",
+    "q": "Kar tanesi hangi renk?",
+    "ok": "white",
+    "pal": [
+     "white",
+     "black",
+     "red",
+     "green"
+    ],
+    "d": "Bembeyaz kar! Yeryüzüne beyaz bir yorgan örten Allah’tır."
+   },
+   {
+    "o": "star",
+    "sc": "night",
+    "tag": "Yıldız",
+    "q": "Gökteki yıldız hangi renk parlar?",
+    "ok": "gold",
+    "pal": [
+     "gold",
+     "green",
+     "brown",
+     "purple"
+    ],
+    "d": "Altın gibi yıldız! Gökyüzünü kandillerle süsleyen Allah’tır. O Müzeyyin’dir."
+   },
+   {
+    "o": "chick",
+    "sc": "spring",
+    "tag": "Civciv",
+    "q": "Civciv hangi renk?",
+    "ok": "yellow",
+    "pal": [
+     "yellow",
+     "blue",
+     "purple",
+     "green"
+    ],
+    "d": "Sapsarı civciv! Ona yumuşacık tüyler giydiren Allah’tır."
+   },
+   {
+    "o": "lamb",
+    "sc": "spring",
+    "tag": "Kuzu",
+    "q": "Kuzunun yünü hangi renk?",
+    "ok": "white",
+    "pal": [
+     "white",
+     "green",
+     "red",
+     "blue"
+    ],
+    "d": "Bembeyaz kuzu! Onu yünle giydiren, bizi de onunla ısıtan Allah’tır."
+   },
+   {
+    "o": "ladybug",
+    "sc": "summer",
+    "tag": "Uğur böceği",
+    "q": "Uğur böceğinin sırtı hangi renk?",
+    "ok": "red",
+    "pal": [
+     "red",
+     "blue",
+     "white",
+     "green"
+    ],
+    "d": "Kıpkırmızı! Küçücük böceği bile süsleyen Allah’tır."
+   },
+   {
+    "o": "fish",
+    "sc": "summer",
+    "tag": "Balık",
+    "q": "Denizdeki balığı hangi renge boyayalım?",
+    "ok": "blue",
+    "pal": [
+     "blue",
+     "brown",
+     "pink",
+     "black"
+    ],
+    "d": "Masmavi balık! Rengini suya uyduran Allah’tır. O Hakîm’dir."
+   },
+   {
+    "o": "bee",
+    "sc": "summer",
+    "tag": "Arı",
+    "q": "Arının gövdesi hangi renk?",
+    "ok": "yellow",
+    "pal": [
+     "yellow",
+     "blue",
+     "pink",
+     "green"
+    ],
+    "d": "Sarı siyah çizgili arı! Ona bu elbiseyi giydiren Allah’tır."
+   },
+   {
+    "o": "apple",
+    "sc": "spring",
+    "tag": "Ham elma",
+    "q": "Elma daha olgunlaşmadı. Ham elma hangi renk?",
+    "ok": "green",
+    "pal": [
+     "green",
+     "red",
+     "yellow",
+     "purple"
+    ],
+    "d": "Yeşilken “daha bekle” diyor. Meyveye bu dili veren Allah’tır."
+   },
+   {
+    "o": "leaf",
+    "sc": "autumn",
+    "tag": "Sonbahar",
+    "q": "Sonbaharda yaprak dalından ayrılıyor. Rengi neye döner?",
+    "ok": "orange",
+    "pal": [
+     "orange",
+     "green",
+     "blue",
+     "pink"
+    ],
+    "d": "Yaprak görevini bitirdi, güzelce uğurlandı. Her şeyi vaktinde yapan Allah’tır."
+   },
+   {
+    "o": "grass",
+    "sc": "spring",
+    "tag": "Yağmurdan sonra",
+    "q": "Yağmur yağdı. Kuru çimen hangi renge döner?",
+    "ok": "green",
+    "pal": [
+     "green",
+     "brown",
+     "grey",
+     "yellow"
+    ],
+    "d": "Yemyeşil oldu! Ölü toprağı dirilten Allah’tır. O Muhyî’dir."
+   },
+   {
+    "o": "grass",
+    "sc": "summer",
+    "tag": "Susuz yaz",
+    "q": "Hiç yağmur yağmadı. Çimen hangi renge döner?",
+    "ok": "yellow",
+    "pal": [
+     "yellow",
+     "green",
+     "blue",
+     "pink"
+    ],
+    "d": "Sararan çimen yağmur istiyor. O isteği de duyan Allah’tır. O Semî’dir."
+   },
+   {
+    "o": "wheat",
+    "sc": "summer",
+    "tag": "Hasat",
+    "q": "Buğday olgunlaştı. Tarla hangi renk?",
+    "ok": "gold",
+    "pal": [
+     "gold",
+     "green",
+     "red",
+     "blue"
+    ],
+    "d": "Altın sarısı başaklar! Bir taneyi yüz yapan Allah’tır. O Kerîm’dir."
+   },
+   {
+    "o": "cloud",
+    "sc": "autumn",
+    "tag": "Yağmur bulutu",
+    "q": "Yağmur yüklü bulut hangi renk olur?",
+    "ok": "grey",
+    "pal": [
+     "grey",
+     "white",
+     "yellow",
+     "pink"
+    ],
+    "d": "Gri bulut su taşıyor! Onu sulayıcı yapan Allah’tır."
+   },
+   {
+    "o": "cherry",
+    "sc": "summer",
+    "tag": "Kiraz",
+    "q": "Kirazlar olgunlaştı. Rengi ne oldu?",
+    "ok": "red",
+    "pal": [
+     "red",
+     "green",
+     "yellow",
+     "orange"
+    ],
+    "d": "Kıpkırmızı kirazlar! Dalı küpe gibi süsleyen Allah’tır."
+   },
+   {
+    "o": "sprout",
+    "sc": "spring",
+    "tag": "Filiz",
+    "q": "Topraktan yeni filiz çıktı. Yaprakları hangi renk?",
+    "ok": "lime",
+    "pal": [
+     "lime",
+     "brown",
+     "orange",
+     "grey"
+    ],
+    "d": "Taptaze yeşil! Sert toprağı yumuşak filize yol yapan Allah’tır."
+   },
+   {
+    "o": "mushroom",
+    "sc": "autumn",
+    "tag": "Mantar",
+    "q": "Bu mantarın şapkası hangi renk?",
+    "ok": "red",
+    "pal": [
+     "red",
+     "pink",
+     "orange",
+     "purple"
+    ],
+    "d": "Kırmızı şapkalı mantar! Bir gecede bitiren Allah’tır. O Kadîr’dir."
+   },
+   {
+    "o": "pear",
+    "sc": "autumn",
+    "tag": "Armut",
+    "q": "Armut olgunlaşınca hangi renk olur?",
+    "ok": "lime",
+    "pal": [
+     "lime",
+     "red",
+     "purple",
+     "blue"
+    ],
+    "d": "Sarı yeşil armut! Her meyveye ayrı tat ve renk veren Allah’tır."
+   },
+   {
+    "o": "sunflower",
+    "sc": "summer",
+    "tag": "Ayçiçeği",
+    "q": "Ayçiçeği güneşe benzer. Yaprakları hangi renk?",
+    "ok": "yellow",
+    "pal": [
+     "yellow",
+     "gold",
+     "orange",
+     "cream"
+    ],
+    "d": "Sapsarı! Onu güneşe döndüren Allah’tır."
+   },
+   {
+    "o": "tulip",
+    "sc": "spring",
+    "tag": "Lale",
+    "q": "Baharın habercisi lale hangi renk açtı?",
+    "ok": "red",
+    "pal": [
+     "red",
+     "pink",
+     "orange",
+     "purple"
+    ],
+    "d": "Kırmızı lale! Soğandan bu çiçeği çıkaran Allah’tır. O Sâni’dir."
+   },
+   {
+    "o": "butterfly",
+    "sc": "spring",
+    "tag": "Kelebek",
+    "q": "Kelebek çiçekler arasında saklanıyor. Kanadı hangi renk olsun?",
+    "ok": "pink",
+    "pal": [
+     "pink",
+     "black",
+     "brown",
+     "grey"
+    ],
+    "d": "Çiçek renginde kanat! Onu renkle koruyan Allah’tır. O Hafîz’dir."
+   },
+   {
+    "o": "caterpillar",
+    "sc": "summer",
+    "tag": "Tırtıl",
+    "q": "Tırtıl yaprakta saklanıyor. Hangi renk olursa görünmez?",
+    "ok": "green",
+    "pal": [
+     "green",
+     "red",
+     "white",
+     "purple"
+    ],
+    "d": "Yaprak rengi! Küçük tırtılı böyle koruyan Allah’tır. O Hafîz’dir."
+   },
+   {
+    "o": "watermelon",
+    "sc": "summer",
+    "tag": "Karpuz",
+    "q": "Karpuzu kestik. İçi hangi renk?",
+    "ok": "red",
+    "pal": [
+     "red",
+     "green",
+     "yellow",
+     "white"
+    ],
+    "d": "Dışı yeşil, içi kırmızı! Yazın sıcağında bu serinliği gönderen Allah’tır."
+   },
+   {
+    "o": "fig",
+    "sc": "autumn",
+    "tag": "İncir",
+    "q": "İncir olgunlaşınca hangi renk olur?",
+    "ok": "purple",
+    "pal": [
+     "purple",
+     "blue",
+     "pink",
+     "grey"
+    ],
+    "d": "Mor incir! İçine bin çekirdek saklayan Allah’tır."
+   },
+   {
+    "o": "honeyJar",
+    "sc": "summer",
+    "tag": "Bal",
+    "q": "Kavanozdaki bal hangi renk?",
+    "ok": "gold",
+    "pal": [
+     "gold",
+     "yellow",
+     "orange",
+     "brown"
+    ],
+    "d": "Altın gibi bal! Arıya bu tatlıyı yaptıran Allah’tır. O Mün’im’dir."
+   },
+   {
+    "o": "milk",
+    "sc": "day",
+    "tag": "Süt",
+    "q": "Süt hangi renk?",
+    "ok": "white",
+    "pal": [
+     "white",
+     "cream",
+     "grey",
+     "yellow"
+    ],
+    "d": "Bembeyaz süt! Yeşil ottan beyaz süt çıkaran Allah’tır. O Kadîr’dir."
+   },
+   {
+    "o": "bread",
+    "sc": "day",
+    "tag": "Ekmek",
+    "q": "Fırından çıkan ekmek hangi renk?",
+    "ok": "brown",
+    "pal": [
+     "brown",
+     "grey",
+     "black",
+     "purple"
+    ],
+    "d": "Nar gibi kızarmış ekmek! Rızkımızı veren Allah’tır. O Rezzâk’tır."
+   },
+   {
+    "o": "egg",
+    "sc": "day",
+    "tag": "Yumurta",
+    "q": "Tavuğun yumurtası hangi renk?",
+    "ok": "cream",
+    "pal": [
+     "cream",
+     "grey",
+     "blue",
+     "pink"
+    ],
+    "d": "Krem rengi yumurta! İçindeki canı kabukla koruyan Allah’tır."
+   },
+   {
+    "o": "tree",
+    "sc": "winter",
+    "tag": "Kar eriyince",
+    "q": "Kar eridi, güneş ısıttı. Ağaçta ilk hangi renk görünür?",
+    "ok": "lime",
+    "pal": [
+     "lime",
+     "white",
+     "orange",
+     "brown"
+    ],
+    "d": "Taze yeşil tomurcuklar! Kıştan sonra baharı getiren Allah’tır. O Muhyî’dir."
+   },
+   {
+    "o": "cloud",
+    "sc": "autumn",
+    "tag": "Gün batımı",
+    "q": "Güneş batarken bulutlar hangi renge boyanır?",
+    "ok": "pink",
+    "pal": [
+     "pink",
+     "green",
+     "white",
+     "grey"
+    ],
+    "d": "Pembe bulutlar! Her akşam gökyüzüne yeni bir tablo çizen Allah’tır."
+   },
+   {
+    "o": "leaf",
+    "sc": "autumn",
+    "tag": "Kuruyan yaprak",
+    "q": "Yaprak yere düştü ve kurudu. Son rengi ne olur?",
+    "ok": "brown",
+    "pal": [
+     "brown",
+     "orange",
+     "yellow",
+     "green"
+    ],
+    "d": "Kahverengi yaprak toprağa karışıp yeni ağaca gıda olur. Hiçbir şeyi boşa harcamayan Allah’tır."
+   },
+   {
+    "o": "chick",
+    "sc": "summer",
+    "tag": "Büyüyen civciv",
+    "q": "Civciv büyüdü, tavuk oldu. Tüyleri hangi renge döndü?",
+    "ok": "brown",
+    "pal": [
+     "brown",
+     "yellow",
+     "blue",
+     "pink"
+    ],
+    "d": "Renk değişti ama o yine aynı canlı. Büyüten ve değiştiren Allah’tır."
+   },
+   {
+    "o": "bird",
+    "sc": "winter",
+    "tag": "Kar kuşu",
+    "q": "Bu kuş karda yaşıyor. Hangi renk olursa görünmez?",
+    "ok": "white",
+    "pal": [
+     "white",
+     "red",
+     "black",
+     "green"
+    ],
+    "d": "Kar rengi tüyler! Her canlıyı yaşadığı yere göre giydiren Allah’tır."
+   },
+   {
+    "o": "apple",
+    "sc": "autumn",
+    "tag": "Sarı elma",
+    "q": "Bu elma kırmızı da yeşil de değil. Güneş rengi. Hangisi?",
+    "ok": "yellow",
+    "pal": [
+     "yellow",
+     "red",
+     "green",
+     "orange"
+    ],
+    "d": "Aynı ağaçtan üç renk elma! Çeşit çeşit ikram eden Allah’tır. O Kerîm’dir."
+   },
+   {
+    "o": "stone",
+    "sc": "day",
+    "tag": "Taş",
+    "q": "Yolun kenarındaki taş hangi renk?",
+    "ok": "grey",
+    "pal": [
+     "grey",
+     "black",
+     "white",
+     "brown"
+    ],
+    "d": "Gri taş da bir sanat! Canlıya da cansıza da şekil veren Allah’tır."
+   },
+   {
+    "o": "soil",
+    "sc": "spring",
+    "tag": "Toprak",
+    "q": "Bütün renkli çiçekler nereden çıktı? Toprak hangi renk?",
+    "ok": "brown",
+    "pal": [
+     "brown",
+     "black",
+     "grey",
+     "orange"
+    ],
+    "d": "Tek renkli topraktan yüz renkli çiçek! Bu Allah’ın sanatı. O Sâni’dir."
+   },
+   {
+    "o": "flower",
+    "sc": "spring",
+    "tag": "Arı için",
+    "q": "Çiçek arıyı çağırmak istiyor. Hangi renk onu uzaktan gösterir?",
+    "ok": "pink",
+    "pal": [
+     "pink",
+     "green",
+     "brown",
+     "grey"
+    ],
+    "d": "Parlak renk bir davetiye! Çiçeği arıya, arıyı çiçeğe yardım ettiren Allah’tır."
+   },
+   {
+    "o": "tree",
+    "sc": "spring",
+    "tag": "Yeniden bahar",
+    "q": "Bir yıl geçti, yine bahar! Ağaç yine hangi rengi giyer?",
+    "ok": "pink",
+    "pal": [
+     "pink",
+     "orange",
+     "white",
+     "brown"
+    ],
+    "d": "Her yıl aynı güzellik yeniden! Mevsimleri şaşırmadan çeviren Allah’tır. O Müdebbir’dir."
+   }
+  ]
+ },
+ "esma": {
+  "rezzak": {
+   "n": "Rezzâk",
+   "m": "Rızık veren",
+   "bg": "oklch(0.92 0.08 92)",
+   "ic": "bread"
+  },
+  "sani": {
+   "n": "Sâni",
+   "m": "Sanatla yapan",
+   "bg": "oklch(0.9 0.05 300)",
+   "ic": "butterfly"
+  },
+  "hafiz": {
+   "n": "Hafîz",
+   "m": "Koruyan",
+   "bg": "oklch(0.9 0.05 235)",
+   "ic": "egg"
+  },
+  "rahim": {
+   "n": "Rahîm",
+   "m": "Çok şefkatli",
+   "bg": "oklch(0.92 0.05 350)",
+   "ic": "heart"
+  },
+  "musavvir": {
+   "n": "Musavvir",
+   "m": "Şekil veren",
+   "bg": "oklch(0.91 0.05 150)",
+   "ic": "leaf"
+  },
+  "safi": {
+   "n": "Şâfî",
+   "m": "Şifa veren",
+   "bg": "oklch(0.93 0.05 190)",
+   "ic": "drop"
+  },
+  "muhyi": {
+   "n": "Muhyî",
+   "m": "Hayat veren",
+   "bg": "oklch(0.92 0.07 130)",
+   "ic": "sprout"
+  },
+  "munim": {
+   "n": "Mün’im",
+   "m": "Nimet veren",
+   "bg": "oklch(0.93 0.06 70)",
+   "ic": "honeyJar"
+  },
+  "kerim": {
+   "n": "Kerîm",
+   "m": "Çok cömert",
+   "bg": "oklch(0.92 0.06 40)",
+   "ic": "gift"
+  },
+  "latif": {
+   "n": "Latîf",
+   "m": "İncelikle yapan",
+   "bg": "oklch(0.92 0.045 320)",
+   "ic": "web"
+  },
+  "alim": {
+   "n": "Alîm",
+   "m": "Her şeyi bilen",
+   "bg": "oklch(0.91 0.045 260)",
+   "ic": "star"
+  },
+  "basir": {
+   "n": "Basîr",
+   "m": "Her şeyi gören",
+   "bg": "oklch(0.91 0.05 215)",
+   "ic": "eye"
+  },
+  "semi": {
+   "n": "Semî",
+   "m": "Her şeyi işiten",
+   "bg": "oklch(0.92 0.05 110)",
+   "ic": "ear"
+  },
+  "kadir": {
+   "n": "Kadîr",
+   "m": "Her şeye gücü yeten",
+   "bg": "oklch(0.9 0.05 270)",
+   "ic": "tree"
+  },
+  "muzeyyin": {
+   "n": "Müzeyyin",
+   "m": "Süsleyen",
+   "bg": "oklch(0.92 0.06 20)",
+   "ic": "flower"
+  },
+  "mukaddir": {
+   "n": "Mukaddir",
+   "m": "Ölçüyle yapan",
+   "bg": "oklch(0.91 0.05 90)",
+   "ic": "honeycomb"
+  },
+  "halik": {
+   "n": "Hâlık",
+   "m": "Yoktan yaratan",
+   "bg": "oklch(0.9 0.05 180)",
+   "ic": "seed"
+  },
+  "mudebbir": {
+   "n": "Müdebbir",
+   "m": "Her işi çekip çeviren",
+   "bg": "oklch(0.91 0.05 240)",
+   "ic": "moon"
+  }
+ },
+ "nesneAdlari": {
+  "cloud": "Bulut",
+  "rain": "Yağmur",
+  "sun": "Güneş",
+  "moon": "Ay",
+  "star": "Yıldız",
+  "snow": "Kar",
+  "wind": "Rüzgâr",
+  "rainbow": "Gökkuşağı",
+  "night": "Gece",
+  "drop": "Su damlası",
+  "bowl": "Su kabı",
+  "soil": "Toprak",
+  "stone": "Taş",
+  "nest": "Yuva",
+  "seed": "Tohum",
+  "sprout": "Filiz",
+  "flower": "Çiçek",
+  "flowerBud": "Gonca",
+  "tulip": "Lale",
+  "sunflower": "Ayçiçeği",
+  "tree": "Ağaç",
+  "treeBare": "Çıplak ağaç",
+  "treeSnow": "Karlı ağaç",
+  "leaf": "Yaprak",
+  "leafDry": "Kuru yaprak",
+  "grass": "Çimen",
+  "mushroom": "Mantar",
+  "acorn": "Palamut",
+  "wheat": "Buğday",
+  "pinecone": "Kozalak",
+  "apple": "Elma",
+  "cherry": "Kiraz",
+  "grape": "Üzüm",
+  "orange": "Portakal",
+  "strawberry": "Çilek",
+  "watermelon": "Karpuz",
+  "pear": "Armut",
+  "lemon": "Limon",
+  "fig": "İncir",
+  "bird": "Kuş",
+  "chick": "Civciv",
+  "egg": "Yumurta",
+  "eggCrack": "Çatlayan yumurta",
+  "butterfly": "Kelebek",
+  "bee": "Arı",
+  "honeycomb": "Petek",
+  "ant": "Karınca",
+  "fish": "Balık",
+  "lamb": "Kuzu",
+  "cat": "Kedi",
+  "snail": "Salyangoz",
+  "ladybug": "Uğur böceği",
+  "caterpillar": "Tırtıl",
+  "feather": "Tüy",
+  "web": "Örümcek ağı",
+  "spiderling": "Örümcek",
+  "baby": "Bebek",
+  "hand": "El",
+  "eye": "Göz",
+  "ear": "Kulak",
+  "milk": "Süt",
+  "bread": "Ekmek",
+  "honeyJar": "Bal",
+  "house": "Ev",
+  "cradle": "Salıncak",
+  "gift": "Hediye",
+  "heart": "Sevgi",
+  "cocoon": "Koza"
+ },
+ "boyalar": {
+  "pink": {
+   "c": "oklch(0.86 0.08 350)",
+   "n": "pembe"
+  },
+  "green": {
+   "c": "oklch(0.78 0.12 145)",
+   "n": "yeşil"
+  },
+  "orange": {
+   "c": "oklch(0.8 0.12 60)",
+   "n": "turuncu"
+  },
+  "white": {
+   "c": "#fff",
+   "n": "beyaz"
+  },
+  "red": {
+   "c": "oklch(0.76 0.12 20)",
+   "n": "kırmızı"
+  },
+  "yellow": {
+   "c": "oklch(0.88 0.11 92)",
+   "n": "sarı"
+  },
+  "blue": {
+   "c": "oklch(0.8 0.09 235)",
+   "n": "mavi"
+  },
+  "brown": {
+   "c": "oklch(0.62 0.06 55)",
+   "n": "kahverengi"
+  },
+  "purple": {
+   "c": "oklch(0.72 0.09 300)",
+   "n": "mor"
+  },
+  "grey": {
+   "c": "oklch(0.76 0.015 280)",
+   "n": "gri"
+  },
+  "black": {
+   "c": "oklch(0.42 0.02 285)",
+   "n": "siyah"
+  },
+  "cream": {
+   "c": "oklch(0.96 0.03 80)",
+   "n": "krem"
+  },
+  "lime": {
+   "c": "oklch(0.84 0.12 110)",
+   "n": "fıstık yeşili"
+  },
+  "gold": {
+   "c": "oklch(0.86 0.13 88)",
+   "n": "altın sarısı"
+  }
+ },
+ "sahneler": {
+  "spring": {
+   "sky": "oklch(0.95 0.03 225)",
+   "gr": "oklch(0.89 0.08 145)",
+   "sun": 1,
+   "fall": "oklch(0.86 0.08 350)"
+  },
+  "summer": {
+   "sky": "oklch(0.93 0.05 225)",
+   "gr": "oklch(0.85 0.1 140)",
+   "sun": 1,
+   "fall": null
+  },
+  "autumn": {
+   "sky": "oklch(0.95 0.035 70)",
+   "gr": "oklch(0.86 0.07 100)",
+   "sun": 0.7,
+   "fall": "oklch(0.8 0.12 60)"
+  },
+  "winter": {
+   "sky": "oklch(0.9 0.025 250)",
+   "gr": "oklch(0.97 0.008 250)",
+   "sun": 0.3,
+   "fall": "#fff"
+  },
+  "night": {
+   "sky": "oklch(0.5 0.06 275)",
+   "gr": "oklch(0.6 0.06 160)",
+   "sun": 0,
+   "fall": null
+  },
+  "day": {
+   "sky": "oklch(0.94 0.04 225)",
+   "gr": "oklch(0.88 0.08 145)",
+   "sun": 1,
+   "fall": null
+  }
+ },
+ "boyananParcalar": {
+  "tree": [
+   1,
+   2,
+   3
+  ],
+  "flower": [
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "tulip": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "sunflower": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
+  ],
+  "apple": [
+   0
+  ],
+  "cherry": [
+   3,
+   4
+  ],
+  "grape": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "orange": [
+   0
+  ],
+  "strawberry": [
+   0
+  ],
+  "lemon": [
+   0
+  ],
+  "pear": [
+   0,
+   1
+  ],
+  "fig": [
+   0
+  ],
+  "leaf": [
+   0
+  ],
+  "grass": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "cloud": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "sun": [
+   0
+  ],
+  "moon": [
+   0
+  ],
+  "chick": [
+   0,
+   1
+  ],
+  "lamb": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "ladybug": [
+   1
+  ],
+  "butterfly": [
+   0,
+   2
+  ],
+  "fish": [
+   1
+  ],
+  "bird": [
+   1,
+   2
+  ],
+  "mushroom": [
+   1
+  ],
+  "wheat": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "watermelon": [
+   2
+  ],
+  "snow": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "milk": [
+   2
+  ],
+  "bee": [
+   2
+  ],
+  "honeyJar": [
+   1
+  ],
+  "drop": [
+   0,
+   1
+  ],
+  "egg": [
+   1
+  ],
+  "star": [
+   0,
+   1
+  ],
+  "acorn": [
+   0
+  ],
+  "bread": [
+   1
+  ],
+  "caterpillar": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "cat": [
+   1,
+   4
+  ],
+  "stone": [
+   0
+  ],
+  "soil": [
+   0
+  ],
+  "sprout": [
+   2,
+   3
+  ]
+ },
+ "vecizeler": [
+  "Ne kadar güzel yapılmış, ne kadar güzel san'atla tezyin edilmiş!",
+  "Güzel gören güzel düşünür; güzel düşünen hayatından lezzet alır.",
+  "Her şeyde, hattâ en küçük şeylerde dahi bir sikke-i ehadiyet vardır.",
+  "Şu kâinat sarayının bütün çiçekleri, O'nun rahmetinin tebessümleridir.",
+  "Her bahar mevsiminde rûy-i zemini bir sofra-i nimet olarak ihzar eden O'dur.",
+  "Madem her şeyde bir sanat var; elbette bir Sanatkârı gösterir."
+ ],
+ "bolumVecizeleri": {
+  "g1": [
+   3,
+   4,
+   1,
+   4,
+   2,
+   3,
+   4,
+   5,
+   1,
+   4
+  ],
+  "g2": [
+   0,
+   5,
+   1,
+   0,
+   5,
+   2,
+   0,
+   5,
+   1,
+   0
+  ],
+  "g3": [
+   4,
+   2,
+   1,
+   5,
+   3,
+   2,
+   4,
+   1,
+   5,
+   2
+  ],
+  "g4": [
+   2,
+   5,
+   0,
+   2,
+   1,
+   5,
+   2,
+   0,
+   5,
+   1
+  ],
+  "g5": [
+   4,
+   3,
+   0,
+   4,
+   3,
+   1,
+   0,
+   4,
+   5,
+   3
+  ]
+ }
+}

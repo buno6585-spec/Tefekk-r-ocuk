@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tefekkür Bahçesi</string>
+    <string name="cd_kelebek_dinle">Hoş geldin mesajını dinle</string>
+    <string name="cd_bahceye_don">Bahçeye dön</string>
+    <string name="cd_mesaj_dinle">Mesajı tekrar dinle</string>
+    <string name="cd_vecize_dinle">Vecizeyi tekrar dinle</string>
+</resources>

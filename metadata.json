@@ -1,0 +1,8 @@
+{
+  "name": "Tefekkür Bahçesi",
+  "description": "4-8 yaş için beş eğitici tefekkür oyunu ve rozet koleksiyonu",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
